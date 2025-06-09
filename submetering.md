@@ -381,10 +381,9 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 ## [Code of the District of Columbia](https://code.dccouncil.gov/dc/council/code)
 ### Subtitle IIIA. Electrical and Natural Gas Metering.
 #### Chapter 15A. Installation of Submetering Equipment.
-#### §§ 34-1551 – 34-1553 from DC Code
 
 <details>
-<summary>Source</summary>
+<summary>Source, §§ 34-1551 – 34-1553 from DC Code</summary>
 
 > § 34–1551. Definitions.
 > -----------------------
