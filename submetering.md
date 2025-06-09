@@ -1,9 +1,8 @@
 ## Reporting
-1933.03.28: “SUBMETERING CASE WON BY POWER FIRM AFTER LONG BATTLE: Court of Appeals Approves Pepco Control of Resale of Electricity.” Washington Post, March 28, 1933, p. 16.
+### Washington Post
+1933.03.28: [“SUBMETERING CASE WON BY POWER FIRM AFTER LONG BATTLE: Court of Appeals Approves Pepco Control of Resale of Electricity.”](https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers)
 
-https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers
-
-[SUBMETERING_CASE_WON_BY_POWER_.pdf](https://github.com/user-attachments/files/20661008/SUBMETERING_CASE_WON_BY_POWER_.pdf)
+Page 16 ([pdf](https://github.com/user-attachments/files/20661008/SUBMETERING_CASE_WON_BY_POWER_.pdf))
 
 <details>
 <summary>Source</summary>
@@ -28,9 +27,7 @@ https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&
 
 </details>
 
-1987.03.07: "DEVELOPER SEEKS REVERSAL OF LAW ON SEPARATE METERS"
-
-https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/
+1987.03.07: ["DEVELOPER SEEKS REVERSAL OF LAW ON SEPARATE METERS"](https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/)
 
 <details>
 <summary>Source</summary>
@@ -81,9 +78,7 @@ https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-rev
 
 </details>
 
-1987.07.15: "BILL TO ALLOW WOMEN IN D.C. CLUBS ADVANCES"
-
-https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/
+1987.07.15: ["BILL TO ALLOW WOMEN IN D.C. CLUBS ADVANCES"](https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/)
 
 <details>
 <summary>Source</summary>
@@ -102,9 +97,7 @@ https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-d
 
 </details>
 
-1987.09.17: "CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING"
-
-https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/
+1987.09.17: ["CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING"](https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/)
 
 <details>
 <summary>Source</summary>
@@ -121,9 +114,7 @@ https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-
 
 </details>
 
-2008.05.22: "Energy Bill Stalls Over Aid to Poor"
-
-https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/
+2008.05.22: ["Energy Bill Stalls Over Aid to Poor"](https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/)
 
 <details>
 <summary>Source</summary>
@@ -204,7 +195,7 @@ Co., which contract provided, among other things, that one who received electric
 > The following formal opinions were rendered: 
 > February 21. In the matter of whether the practice of submetering electric energy should be discontinued. 
 
-</details
+</details>
 
 <details>
 <summary>Source, Pages 77-78</summary>
