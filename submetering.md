@@ -1,12 +1,124 @@
 ## Reporting
-- 1987.03.07: https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/
-- 1987.07.15: https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/
-- 1987.09.17: https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/
-- 2008.05.22: https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/
+- 1933.03.28, “SUBMETERING CASE WON BY POWER FIRM AFTER LONG BATTLE: Court of Appeals Approves Pepco Control of Resale of Electricity.” Washington Post, March 28, 1933, p. 16.: https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers
+
+> In two opinions issued yesterday. the District Court of Appeals first affirmed and then reaffirmed a decision of the District Supreme Court holding that the Potomac Electric Power Co. was within tis rights when it attempted to regulate the resale of electric current through "submetering."
+>
+> The first opinion declared that the Pepco had the right to make all 'reasonable rules and regulations in the proper conduct of its business. One of the company's rules provided for a ban on submetering so that be uniform rates to all retail users of power.
+>
+> **Defendants In Prior Suit**.
+>
+> The defendants in the prior suit, Myron P. Lewis, Robert A. Nordblom and Fred D. Jordan, were described as being the owners of a large store and office building.
+>
+> They purchased current through wholesale rates, and then submetered it to tenants in the building "at the rate charged by the power company to its retail customers."
+>
+> **Movement in 1929.**
+>
+> In 1929 the company threatened to cut off the current unless the practice was discontinued and the ownnews sought an injunction to prevent this action. Among other factors that swayed the Appellate Court was the one that "the rule is a reasonable protection to the revenues of the company. It is also a prevention of discrimination." 
+>
+> Attorneys S. R. Bowen and John S Barbour represented the power company. Richmond B. Keech, people's counsel, intervened, and the Public Utilities Commission was represented by William A. Roberts and Corporation Counsel W. W. Bride. The second case, affirming the decision, was brought by Joseph J. Moebs.
+
+---
+
+- 1987.03.07, "DEVELOPER SEEKS REVERSAL OF LAW ON SEPARATE METERS": https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/
+
+> A Washington construction firm is challenging a District of Columbia law that sets procedures for how apartment buildings in the city must be wired for electricity, claiming that its wiring methods will reduce tenants' energy bills by up to 30 percent and cut construction costs.
+> 
+> The Richmarr Construction Co., developers of a 202-unit apartment building being built at 2501 Porter St. NW, hopes its project will be a major test case to repeal the District prohibition against so-called submetering systems.
+>
+> The Richmarr case is being considered by the D.C. Public Service Commission, which regulates utility companies in the city. The construction company is supported in its bid to change the wiring law by the Potomac Electric Power Co., the District's electric utility firm. Pepco, however, has refused to supply electricity to Richmarr's building if the submetering system is used, claiming that it would violate existing law.
+> 
+> In the past, the commission has rejected similar submetering requests, arguing that such systems could lead to consumer fraud, despite their potential energy savings.
+> 
+> Under current city law, new apartment buildings must contain a separate meter for each unit in the structure. Electrical currents traveling to an individual apartment first flow through these meters, which must be in a separate room so they can be read for billing purposes by Pepco workers.
+> 
+> As a result of those regulations, the Richmarr apartment building, for example, would require 202 separate meters -- one for each unit in the building. Moreover, an individual wire must run from each meter to the corresponding apartment unit.
+> 
+> Richmarr, however, has designed its Porter Street building with an electric submetering system, despite the prohibition against that method. Unlike the maze of wiring and separate meters required under existing District utility rules, a submetering system uses only one master meter. Information on how much electricity each apartment unit consumes is collected by a computer, which calculates the utility bill for each apartment.
+> 
+> Richard Kirstein, president of Richmarr, said the submeteringsystem would save about $1,000 per unit at the upscale apartment building, located off Connecticut Avenue NW. These savings would be passed on to tenants through lower rents, although Kirstein could not estimate the potential rent cuts.
+> 
+> In addition, because electricity enters the building through one master meter, instead of individual meters, cheaper bulk rate electricity could be purchased from Pepco.
+> 
+> If the submetering system is approved by the PSC, the Porter Street apartment building would also contain energy display units mounted on the kitchen walls in each apartment. These digital displays would show the tenant how many watts of electricity are being used at a particular moment, and how much the utility bill would be if the electricity was run constantly at that rate for 30 days. The unit also displays the amount of the electric bill at any given point during a month-long billing cycle.
+> 
+> Such electrical consumption readouts can often convince a tenant to conserve energy, according to John Walsh, an engineer with ADEC, a Fort Washington firm that designed the submetering system for the Richmarr apartment building.
+> 
+> "Tenants would know what their electric bill is even before they receive it," Walsh said.
+> 
+> Despite the marketing push by manufacturers and developers, the PSC has rejected submetering projects for rental apartments in the city because of fears that submetering systems could lead to profiteering by landlords.
+> 
+> Under existing law, tenants in new apartment buildings are billed directly by Pepco, based on a reading of individual meters. But in a submetered building, Pepco supplies electricity through one master meter.
+> 
+> In the Richmarr building, Pepco could send only a single bill to the building because there would be one central meter. Richmarr would then pass the utility charges on to the individual apartments -- a process District officials claim is ripe for potential profiteering abuse by developers or building owners.
+> 
+> "Saving energy is one of the big factors in favoring submetering," said Howard Davenport, the PSC's general counsel. "But one of our big concerns is whether the tenants are going to be protected if and when disputes arise."
+> 
+> Maryland currently allows submetering in existing residential buildings, but not in new structures. In Virginia, submetering is permitted in both old and new residential buildings.
+> 
+> In an attempt to allay the PSC's concerns regarding overcharging, Richmarr has offered to set up a nonprofit corporation, composed of tenants and the landlord, which would handle the monthly bills for the individual apartments.
+> 
+> "What we're attempting to do appears to be good for everyone," Kirstein said.
+> 
+> During the energy crunch of the early 1970s, regulations sprang up around the country requiring utility companies to bill tenants on an individual basis. Regulators argued that consumers living in apartment buildings would be encouraged to cut energy consumption if they received an individual bill each month.
+> 
+> In the past decade, technological advances have made submetering systems popular, according to John Derrick, Pepco's vice president of customer services. Derrick said research has shown that submetering systems can cut energy costs by up to 30 percent.
+> 
+> "We're talking about a public policy made in one era that may not be appropriate in this era," Derrick said.
+
+---
+
+- 1987.07.15, "BILL TO ALLOW WOMEN IN D.C. CLUBS ADVANCES": https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/
+
+> The D.C. Council tentatively approved a bill yesterday that would allow women to join exclusive clubs and delayed action on a measure that would prohibit some landlords from submetering apartment buildings.
+> ...
+> The lengthiest debate yesterday was reserved for the submetering measure, which as originally drafted would have allowed landlords in the District to install separate utility meters in leased dwellings and charge tenants individually for gas, electric or water use.
+> 
+> But the council's Public Services Committee, chaired by Frank Smith (D-Ward 1), amended the bill to reverse its intent so that its practical effect would be to prohibit submetering in residential buildings, with the exception of condominiums and cooperatives.
+> 
+> The sponsors of the measure as it was first drafted, H.R. Crawford (D-Ward 7) and Betty Ann Kane (D-At Large), expressed outrage yesterday that their bill had been turned inside out.
+> 
+> "To act today would be acting prematurely," said Crawford, who argued that officials in Maryland and Virginia have not reported problems since laws similar to the one he and Kane proposed were enacted in those jurisdictions.
+> 
+> "What is troubling is that we're going to allow this for some renters and prohibit it for others," said council member John Ray (D-At Large). The council agreed to exempt new construction from the prohibition before moving to table the legislation until the fall.
+
+---
+
+- 1987.09.17, "CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING": https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/
+
+> Submetering simmers: Just before its summer vacation, the D.C. Council tabled a bill that would prohibit so-called submetering by landlords -- charging individual commercial and residential tenants for specific use of utilities rather than including such costs in overall rents.
+> 
+> The council's inaction may have opened the door to the Public Service Commission, which is pressing ahead with a study group on the effect of submetering on landlords and tenants. The PSC has said it has the authority to allow submetering, but it's anathema to tenant activists. They cite potential abuse in what would be a fundamental change in the way utilities are paid for thousands of tenants in the city.
+> 
+> A study group put together by the PSC may reccommend that submetering be limited to commercial properties -- but it's not clear that even commercial tenants will go for it.
+> 
+> The submetering bill has an interesting history. Council member H.R. Crawford (D-Ward 7) initially introduced a bill to allow it. Council member Frank Smith (D-Ward 1) led the fight to turn the bill inside out so that submetering would be prohibited. Then the bill was tabled on a motion by freshman Harry Thomas (D-Ward 5), who was elected with strong tenant support.
+> 
+> Thomas, recently back from a trip to Europe, has said he doesn't have a position on the bill yet and just wants more time to hear its pros and cons.
+
+---
+
+- 2008.05.22, "Energy Bill Stalls Over Aid to Poor": https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/
+> D.C. Council member Mary M. Cheh delayed a committee vote on an energy bill yesterday because of concerns that low-income residents, already struggling to pay utilities and rent, could be hurt financially by some parts of the comprehensive legislation.
+>
+> The Clean and Affordable Energy Act would revamp the way consumers get energy and would create a sustainable utility to oversee it all. The bill would require a gradual increase in the energy produced by alternative methods such as solar power so that by 2020, at least one-fifth of energy would come from renewable sources.
+>
+> Electric company Pepco, however, contends that the legislation could wipe out funds used to help about 19,000 low-income residents pay utility bills. Meanwhile, council members Jim Graham (D-Ward 1) and Kwame R. Brown (D-At Large) said they were apprehensive about the legislation's legalization of sub-meters -- meters generally located inside buildings that would allow landlords to charge tenants separately for utilities.
+>
+> The District and Mississippi are the nation's only jurisdictions that prohibit sub-meters, said Cheh (D-Ward 3), chairman of the Committee on Public Services and Consumer Affairs, which met yesterday.
+>
+> Sub-meters, she said, encourage tenants to conserve energy because they are responsible for the bill.
+>
+> But Graham said tenants in rent-controlled apartment buildings should be better informed about the sub-meter legalization proposal that was added to the bill. He wanted to remove it from the bill and have a hearing. Brown argued that the sub-meters also could harm small-business owners leasing units in large buildings.
+>
+> The debate within the committee, which includes Marion Barry (D-Ward 8) and Tommy Wells (D-Ward 6), finally ended when Cheh realized she had the authority as chairman to simply withdraw the bill from consideration.
+
+---
 
 ## Case Law
 ### 1928
 
+### 1931
+P.U.R. 1929B, 600, Karrick v. Potomac Electric Power Co. Supr. Ct. (1931)
 
 ### 1933
 #### Lewis v. Potomac Electric Power Company
@@ -90,6 +202,8 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 > Affirmed.
 
 ---
+
+> Potomac Electric Power Co. D.C. P.U.C. (1929)
 
 > 738d Congress, 2d Session - House Document No. 134 - Twenty-first Annual Report Of The Public Utilities Commission Of The District Of Columbia		
 > These causes involved orders of the Public Utilities Commission approving regulations of the Potomac Electric Power Co. prohibiting the resale of electric current. The orders were sustained by the Supreme Court of the District of Columbia and the appeal was argued February 14, 1933, in the Court of Appeals. The Court of Appeals affirmed decision of the lower court on March 27, 1933. ( p.34)
