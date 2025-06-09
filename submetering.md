@@ -1,5 +1,10 @@
 ## Reporting
-- 1933.03.28, “SUBMETERING CASE WON BY POWER FIRM AFTER LONG BATTLE: Court of Appeals Approves Pepco Control of Resale of Electricity.” Washington Post, March 28, 1933, p. 16.: https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers
+1933.03.28: “SUBMETERING CASE WON BY POWER FIRM AFTER LONG BATTLE: Court of Appeals Approves Pepco Control of Resale of Electricity.” Washington Post, March 28, 1933, p. 16.
+
+https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers
+
+<details>
+<summary>Source</summary>
 
 > In two opinions issued yesterday. the District Court of Appeals first affirmed and then reaffirmed a decision of the District Supreme Court holding that the Potomac Electric Power Co. was within tis rights when it attempted to regulate the resale of electric current through "submetering."
 >
@@ -17,9 +22,14 @@
 >
 > Attorneys S. R. Bowen and John S Barbour represented the power company. Richmond B. Keech, people's counsel, intervened, and the Public Utilities Commission was represented by William A. Roberts and Corporation Counsel W. W. Bride. The second case, affirming the decision, was brought by Joseph J. Moebs.
 
----
+</details>
 
-- 1987.03.07, "DEVELOPER SEEKS REVERSAL OF LAW ON SEPARATE METERS": https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/
+1987.03.07: "DEVELOPER SEEKS REVERSAL OF LAW ON SEPARATE METERS"
+
+https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/
+
+<details>
+<summary>Source</summary>
 
 > A Washington construction firm is challenging a District of Columbia law that sets procedures for how apartment buildings in the city must be wired for electricity, claiming that its wiring methods will reduce tenants' energy bills by up to 30 percent and cut construction costs.
 > 
@@ -65,9 +75,14 @@
 > 
 > "We're talking about a public policy made in one era that may not be appropriate in this era," Derrick said.
 
----
+</details>
 
-- 1987.07.15, "BILL TO ALLOW WOMEN IN D.C. CLUBS ADVANCES": https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/
+1987.07.15: "BILL TO ALLOW WOMEN IN D.C. CLUBS ADVANCES"
+
+https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/
+
+<details>
+<summary>Source</summary>
 
 > The D.C. Council tentatively approved a bill yesterday that would allow women to join exclusive clubs and delayed action on a measure that would prohibit some landlords from submetering apartment buildings.
 > ...
@@ -81,9 +96,14 @@
 > 
 > "What is troubling is that we're going to allow this for some renters and prohibit it for others," said council member John Ray (D-At Large). The council agreed to exempt new construction from the prohibition before moving to table the legislation until the fall.
 
----
+</details>
 
-- 1987.09.17, "CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING": https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/
+1987.09.17: "CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING"
+
+https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/
+
+<details>
+<summary>Source</summary>
 
 > Submetering simmers: Just before its summer vacation, the D.C. Council tabled a bill that would prohibit so-called submetering by landlords -- charging individual commercial and residential tenants for specific use of utilities rather than including such costs in overall rents.
 > 
@@ -95,9 +115,15 @@
 > 
 > Thomas, recently back from a trip to Europe, has said he doesn't have a position on the bill yet and just wants more time to hear its pros and cons.
 
----
+</details>
 
-- 2008.05.22, "Energy Bill Stalls Over Aid to Poor": https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/
+2008.05.22: "Energy Bill Stalls Over Aid to Poor"
+
+https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/
+
+<details>
+<summary>Source</summary>
+
 > D.C. Council member Mary M. Cheh delayed a committee vote on an energy bill yesterday because of concerns that low-income residents, already struggling to pay utilities and rent, could be hurt financially by some parts of the comprehensive legislation.
 >
 > The Clean and Affordable Energy Act would revamp the way consumers get energy and would create a sustainable utility to oversee it all. The bill would require a gradual increase in the energy produced by alternative methods such as solar power so that by 2020, at least one-fifth of energy would come from renewable sources.
@@ -112,22 +138,83 @@
 >
 > The debate within the committee, which includes Marion Barry (D-Ward 8) and Tommy Wells (D-Ward 6), finally ended when Cheh realized she had the authority as chairman to simply withdraw the bill from consideration.
 
----
+</details>
 
 ## Case Law
 ### 1928
+#### SIXTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1928
+
+https://www.govinfo.gov/content/pkg/SERIALSET-09174_00_00-002-0045-0000/pdf/SERIALSET-09174_00_00-002-0045-0000.pdf
+
+<details>
+<summary>Source, Page 4</summary>
+
+> SUBMETERING
+> The commission under date of November 14, 1928, decided to hold a formal public hearing on November 27, 1928, to consider whether the practice of submetering electrical energy should be discontinued. (Formal Case No. 203.) The above hearing was postponed to Devember 12, and resumed on the 13th, 17th, and 18th, 1928, At the close of the year a decision had not been made by the commission.
+
+</details>
+
+---
+
+Formal Case No. 152, In the Matter of a Reduction in the Rates of the Potomac Electric Power Company; Order No. 737 at 12, rel. December 31, 1928.
+
+<details>
+<summary>Source, Page 77</summary>
+
+> GENERAL TERMS AND CONDITIONS
+> General terms and conditions which are a part of the agreement between the consumer and the company for the furnishing of electric service.
+> 1. The consumer agrees not to use the current for any purpose or for any additional equipment other than that provided for in this contract without first having notified the company in writing and having received the company’s consent thereto. It is expressly understood and agreed that electric service furnished to the consumer shall be for his (her or their) own use and may not be remetered (or submetered) by the consumer for the purpose of selling electric service to another or others.
+
+</details>
+
+---
+
+Order No. 748, Feb, 28, 1929 (F.C. No. 203);
+
+---
 
 ### 1931
-P.U.R. 1929B, 600, Karrick v. Potomac Electric Power Co. Supr. Ct. (1931)
+##### P.U.R. 1929B, 600, Karrick v. Potomac Electric Power Co. Supr. Ct. (1931)
+
+### 1932
+#### TWENTIETH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1932
+
+https://www.govinfo.gov/content/pkg/SERIALSET-09720_00_00-002-0427-0000/pdf/SERIALSET-09720_00_00-002-0427-0000.pdf
+
+<details>
+<summary>Source, Page 8</summary>
+
+> The People’s Counsel, as intervenor, in the cases of _Lewis et al. v. Potomac Electric Power Co. et al._, nos. 5661 and 5662, in the Court of Appeals of the District of Columbia, commonly known as submetering cases, assisted in the preparation of record and filed brief therein. These causes are appeals from decisions of the Supreme Court of the District of Columbia sustaining order of Commission approving rule of Potomac Electric Power Co. prohibiting submetering. They are awaiting argument in the Court of Appeals. 
+
+</details>
+
+<details>
+<summary>Source, Page 12</summary>
+
+>_ Myron P. Lewis et al. v. Potomac Electric Power Co._, Equity No. 50417, Court of Appeals No. 5661. The Public Utilities Commission intervened in the above-entitled cause. The order of the Supreme Court of the District of Columbia supporting the position of the
+Public Utilities Commission was entered on December 23, 1931, and in January 1932 the plaintiffs appealed the case. At the end of the year the cause was pending in the Court of Appeals.
+>
+> _Joseph J. Moebs v. Potomac Electric Power Co._, Equity No. 50423, Court of Appeals No. 5662. This was a companion case to that above set forth. 
+
+</details>
+
+---
 
 ### 1933
-#### Lewis v. Potomac Electric Power Company
+#### TWENTY-FIRST ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1933
+
+https://www.govinfo.gov/content/pkg/SERIALSET-09863_00_00-002-0134-0000/pdf/SERIALSET-09863_00_00-002-0134-0000.pdf
+
+##### Lewis v. Potomac Electric Power Company
 P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. Court of Appeals No. 5661 (1933) 64 F.2d 701 62 App. D.C. 63 LEXIS 4195
-- https://www.courtlistener.com/opinion/6957918/lewis-v-potomac-electric-power-co/
 - https://scholar.google.com/scholar_case?case=6628400805838396971
+- https://www.courtlistener.com/opinion/6957918/lewis-v-potomac-electric-power-co/
 - https://casetext.com/case/lewis-v-potomac-electric-power-co
 - https://repository.library.georgetown.edu/handle/10822/1051262
 - https://archive.org/details/dc_circ_1932_5661_lewis_v_potomac_elec_power_co/mode/2up
+
+<details>
+<summary>Source</summary>
 
 > 64 F.2d 701 (1933)
 > LEWIS et al.
@@ -170,13 +257,18 @@ P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. 
 > 
 > Affirmed.
 
+</details>
+
 ---
 
-#### Moebs v. Potomac Electric Power Company
+##### Moebs v. Potomac Electric Power Company
 Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 (1933) 64 F.2d 702 62 App. D.C. 64 LEXIS 4196
-- https://www.courtlistener.com/opinion/6957919/moebs-v-potomac-electric-power-co/pdf/
 - https://scholar.google.com/scholar_case?case=7749081352091249860
-- https://www.govinfo.gov/content/pkg/SERIALSET-09863_00_00-002-0134-0000/pdf/SERIALSET-09863_00_00-002-0134-0000.pdf
+- https://www.courtlistener.com/opinion/6957919/moebs-v-potomac-electric-power-co/pdf/
+- https://case-law.vlex.com/vid/moebs-v-potomac-electric-895405016
+
+<details>
+<summary>Source</summary>
 
 > 64 F.2d 702 (1933)
 > Joseph J. MOEBS, Appellant,
@@ -201,14 +293,14 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 > 
 > Affirmed.
 
+</details>
+
 ---
 
 > Potomac Electric Power Co. D.C. P.U.C. (1929)
 
 > 738d Congress, 2d Session - House Document No. 134 - Twenty-first Annual Report Of The Public Utilities Commission Of The District Of Columbia		
 > These causes involved orders of the Public Utilities Commission approving regulations of the Potomac Electric Power Co. prohibiting the resale of electric current. The orders were sustained by the Supreme Court of the District of Columbia and the appeal was argued February 14, 1933, in the Court of Appeals. The Court of Appeals affirmed decision of the lower court on March 27, 1933. ( p.34)
-
----
 
 ### 2024
 #### Hettinger v. Bozzuto Management Company (23-3687)
@@ -217,13 +309,31 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 - https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-03687/pdf/USCOURTS-dcd-1_23-cv-03687-0.pdf
 - https://www.vitallaw.com/news/advertising-d-d-c-dc-tenant-s-complaint-against-property-manager-adequately-states-consumer-protection-violation/ald01109b58e44cf14b47815425a1b8ca31a0?refURL=https%3A%2F%2Fwww.google.com%2F#.
 
-> Public Service Commission’s ban on submetering in § 28–3904(e-1), (f), (f-1)
+<details>
+<summary>Source, Page 7</summary>
 
-> Subcount C involves a slightly different but no less plausible claim.  It alleges that Bozzuto’s practice of charging tenants for utilities that are traditionally covered by the building (e.g., utilities used in common spaces, HVAC, and water heating) is  unfair under the CPPA because tenants are deprived of “safeguards against overbilling” when they pay these charges to Bozzuto rather than to public utility companies.  See Opp. at 20; Compl., ¶¶ 49, 90.  Tenants also have less time to pay a utility bill from Bozzuto than a bill from utility companies, have no means to assess   the accuracy of those common-area utility charges, and face late fees set by Bozzuto that could amount to much more than the actual utility bill.  Id., ¶¶ 51–54.  These allegations, construed in the light most favorable to Plaintiff, state a plausible claim of CPPA violation and thus survive a motion to dismiss.
+> Third, Defendant assessed tenants electricity and/or gas fees using a submetering methodology despite the Public Service Commission’s ban on submetering in residential rental units, in violation of § 28–3904(e-1), (f), (f-1), and the section’s general prohibition on unfair and unlawful acts.  Id., ¶ 92 (Subcounts I–M).
 
-> D. Submetering of Gas and ElectricityThe Court turns next to Plaintiff’s illegal-submetering theory, which is more nuanced than the previous two.  By way of background, submetering is when an owner or landlord of a multi-unit building who is directly billed by utility   companies based on a master meter then measures and charges individual units for their actual utility usage through submeters or other energy-allocation methods.  While the parties do not contest that submetering of water and sewer services is permissible in D.C., the Public Service Commission has long prohibited the submetering of gas and electric   utilities in the District’s residential buildings and requires public-utility companies to include the prohibition in their terms and conditions.  See Compl., ¶ 45; Submetering of Utility Services, Order No. 8700, 8 D.C. P.S.C. 109, 1987 WL 1497036 (D.C. 14 P.S.C. 1987) (PSC March 1987 Order).  In 1987, after undertaking an extensive investigation of the matter, the PSC declined to lift the ban, concluding that submetering in residential dwellingsis “not in the public interest.”  Submetering of Utility Services, Order No. 8897, 8 D.C. P.S.C. 471, 1987 WL 1497078 (D.C. P.S.C. 1987); see also Compl., ¶ 46.  Citing the   PSC ban, Plaintiff alleges that Bozzuto’s practice of submetering and assessing electric and gas utilities is illegal, unfair, and misleading and violates the CPPA.  See Compl., ¶¶ 45–48; 92 (Subcounts I-M).  According to Hettinger, certain types of utilities such as HVAC, water heating, and common-area utilities are traditionally billed to the building and covered by the tenants’ fixed rent.  Id., ¶ 20.  Bozzuto, however, “bucks this traditional practice” and requires tenants to pay an additional utility fee to cover these costs.  Id., ¶ 21. Tenants are thus required to pay for the electricity used by the HVAC system in their units and for the gas used for unit-level water heating.  Id., ¶ 32.  Since the HVAC and heating charges are typically measured by the building’s public meter and billed to the building, id., ¶ 20,  Defendant uses private submeters to track the unit-level usage of electricity and gas and to calculate each unit’s HVAC and heating fees.  Id., ¶¶ 48; 70–71.  Plaintiff alleges that Bozzuto lacks the legal authority to assess these fees on a submetering basis, id., ¶ 92 (Subcounts I-K, M), and that such a practice is unfair because unregulated utility charges pose risk to consumers.  Id. (Subcount L).  Defendant does not dispute that the PSC bans submetering in residential buildings but rejoins that the ban does not apply to it since the agency’s jurisdiction is limited to electrical and gas companies.  See MTD at 11–12.  It further argues that it does not engage in “master-metered submetering,” and that Plaintiff failed to allege that any such submetering is occurring.  Id. at 12–13.  Bozzuto further submits that “billing of residents is direct from the utilities to the 
-> 15 residents, through the billing contractor Conservice, [and] based on the resident’s actual usage.” Id. at 12.  Consider first Hettinger’s factual allegations.  Contrary to Defendant’s argument, she does allege that Bozzuto engages in master-metered submetering.  See Compl., ¶¶ 20 (suggesting that “traditional system,” in which HVAC and water heating are often billed to building’s public meter and included in fixed rent, is “contrary to Bozzuto’s practices”); 47–48 (alleging that Bozzuto uses private submeters to allocate costs of tenants’ gas and electric utilities, including in NOVEL South Capitol); 58 (“At N[OVEL] South, Bozzuto engages in Straight Submetering of HVAC, water and sewer services.”).  The Utility Addendum and the monthly Conservice bills, moreover, explicitly state that electricity used by the HVAC system is submetered.  See Lease Contract at 9–10 (providing that while tenant must pay for electric service directly to the utility service provider, she must also pay for “HVAC usage,” which is “sub-metered per unit and [] billed to resident account through Conservice monthly in arrears”); see also Plaintiff’s September 2021 Monthly Statement at 2 (“HVAC service is provided by Pepco. Your submetering system measures the amount of electricity used by the HVAC system in your unit. . . . You are billed according to that consumption multiplied by the average electric rate of the local utility provider.”); Compl., ¶ 70 n.28.  Based on these alleged facts,   Plaintiff’s theory that Bozzuto engages in private submetering to tabulate and charge tenants for additional electricity and gas utility is plausible and must be credited as true by the Court.   Hettinger is not home free, however, because whether she sufficiently alleges   CPPA violations based on submetering is  a different question.  Four of her subcounts posit thatBozzuto’s    submetering practice is illegal or that by not disclosing to tenants that it had no legal authority to assess electricity on a submetering basis, it violates the CPPA’s prohibition on 
+</details>
 
-> 16 illegal acts and misrepresentations.  Id., ¶ 92 (Subcounts I-K, M).  As Defendant points out, however, it is doubtful that the PSC’s ban on submetering in residential dwellings applies to and is privately actionable against property-management companies like itself.  See MTD at    11–12.  The PSC’s jurisdiction is limited to the supervision of gas and electrical companies, see D.C. Code § 34-301(1)-(3), and does not extend to regulation of landlord-tenant relationships or the “methods that building owners choose to adopt for utility billing.”  MTD at    11; see alsoSubmetering of Utility Services, Order No. 9213, 10 D.C. P.S.C. 248, 1989 WL 1786075 (D.C. P.S.C. 1989)(PSC 1989 Order) (“The Commission regulates gas and electrical corporations doing business in the District of Columbia.  Owners of master-metered buildings, who may choose to submeter, do not fit within the definition of such corporations.”) (internal citations omitted).  Hettinger nevertheless invites the Court to apply the PSC ban to Bozzuto because doing so “would effectuate [the] purpose” of the ban and address the PSC’s concern that “submetering could create the situation in which a landlord . . . could profit at the expense of tenants.”  Opp. at 22 (quoting PSC March 1987 Order).   The Court will not take up Plaintiff’s invitation.  As the PSC recognizes in its 1989 order, the agency is “a creature of statute” and cannot “act outside the scope of its statutory authority.”   See PSC 1989 Order ( citing Chesapeake & Potomac Telephone Co. v. Public Service Commission, 378 A.2d 1085 (D.C. 1977)).    Its ban on submetering thus does not apply directly to property-management companies, which fall outside of its regulatory perimeter.  And while public-utility companies have incorporated the submetering ban in their general terms and conditions with their customers (including building managers), see Compl., ¶ 45 (citing Pepco’s general terms and conditions, which prohibit customers from remetering or submetering electricservice),  Plaintiff has not pointed to anything to show that the breach of those terms by building 
+<details>
+<summary>Source, Pages 11–17</summary>
 
-> 17 managers is enforceable by a private third party like herself.  Her claims that are premised on the illegality of the submetering practice (Subcounts I, J, K, and M) must therefore be dismissed.   All hope is not yet lost for Plaintiff’s    submetering theory.  While the PSC ban does not reach Defendant to make its submetering practice per se illegal, Plaintiff’s claim that such practice is nevertheless unfair, id., ¶ 92 (Subcount L), may still proceed.  Because submetering by a landlord removes tenants from protections set by the PSC against public-utility companies, see PSC March 1987 Order, a reasonable tenant may find this practice unfair.  See D.C. Code §§ 28-3904; Pearson, 961 A.2d at 1075.  In the instant case, Bozzuto’s submetering practice is  evenmore susceptible to such an unfairness finding because Defendant did not inform tenants of the additional utility charge until lease signing and because its charging of additional gas and electric utilities in the form of water heating and HVAC fees   is  potentially misleading and deceptive.
+> Subcount C involves a slightly different but no less plausible claim.  It alleges that Bozzuto’s practice of charging tenants for utilities that are traditionally covered by the building (e.g., utilities used in common spaces, HVAC, and water heating) is unfair under the CPPA because tenants are deprived of “safeguards against overbilling” when they pay these charges to Bozzuto rather than to public utility companies.  See Opp. at 20; Compl., ¶¶ 49, 90.  Tenants also have less time to pay a utility bill from Bozzuto than a bill from utility companies, have no means to assess the accuracy of those common-area utility charges, and face late fees set by Bozzuto that could amount to much more than the actual utility bill.  Id., ¶¶ 51–54.  These allegations, construed in the light most favorable to Plaintiff, state a plausible claim of CPPA violation and thus survive a motion to dismiss. The Court consequently concludes that Subcounts A, B, and C may proceed.   
+
+> <ins>D. Submetering of Gas and Electricity</ins>
+> The Court turns next to Plaintiff’s illegal-submetering theory, which is more nuanced than the previous two.  By way of background, submetering is when an owner or landlord of a multi-unit building who is directly billed by utility companies based on a master meter then measures and charges individual units for their actual utility usage through submeters or other energy-allocation methods.  While the parties do not contest that submetering of water and sewer services is permissible in D.C., the Public Service Commission has long prohibited the submetering of gas and electric utilities in the District’s residential buildings and requires public-utility companies to include the prohibition in their terms and conditions.  See Compl., ¶ 45; Submetering of Utility Services, Order No. 8700, 8 D.C. P.S.C. 109, 1987 WL 1497036 (D.C. 14 P.S.C. 1987) (PSC March 1987 Order).  In 1987, after undertaking an extensive investigation of the matter, the PSC declined to lift the ban, concluding that submetering in residential dwellings is “not in the public interest.”  Submetering of Utility Services, Order No. 8897, 8 D.C. P.S.C. 471, 1987 WL 1497078 (D.C. P.S.C. 1987); see also Compl., ¶ 46.
+
+Citing the PSC ban, Plaintiff alleges that Bozzuto’s practice of submetering and assessing electric and gas utilities is illegal, unfair, and misleading and violates the CPPA.  See Compl., ¶¶ 45–48; 92 (Subcounts I-M).  According to Hettinger, certain types of utilities such as HVAC, water heating, and common-area utilities are traditionally billed to the building and covered by the tenants’ fixed rent.  Id., ¶ 20.  Bozzuto, however, “bucks this traditional practice” and requires tenants to pay an additional utility fee to cover these costs.  Id., ¶ 21. Tenants are thus required to pay for the electricity used by the HVAC system in their units and for the gas used for unit-level water heating.  Id., ¶ 32.  Since the HVAC and heating charges are typically measured by the building’s public meter and billed to the building, id., ¶ 20,  Defendant uses private submeters to track the unit-level usage of electricity and gas and to calculate each unit’s HVAC and heating fees.  Id., ¶¶ 48; 70–71.  Plaintiff alleges that Bozzuto lacks the legal authority to assess these fees on a submetering basis, id., ¶ 92 (Subcounts I-K, M), and that such a practice is unfair because unregulated utility charges pose risk to consumers.  Id. (Subcount L).
+
+Defendant does not dispute that the PSC bans submetering in residential buildings but rejoins that the ban does not apply to it since the agency’s jurisdiction is limited to electrical and gas companies.  See MTD at 11–12.  It further argues that it does not engage in “master-metered submetering,” and that Plaintiff failed to allege that any such submetering is occurring.  Id. at 12–13.  Bozzuto further submits that “billing of residents is direct from the utilities to the residents, through the billing contractor Conservice, [and] based on the resident’s actual usage.” Id. at 12.
+
+Consider first Hettinger’s factual allegations.  Contrary to Defendant’s argument, she does allege that Bozzuto engages in master-metered submetering.  See Compl., ¶¶ 20 (suggesting that “traditional system,” in which HVAC and water heating are often billed to building’s public meter and included in fixed rent, is “contrary to Bozzuto’s practices”); 47–48 (alleging that Bozzuto uses private submeters to allocate costs of tenants’ gas and electric utilities, including in NOVEL South Capitol); 58 (“At N[OVEL] South, Bozzuto engages in Straight Submetering of HVAC, water and sewer services.”).  The Utility Addendum and the monthly Conservice bills, moreover, explicitly state that electricity used by the HVAC system is submetered.  See Lease Contract at 9–10 (providing that while tenant must pay for electric service directly to the utility service provider, she must also pay for “HVAC usage,” which is “sub-metered per unit and [] billed to resident account through Conservice monthly in arrears”); see also Plaintiff’s September 2021 Monthly Statement at 2 (“HVAC service is provided by Pepco. Your submetering system measures the amount of electricity used by the HVAC system in your unit. . . . You are billed according to that consumption multiplied by the average electric rate of the local utility provider.”); Compl., ¶ 70 n.28.  Based on these alleged facts, Plaintiff’s theory that Bozzuto engages in private submetering to tabulate and charge tenants for additional electricity and gas utility is plausible and must be credited as true by the Court.
+
+Hettinger is not home free, however, because whether she sufficiently alleges CPPA violations based on submetering is a different question.  Four of her subcounts posit that Bozzuto’s submetering practice is illegal or that by not disclosing to tenants that it had no legal authority to assess electricity on a submetering basis, it violates the CPPA’s prohibition on illegal acts and misrepresentations.  Id., ¶ 92 (Subcounts I-K, M).  As Defendant points out, however, it is doubtful that the PSC’s ban on submetering in residential dwellings applies to and is privately actionable against property-management companies like itself.  See MTD at 11–12.  The PSC’s jurisdiction is limited to the supervision of gas and electrical companies, see D.C. Code § 34-301(1)-(3), and does not extend to regulation of landlord-tenant relationships or the “methods that building owners choose to adopt for utility billing.”  MTD at 11; see also Submetering of Utility Services, Order No. 9213, 10 D.C. P.S.C. 248, 1989 WL 1786075 (D.C. P.S.C. 1989)(PSC 1989 Order) (“The Commission regulates gas and electrical corporations doing business in the District of Columbia.  Owners of master-metered buildings, who may choose to submeter, do not fit within the definition of such corporations.”) (internal citations omitted).  Hettinger nevertheless invites the Court to apply the PSC ban to Bozzuto because doing so “would effectuate [the] purpose” of the ban and address the PSC’s concern that “submetering could create the situation in which a landlord . . . could profit at the expense of tenants.”  Opp. at 22 (quoting PSC March 1987 Order).
+
+The Court will not take up Plaintiff’s invitation.  As the PSC recognizes in its 1989 order, the agency is “a creature of statute” and cannot “act outside the scope of its statutory authority.”  See PSC 1989 Order (citing Chesapeake & Potomac Telephone Co. v. Public Service Commission, 378 A.2d 1085 (D.C. 1977)).  Its ban on submetering thus does not apply directly to property-management companies, which fall outside of its regulatory perimeter.  And while public-utility companies have incorporated the submetering ban in their general terms and conditions with their customers (including building managers), see Compl., ¶ 45 (citing Pepco’s general terms and conditions, which prohibit customers from remetering or submetering electricservice),  Plaintiff has not pointed to anything to show that the breach of those terms by building managers is enforceable by a private third party like herself.  Her claims that are premised on the illegality of the submetering practice (Subcounts I, J, K, and M) must therefore be dismissed.
+
+All hope is not yet lost for Plaintiff’s submetering theory.  While the PSC ban does not reach Defendant to make its submetering practice per se illegal, Plaintiff’s claim that such practice is nevertheless unfair, id., ¶ 92 (Subcount L), may still proceed.  Because submetering by a landlord removes tenants from protections set by the PSC against public-utility companies, see PSC March 1987 Order, a reasonable tenant may find this practice unfair.  See D.C. Code §§ 28-3904; Pearson, 961 A.2d at 1075.  In the instant case, Bozzuto’s submetering practice is  evenmore susceptible to such an unfairness finding because Defendant did not inform tenants of the additional utility charge until lease signing and because its charging of additional gas and electric utilities in the form of water heating and HVAC fees is  potentially misleading and deceptive.
+
+</details>
