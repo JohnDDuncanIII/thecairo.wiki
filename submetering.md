@@ -3,8 +3,12 @@
 
 https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers
 
+[SUBMETERING_CASE_WON_BY_POWER_.pdf](https://github.com/user-attachments/files/20661008/SUBMETERING_CASE_WON_BY_POWER_.pdf)
+
 <details>
 <summary>Source</summary>
+
+![SUBMETERING_CASE_WON_BY_POWER_](https://github.com/user-attachments/assets/619f1aee-28b2-413d-920d-17967fcace53)
 
 > In two opinions issued yesterday. the District Court of Appeals first affirmed and then reaffirmed a decision of the District Supreme Court holding that the Potomac Electric Power Co. was within tis rights when it attempted to regulate the resale of electric current through "submetering."
 >
@@ -154,7 +158,15 @@ https://www.govinfo.gov/content/pkg/SERIALSET-09174_00_00-002-0045-0000/pdf/SERI
 
 </details>
 
----
+<details>
+<summary>Source, Page 7</summary>
+
+> The following opinions were rendered during the calendar year: 
+> ...
+> June 15. Upon the right of an apartment house owner to install a master meter and sell electric current through submeters to his
+tenants. 
+
+</details>
 
 Formal Case No. 152, In the Matter of a Reduction in the Rates of the Potomac Electric Power Company; Order No. 737 at 12, rel. December 31, 1928.
 
@@ -164,6 +176,41 @@ Formal Case No. 152, In the Matter of a Reduction in the Rates of the Potomac El
 > GENERAL TERMS AND CONDITIONS
 > General terms and conditions which are a part of the agreement between the consumer and the company for the furnishing of electric service.
 > 1. The consumer agrees not to use the current for any purpose or for any additional equipment other than that provided for in this contract without first having notified the company in writing and having received the company’s consent thereto. It is expressly understood and agreed that electric service furnished to the consumer shall be for his (her or their) own use and may not be remetered (or submetered) by the consumer for the purpose of selling electric service to another or others.
+
+</details>
+
+---
+
+### 1929
+#### SEVENTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA 
+
+https://www.govinfo.gov/content/pkg/SERIALSET-09301_00_00-002-0454-0000/pdf/SERIALSET-09301_00_00-002-0454-0000.pdf
+
+<details>
+<summary>Source, Page 5</summary>
+
+> February 28, 1929, the commission rendered its opinion in the matter of submetering electric energy. (Order No. 748, formal case
+No. 203.)1
+
+> 1 Reports and orders in formal cases are printed beginning on page 74, and other orders beginning on page 30. Both are arranged according to date.
+
+</details>
+
+<details>
+<summary>Source, Pages 10-11</summary>
+
+> Four bills in equity were filed to set aside orders of the commission, namely, Myron P. Lewis et al. (Equity No. 49753); James L. Karrick (Equity No. 49755); Washington Convention Hall Co. (Equity No. 49756); and Crandall Realty Co. (Equity No. 49757). In each of these cases, upon motion in behalf of the commission, the same were dismissed with costs. The plaintiffs in these cases filed bills in equity to set aside and vacate an order of the Public Utilities Commission which approved a form of contract of the Potomac Electric Power
+Co., which contract provided, among other things, that one who received electric energy from the power company is required to use the same for his or their own use and not to remeter or submeter the same. A motion to dismiss was filed on behalf of the Public Utilities Commission which, after argument and hearing, the court granted. 
+> The following formal opinions were rendered: 
+> February 21. In the matter of whether the practice of submetering electric energy should be discontinued. 
+
+</details
+
+<details>
+<summary>Source, Pages 77-78</summary>
+
+> Order No. 748, FEBRUARY 28, 1929.
+> In the matter of the consideration whether the practice of submetering electric energy should be discontinued. (Formal case No. 203.) By the Commission: After due notice to all interested parties a hearing was held on December 12, 13, 17, and 18, 1928, to consider whether the practice of sub- metering electric energy should be discontinued. The Adams Building Trust, James L. Karrick, Washington Convention Hall Building, Washington Arcade Co., Joesph H. Himes Co., and Joseph J. Moebs entered protests against this commission interfering in any way with the practice of submetering electric current. Mrs. Augusta W. Bispham, Mrs. Sophie W. Coolidge, and Mrs. Lavinia D.Hoff, and the people’s counsel protested against the continuance of the practice. This commission finds from the evidence that it has been the practice of a num- ber of building owners in the District of Columbia to purchase electric energy for their use and for the use of tenants and to sell a part of such energy to their tenants on a measured basis of rates which yield a profit to the building owners. While many of the building owners state that their policy has been to follow the rate schedules adopted by this commission, in some instances the rates at which such energy has been sold have been higher, and in some lower, than the rates at which the individual tenants could purchase the current from the Potomac Electric Power Co. The wires, meters, and other appliances used by said building owners in furnishing energy to their tenants are their own property, the meters having been purchased in some instances through the Potomac Electric Power Co. and/or at the solicitation of agents of that company. That the current purchased and resold has in some cases (apartment houses) been purchased under schedules intended for commercial purposes only but on resale has been used for residential lighting. That some building owners have ceased the generation of current for sale to tenants and have purchased current from the Potomac Electric Power Co. for that purpose, but propose to resume the generation of current if they are not permitted to resell current which they so purchase. That efforts have been made by a New York corporation to enter into arrange- ments with building owners whereby the current required by the buildings would be purchased from the Potomac Electric Power Co. through a master meter and then, through submeters furnished, serviced, and read by the said New York corporation, current would be resold to tenants at higher rates and the profits arising therefrom would be divided between the building owner and the said New York corporation. The commission is of the opinion that it was the intent of Congress in passing the act creating this commission (37 Stats. 974) that rates and schedules should be prescribed and regulations for their use adopted to the end that all persons similarly situated should receive the same treatment. Rates and schedules have been fixed for electric service for various uses. For example, Schedule A rates apply to any residential use, Schedule K rates apply to any residential use other than lighting, Schedule B rates apply to any commercial use other than lighting, ete. The Potomac Electric Power Co., the only known ‘‘electrical corporation” operating in the District of Columbia, submitted for approval by this commission a regulation under the heading ‘‘ General terms and conditions’ in its schedule of rates for 1929 requiring prospective customers to agree that the electric service to be furnished is for their own use and not be remetered for sale to others. This regulation was approved in Order No. 737, dated December 31, 1928, and reads as follows: ; “1. The consumer agrees not to use the current for any purpose or for any additional equipment other than that provided for in this contract without first having notified the company in writing and having received the company’s consent thereto. It is expressly understood and agreed that electric service furnished to the consumer shall be for his (her or their) own use and may not be
 
 </details>
 
