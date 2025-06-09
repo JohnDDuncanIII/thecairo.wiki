@@ -362,16 +362,129 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 > <ins>D. Submetering of Gas and Electricity</ins>
 > The Court turns next to Plaintiff’s illegal-submetering theory, which is more nuanced than the previous two.  By way of background, submetering is when an owner or landlord of a multi-unit building who is directly billed by utility companies based on a master meter then measures and charges individual units for their actual utility usage through submeters or other energy-allocation methods.  While the parties do not contest that submetering of water and sewer services is permissible in D.C., the Public Service Commission has long prohibited the submetering of gas and electric utilities in the District’s residential buildings and requires public-utility companies to include the prohibition in their terms and conditions.  See Compl., ¶ 45; Submetering of Utility Services, Order No. 8700, 8 D.C. P.S.C. 109, 1987 WL 1497036 (D.C. 14 P.S.C. 1987) (PSC March 1987 Order).  In 1987, after undertaking an extensive investigation of the matter, the PSC declined to lift the ban, concluding that submetering in residential dwellings is “not in the public interest.”  Submetering of Utility Services, Order No. 8897, 8 D.C. P.S.C. 471, 1987 WL 1497078 (D.C. P.S.C. 1987); see also Compl., ¶ 46.
 
-Citing the PSC ban, Plaintiff alleges that Bozzuto’s practice of submetering and assessing electric and gas utilities is illegal, unfair, and misleading and violates the CPPA.  See Compl., ¶¶ 45–48; 92 (Subcounts I-M).  According to Hettinger, certain types of utilities such as HVAC, water heating, and common-area utilities are traditionally billed to the building and covered by the tenants’ fixed rent.  Id., ¶ 20.  Bozzuto, however, “bucks this traditional practice” and requires tenants to pay an additional utility fee to cover these costs.  Id., ¶ 21. Tenants are thus required to pay for the electricity used by the HVAC system in their units and for the gas used for unit-level water heating.  Id., ¶ 32.  Since the HVAC and heating charges are typically measured by the building’s public meter and billed to the building, id., ¶ 20,  Defendant uses private submeters to track the unit-level usage of electricity and gas and to calculate each unit’s HVAC and heating fees.  Id., ¶¶ 48; 70–71.  Plaintiff alleges that Bozzuto lacks the legal authority to assess these fees on a submetering basis, id., ¶ 92 (Subcounts I-K, M), and that such a practice is unfair because unregulated utility charges pose risk to consumers.  Id. (Subcount L).
+> Citing the PSC ban, Plaintiff alleges that Bozzuto’s practice of submetering and assessing electric and gas utilities is illegal, unfair, and misleading and violates the CPPA.  See Compl., ¶¶ 45–48; 92 (Subcounts I-M).  According to Hettinger, certain types of utilities such as HVAC, water heating, and common-area utilities are traditionally billed to the building and covered by the tenants’ fixed rent.  Id., ¶ 20.  Bozzuto, however, “bucks this traditional practice” and requires tenants to pay an additional utility fee to cover these costs.  Id., ¶ 21. Tenants are thus required to pay for the electricity used by the HVAC system in their units and for the gas used for unit-level water heating.  Id., ¶ 32.  Since the HVAC and heating charges are typically measured by the building’s public meter and billed to the building, id., ¶ 20,  Defendant uses private submeters to track the unit-level usage of electricity and gas and to calculate each unit’s HVAC and heating fees.  Id., ¶¶ 48; 70–71.  Plaintiff alleges that Bozzuto lacks the legal authority to assess these fees on a submetering basis, id., ¶ 92 (Subcounts I-K, M), and that such a practice is unfair because unregulated utility charges pose risk to consumers.  Id. (Subcount L).
 
-Defendant does not dispute that the PSC bans submetering in residential buildings but rejoins that the ban does not apply to it since the agency’s jurisdiction is limited to electrical and gas companies.  See MTD at 11–12.  It further argues that it does not engage in “master-metered submetering,” and that Plaintiff failed to allege that any such submetering is occurring.  Id. at 12–13.  Bozzuto further submits that “billing of residents is direct from the utilities to the residents, through the billing contractor Conservice, [and] based on the resident’s actual usage.” Id. at 12.
+> Defendant does not dispute that the PSC bans submetering in residential buildings but rejoins that the ban does not apply to it since the agency’s jurisdiction is limited to electrical and gas companies.  See MTD at 11–12.  It further argues that it does not engage in “master-metered submetering,” and that Plaintiff failed to allege that any such submetering is occurring.  Id. at 12–13.  Bozzuto further submits that “billing of residents is direct from the utilities to the residents, through the billing contractor Conservice, [and] based on the resident’s actual usage.” Id. at 12.
 
-Consider first Hettinger’s factual allegations.  Contrary to Defendant’s argument, she does allege that Bozzuto engages in master-metered submetering.  See Compl., ¶¶ 20 (suggesting that “traditional system,” in which HVAC and water heating are often billed to building’s public meter and included in fixed rent, is “contrary to Bozzuto’s practices”); 47–48 (alleging that Bozzuto uses private submeters to allocate costs of tenants’ gas and electric utilities, including in NOVEL South Capitol); 58 (“At N[OVEL] South, Bozzuto engages in Straight Submetering of HVAC, water and sewer services.”).  The Utility Addendum and the monthly Conservice bills, moreover, explicitly state that electricity used by the HVAC system is submetered.  See Lease Contract at 9–10 (providing that while tenant must pay for electric service directly to the utility service provider, she must also pay for “HVAC usage,” which is “sub-metered per unit and [] billed to resident account through Conservice monthly in arrears”); see also Plaintiff’s September 2021 Monthly Statement at 2 (“HVAC service is provided by Pepco. Your submetering system measures the amount of electricity used by the HVAC system in your unit. . . . You are billed according to that consumption multiplied by the average electric rate of the local utility provider.”); Compl., ¶ 70 n.28.  Based on these alleged facts, Plaintiff’s theory that Bozzuto engages in private submetering to tabulate and charge tenants for additional electricity and gas utility is plausible and must be credited as true by the Court.
+> Consider first Hettinger’s factual allegations.  Contrary to Defendant’s argument, she does allege that Bozzuto engages in master-metered submetering.  See Compl., ¶¶ 20 (suggesting that “traditional system,” in which HVAC and water heating are often billed to building’s public meter and included in fixed rent, is “contrary to Bozzuto’s practices”); 47–48 (alleging that Bozzuto uses private submeters to allocate costs of tenants’ gas and electric utilities, including in NOVEL South Capitol); 58 (“At N[OVEL] South, Bozzuto engages in Straight Submetering of HVAC, water and sewer services.”).  The Utility Addendum and the monthly Conservice bills, moreover, explicitly state that electricity used by the HVAC system is submetered.  See Lease Contract at 9–10 (providing that while tenant must pay for electric service directly to the utility service provider, she must also pay for “HVAC usage,” which is “sub-metered per unit and [] billed to resident account through Conservice monthly in arrears”); see also Plaintiff’s September 2021 Monthly Statement at 2 (“HVAC service is provided by Pepco. Your submetering system measures the amount of electricity used by the HVAC system in your unit. . . . You are billed according to that consumption multiplied by the average electric rate of the local utility provider.”); Compl., ¶ 70 n.28.  Based on these alleged facts, Plaintiff’s theory that Bozzuto engages in private submetering to tabulate and charge tenants for additional electricity and gas utility is plausible and must be credited as true by the Court.
 
-Hettinger is not home free, however, because whether she sufficiently alleges CPPA violations based on submetering is a different question.  Four of her subcounts posit that Bozzuto’s submetering practice is illegal or that by not disclosing to tenants that it had no legal authority to assess electricity on a submetering basis, it violates the CPPA’s prohibition on illegal acts and misrepresentations.  Id., ¶ 92 (Subcounts I-K, M).  As Defendant points out, however, it is doubtful that the PSC’s ban on submetering in residential dwellings applies to and is privately actionable against property-management companies like itself.  See MTD at 11–12.  The PSC’s jurisdiction is limited to the supervision of gas and electrical companies, see D.C. Code § 34-301(1)-(3), and does not extend to regulation of landlord-tenant relationships or the “methods that building owners choose to adopt for utility billing.”  MTD at 11; see also Submetering of Utility Services, Order No. 9213, 10 D.C. P.S.C. 248, 1989 WL 1786075 (D.C. P.S.C. 1989)(PSC 1989 Order) (“The Commission regulates gas and electrical corporations doing business in the District of Columbia.  Owners of master-metered buildings, who may choose to submeter, do not fit within the definition of such corporations.”) (internal citations omitted).  Hettinger nevertheless invites the Court to apply the PSC ban to Bozzuto because doing so “would effectuate [the] purpose” of the ban and address the PSC’s concern that “submetering could create the situation in which a landlord . . . could profit at the expense of tenants.”  Opp. at 22 (quoting PSC March 1987 Order).
+> Hettinger is not home free, however, because whether she sufficiently alleges CPPA violations based on submetering is a different question.  Four of her subcounts posit that Bozzuto’s submetering practice is illegal or that by not disclosing to tenants that it had no legal authority to assess electricity on a submetering basis, it violates the CPPA’s prohibition on illegal acts and misrepresentations.  Id., ¶ 92 (Subcounts I-K, M).  As Defendant points out, however, it is doubtful that the PSC’s ban on submetering in residential dwellings applies to and is privately actionable against property-management companies like itself.  See MTD at 11–12.  The PSC’s jurisdiction is limited to the supervision of gas and electrical companies, see D.C. Code § 34-301(1)-(3), and does not extend to regulation of landlord-tenant relationships or the “methods that building owners choose to adopt for utility billing.”  MTD at 11; see also Submetering of Utility Services, Order No. 9213, 10 D.C. P.S.C. 248, 1989 WL 1786075 (D.C. P.S.C. 1989)(PSC 1989 Order) (“The Commission regulates gas and electrical corporations doing business in the District of Columbia.  Owners of master-metered buildings, who may choose to submeter, do not fit within the definition of such corporations.”) (internal citations omitted).  Hettinger nevertheless invites the Court to apply the PSC ban to Bozzuto because doing so “would effectuate [the] purpose” of the ban and address the PSC’s concern that “submetering could create the situation in which a landlord . . . could profit at the expense of tenants.”  Opp. at 22 (quoting PSC March 1987 Order).
 
-The Court will not take up Plaintiff’s invitation.  As the PSC recognizes in its 1989 order, the agency is “a creature of statute” and cannot “act outside the scope of its statutory authority.”  See PSC 1989 Order (citing Chesapeake & Potomac Telephone Co. v. Public Service Commission, 378 A.2d 1085 (D.C. 1977)).  Its ban on submetering thus does not apply directly to property-management companies, which fall outside of its regulatory perimeter.  And while public-utility companies have incorporated the submetering ban in their general terms and conditions with their customers (including building managers), see Compl., ¶ 45 (citing Pepco’s general terms and conditions, which prohibit customers from remetering or submetering electricservice),  Plaintiff has not pointed to anything to show that the breach of those terms by building managers is enforceable by a private third party like herself.  Her claims that are premised on the illegality of the submetering practice (Subcounts I, J, K, and M) must therefore be dismissed.
+> The Court will not take up Plaintiff’s invitation.  As the PSC recognizes in its 1989 order, the agency is “a creature of statute” and cannot “act outside the scope of its statutory authority.”  See PSC 1989 Order (citing Chesapeake & Potomac Telephone Co. v. Public Service Commission, 378 A.2d 1085 (D.C. 1977)).  Its ban on submetering thus does not apply directly to property-management companies, which fall outside of its regulatory perimeter.  And while public-utility companies have incorporated the submetering ban in their general terms and conditions with their customers (including building managers), see Compl., ¶ 45 (citing Pepco’s general terms and conditions, which prohibit customers from remetering or submetering electricservice),  Plaintiff has not pointed to anything to show that the breach of those terms by building managers is enforceable by a private third party like herself.  Her claims that are premised on the illegality of the submetering practice (Subcounts I, J, K, and M) must therefore be dismissed.
 
-All hope is not yet lost for Plaintiff’s submetering theory.  While the PSC ban does not reach Defendant to make its submetering practice per se illegal, Plaintiff’s claim that such practice is nevertheless unfair, id., ¶ 92 (Subcount L), may still proceed.  Because submetering by a landlord removes tenants from protections set by the PSC against public-utility companies, see PSC March 1987 Order, a reasonable tenant may find this practice unfair.  See D.C. Code §§ 28-3904; Pearson, 961 A.2d at 1075.  In the instant case, Bozzuto’s submetering practice is  evenmore susceptible to such an unfairness finding because Defendant did not inform tenants of the additional utility charge until lease signing and because its charging of additional gas and electric utilities in the form of water heating and HVAC fees is  potentially misleading and deceptive.
+> All hope is not yet lost for Plaintiff’s submetering theory.  While the PSC ban does not reach Defendant to make its submetering practice per se illegal, Plaintiff’s claim that such practice is nevertheless unfair, id., ¶ 92 (Subcount L), may still proceed.  Because submetering by a landlord removes tenants from protections set by the PSC against public-utility companies, see PSC March 1987 Order, a reasonable tenant may find this practice unfair.  See D.C. Code §§ 28-3904; Pearson, 961 A.2d at 1075.  In the instant case, Bozzuto’s submetering practice is  evenmore susceptible to such an unfairness finding because Defendant did not inform tenants of the additional utility charge until lease signing and because its charging of additional gas and electric utilities in the form of water heating and HVAC fees is  potentially misleading and deceptive.
+
+</details>
+
+---
+
+## [Code of the District of Columbia](https://code.dccouncil.gov/dc/council/code)
+### Subtitle IIIA. Electrical and Natural Gas Metering.
+#### Chapter 15A. Installation of Submetering Equipment.
+#### §§ 34-1551 – 34-1553 from DC Code
+
+<details>
+<summary>Source</summary>
+
+> § 34–1551. Definitions.
+> -----------------------
+> 
+> For the purposes of this chapter, the term:
+> 
+> (1) “Building” means all of the individual units served through the same utility-owned meter within a property defined as Class 2 Property under [§ 47-813(c-6)](/us/dc/council/code/sections/47-813#(c-6)).
+> 
+> (2) “Building owner, operator, or manager” means any person or entity responsible for the operation and management of a building.
+> 
+> (3) “Commission” means the Public Service Commission.
+> 
+> (4) “Energy allocation equipment” means any device, other than submetering equipment, used to determine approximate electric or natural gas usage for any nonresidential rental unit within a building.
+> 
+> (5) “Electricity supplier” shall have the same meaning as in [§ 34-1501(17)](/us/dc/council/code/sections/34-1501#(17)).
+> 
+> (6) “Natural gas supplier” shall have the same meaning as in [§ 34-1671.02(12)](/us/dc/council/code/sections/34-1671.02#(12)).
+> 
+> (7) “Nonresidential rental unit” means real property leased for commercial purposes.
+> 
+> (8) “Owner-paid areas” means the portion of the real property for which the owner bears financial responsibility for energy costs, which portions include areas outside individual units or in owner-occupied or shared areas.
+> 
+> (9) “Public utility,” “utility,” or “utility company” shall have the same meaning as in [§ 34-214](/us/dc/council/code/sections/34-214 "§ 34–214. “Public utility”, “utility” or “utility company” defined.").
+> 
+> (10) “Submetering equipment” means equipment used to measure actual electricity or natural gas usage in any nonresidential rental unit when the equipment is not owned or controlled by the electric or natural gas utility serving the building in which the nonresidential rental unit is located.
+> 
+> ([Oct. 22, 2008, D.C. Law 17-250, § 701, 55 DCR 9225](/us/dc/council/laws/17-250#§701 "§ 701.").)
+> 
+> ### Emergency Legislation
+> 
+> For temporary (90 day) addition, see § 701 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
+> 
+> #### Editor's Notes
+> 
+> Section 801 of [D.C. Law 17-250](/us/dc/council/laws/17-250 "D.C. Law 17-250. Clean and Affordable energy Amendment Act of 2008.") provided: “Sec. 801. Applicability. This act shall apply on the later of October 1, 2008, or the effective date of this act.”
+> 
+> * * *
+> 
+> § 34–1552. Commission to promulgate rules, including standards.
+> ---------------------------------------------------------------
+> 
+> (a) The Commission shall promulgate rules, including standards, under which any owner, operator, or manager of a building which is not individually metered for electricity or gas for each nonresidential rental unit may install submetering equipment or energy allocation equipment for the purpose of fairly allocating:
+> 
+> (1) The cost of electrical or gas consumption for each nonresidential rental unit; and
+> 
+> (2) Electrical or gas demand and customer charges made by the utility and electricity and natural gas supplier.
+> 
+> (b) In addition to other appropriate safeguards for the tenant, the rules shall require that a building owner, operator, or manager:
+> 
+> (1) Shall not impose on the tenant any charges over and above the cost per kilowatt hour, cubic foot or therm, plus demand and customer charges, where applicable, which are charged by the utility company, the electricity supplier, and natural gas supplier to the building owner, operator, or manager, including any sales, local utility, or other taxes, if any; provided, that additional service charges permitted by [§ 34-1553](/us/dc/council/code/sections/34-1553 "§ 34–1553. Energy submetering and energy allocation equipment.") may be collected to pay administrative costs and billing; and
+> 
+> (2) Shall maintain adequate records regarding submetering and energy allocation equipment and shall make such records available for inspection by the Commission during reasonable business hours.
+> 
+> (c)(1) For the purposes of Commission enforcement of the rules adopted under this section, building owners, operators, or managers shall be treated as public utilities for the purposes of making a complaint under [§ 34-917](/us/dc/council/code/sections/34-917 "§ 34–917. Utility may make complaint.") and any rules governing the making of complaints adopted under [§ 34-902](/us/dc/council/code/sections/34-902 "§ 34–902. Commission may adopt rules and regulations.").
+> 
+> (2) All submetering equipment shall be subject to the same rules, including standards, established by the Commission for accuracy, testing, and recordkeeping of meters installed by electric or gas utilities and shall be subject to the meter requirements of [§ 34-303](/us/dc/council/code/sections/34-303 "§ 34–303. Inspectors of gas and electric meters; inspection of meters; Commission to make rules and regulations.").
+> 
+> (3) All energy allocation equipment shall be subject to rules, including standards established by the Commission to ensure that such systems result in a reasonable determination of energy use and the resulting costs for each nonresidential rental unit.
+> 
+> (4) Violations of Commission rules and orders issued under this section shall be subject to the penalty provisions set forth in §§ [34-708](/us/dc/council/code/sections/34-708 "§ 34–708. Each day’s default to constitute separate and distinct offense.") and [34-731](/us/dc/council/code/sections/34-731 "§ 34–731. Prosecution for violation of rules.").
+> 
+> (d) In implementing this section, no building owner, operator, or manager shall be considered a public utility engaged in the business of distributing or reselling electricity or gas except as provided in subsection (c) of this section. The building owner, operator, or manager may use submetering or energy allocation equipment solely to allocate the costs of electric or gas service fairly among the tenants using the building.
+> 
+> ([Oct. 22, 2008, D.C. Law 17-250, § 702, 55 DCR 9225](/us/dc/council/laws/17-250#§702 "§ 702.").)
+> 
+> ### Section References
+> 
+> This section is referenced in [§ 34-1553](/us/dc/council/code/sections/34-1553 "§ 34–1553. Energy submetering and energy allocation equipment.").
+> 
+> #### Emergency Legislation
+> 
+> For temporary (90 day) addition, see § 702 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
+> 
+> * * *
+> 
+> § 34–1553. Energy submetering and energy allocation equipment.
+> --------------------------------------------------------------
+> 
+> (a) Energy submetering equipment or energy allocation equipment may be used in a building if it is authorized in the rental agreement or lease for the nonresidential rental unit. All energy submetering equipment and energy allocation equipment shall meet the requirements and standards established and enforced by the Commission pursuant to subsection (b) of this section.
+> 
+> (b)(1) If energy submetering equipment or energy allocation equipment is used in any building, the building owner, operator, or manager shall bill the tenant for electricity or natural gas for the same billing period as the utility, the electricity supplier, or the natural gas supplier serving the building, unless the rental agreement or lease expressly provides otherwise.
+> 
+> (2) A late payment charge shall not be imposed on all amounts, including deferred payment installments, paid by the due date or on amounts in dispute before the Commission. Amounts paid after the due date shall bear a late payment charge of 1%, and an additional late payment charge at the rate of 1 1/2% on the remaining unpaid balance per billing month thereafter.
+> 
+> (c) Energy allocation equipment shall be tested periodically under Commission rules by the building owner, operator, or manager. Upon the request by a tenant, the building owner, operator, or manager shall test the energy allocation equipment without charge. The test shall be conducted without charge to the tenant and shall not be conducted more frequently than once in a 24-month period for the same tenant. The tenant or his designated representative may be present during the testing of the energy allocation equipment. A written report of the results of the test shall be made to the tenant within 10 business days after the completion of the test.
+> 
+> (d) A building owner, operator, or manager shall maintain adequate records regarding energy submetering equipment or energy allocation equipment. A tenant may inspect and copy the records for the nonresidential unit during reasonable business hours at a convenient location within the building. The building owner, operator, or manager may impose and collect a reasonable charge for copying documents, reflecting the actual costs of materials and labor for copying, prior to providing copies of the records to the tenant.
+> 
+> (e) Notwithstanding any enforcement action undertaken by the Commission pursuant to its authority under [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards."), tenants and owners, operators, or managers shall retain any private right of action resulting from any breach of the rental agreement or lease terms required by this section or [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards.").
+> 
+> ([Oct. 22, 2008, D.C. Law 17-250, § 703, 55 DCR 9225](/us/dc/council/laws/17-250#§703 "§ 703.").)
+> 
+> ### Section References
+> 
+> This section is referenced in [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards.").
+> 
+> #### Emergency Legislation
+> 
+> For temporary (90 day) addition, see § 703 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
+> 
+> * * *
 
 </details>
