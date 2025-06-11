@@ -1,5 +1,5 @@
 ## Pepco Meter Error
-### Replacement
+### Meter Replacement
 According to the [2024.03.01 — Pepco Bill](https://drive.google.com/file/d/1DskSsBWRFf_M392YdWUijp091GDtvBUG/view?usp=sharing), "[our] meter was changed on Dec 13 [2023]."
 
 <details>
@@ -15,7 +15,7 @@ According to TNWLC, the meter change—along with the concomitant change in the 
 
 I have seen no evidence which supports TNWLC's assertion, so I can only surmise that the actual panel meter replacement took place on Dec 13th 2023, as stated by Pepco in the aforementioned March 2024 bill.
 
-### Readings
+### Meter Readings
 
 All estimated and actual readings from meter KZD398923137 which took place between February, 20th, 2024–October 17th, 2024 show a value of 000000kWh.
 
@@ -88,7 +88,7 @@ The [2024.11.25 — Pepco Bill](https://drive.google.com/file/d/17CkXToQOyYT-ZKW
 
 </details>
 
-### Chart
+### Usage Chart by kWh
 
 The chart makes no sense because each month's revised kWh usage between Dec 13, 2023 and Oct 17, 2024 were all estimated save for the actual readings taken on Oct 17 2024 and Nov 18 2024.
 
