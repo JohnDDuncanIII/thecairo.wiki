@@ -9,11 +9,13 @@ According to the [2024.03.01 — Pepco Bill](https://drive.google.com/file/d/1Ds
 
 </details>
 
-According to TNWLC, the meter change—along with the concomitant change in the three meter numbers on our Pepco invoices.—occurred in February 2024. See [Cairo Weekly Management Report-04/05/24](https://drive.google.com/file/d/1fI340uBIOskzciUWcIq1AYDws1p-NB6d/view?usp=sharing):
+According to TNWLC, the meter change—along with the concomitant change in the three meter numbers on our Pepco invoices—occurred in February 2024. See [Cairo Weekly Management Report-04/05/24](https://drive.google.com/file/d/1fI340uBIOskzciUWcIq1AYDws1p-NB6d/view?usp=sharing):
 
 > PEPCO has installed new meter (February). Account currently is holding a credit balance with the next meter reading scheduled for April 17th.
 
-I have seen no evidence which supports TNWLC's assertion, so I can only surmise that the actual panel meter replacement took place on Dec 13th 2023, as stated by Pepco in the aforementioned March 2024 bill.
+I have seen no evidence which supports TNWLC's above assertion, so I can only surmise that the actual panel meter replacement took place on Dec 13th 2023, as stated by Pepco in the aforementioned March 2024 bill.
+
+**Summary**: Our master meter was replaced by Pepco 12/13/23.
 
 ### Meter Readings
 
@@ -59,7 +61,7 @@ In the [2024.11.25 — Pepco Bill](https://drive.google.com/file/d/17CkXToQOyYT-
 
 </details>
 
-The [2024.11.25 — Pepco Bill](https://drive.google.com/file/d/17CkXToQOyYT-ZKWvCVe3pKpvpkx1rssg/view?usp=sharing) then revised all invoices issued between December 13, 2023 to November 18, 2024, estimating the amount that they think the Cairo used for each month between February, 20th, 2024 and October 17th, 2024 for meter KZD398923137.
+The [2024.11.25 — Pepco Bill](https://drive.google.com/file/d/17CkXToQOyYT-ZKWvCVe3pKpvpkx1rssg/view?usp=sharing) then revised all invoices issued between December 13, 2023–November 18, 2024, estimating the amount that they think the Cairo used for each month between February, 20th, 2024 and October 17th, 2024 for meter KZD398923137.
 
 <details>
 <summary>Revised Dec 13 2023 – Nov 18 2024 Meter Readings in kWh</summary>
@@ -88,16 +90,20 @@ The [2024.11.25 — Pepco Bill](https://drive.google.com/file/d/17CkXToQOyYT-ZKW
 
 </details>
 
+**Summary**: After 12/13/23 meter replacement, KZD398923137 meter reported 000000kWh used between 12/13/23–10/17/24. In revised 11/25/24 invoice, 10/17/24 actual meter reading was 002837kWh and 11/18/24 actual meter reading was 002967kWh; in revised 11/25/24 invoice, all prior month meter readings were revised from 000000kWh to random estimated amounts between 2/19/24 estimated meter reading of 000333kWh and 9/18/24 estimated meter reading, reflected in chart below.
+
 ### Usage Chart by kWh
 
-The chart makes no sense because each month's revised kWh usage between Dec 13, 2023 and Oct 17, 2024 were all estimated save for the actual readings taken on Oct 17 2024 and Nov 18 2024.
+The chart makes no sense because each month's revised kWh usage between 12/13/2023 and 10/17/2024 were all estimated save for the actual readings taken on 10/17/2024 and 11/18/2024.
 
 ![Screenshot 2025-06-10 at 9 27 08 PM](https://github.com/user-attachments/assets/814da5d5-572f-4982-a6d3-e9cac630a3ab)
 
 As far as the board is aware, Pepco has no way of knowing how much energy was actually used during these intervening months, only the difference between how much total energy for meter KZD398923137 that had been used between December 13, 2023 (000000kWh) and October 18th, 2024 (002837kWh).
 
+**Summary**: All kWh billed by Pepcto to meter KZD398923137 between 12/13/23 and 10/17/24 was 000000kWh. In 11/25/24 revised bill, all readings were estimated, so all kWh reportedly used in months between 12/13/23 and 10/17/24 are inaccurate, leading to the unusual 2024 usage reflected in chart shown above.
+
 ## [GENERAL TERMS AND CONDITIONS FOR FURNISHING ELECTRIC SERVICE IN THE DISTRICT OF COLUMBIA](https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/bltdf7b115ad393d5e9/65d4a85c602413000d2dc980/Pepco_DC_Terms_and_Conditions_clean-_CURRENT-1130_and_1155_EV_Make_Ready_2.19.24.pdf?branch=prod_alias)
-### 6. ACCURACY OF ELECTRIC METERS 
+### 6. ACCURACY OF ELECTRIC METERS
 
 > Whenever a meter tested by the Company or by the Commission is found to have an error in excess of that allowed by the Commission, the provisions for the adjustment of bills set forth in this Section will be observed.
 >
@@ -115,11 +121,18 @@ Either way, Pepco should have only billed **one-half** of the unbilled error for
 
 The [disconnect](https://drive.google.com/file/d/1tcVAvC8b7Zya6xjwkdLN_QMt1F8K_Ng5/view?usp=sharing) notice which was issued to us on 4/8/2025 may have also been improper as the Pepco DC terms and conditions also state "[i]n cases where additional amounts have been billed to the Customer when an undercharge situation has bee found to exist, service will be denied the Customer for non-payment of amounts billed only for that portion of the adjustment applicable to the four (4) months immediately preceding the discovery of the error, unless specifically authorized to do so by the Commission."
 
-The $66,660.03 from the disconnect notice was the remaining amount of the revised January - November 2024 153k amount from November 2024 added to the invoices from January/February 25, meaning that it was improper to issue as only the amounts from the 4 months preceding November 2024 are allowed to be integrated into the charge of the disconnect notice.
+- [12/13/2023-11/18/2024](https://drive.google.com/file/d/17CkXToQOyYT-ZKWvCVe3pKpvpkx1rssg/view?usp=sharing) amount due was $153,496.60
+- 1/6/2025 amount due was $30,824.47
+- 2/4/2025 amount due was $51,173.02,
+, which brought the total amount to $235,494.09. Additionally, the 2/25/2025 amount due was $40,792.12.
+
+The Cairo paid $56,407.24 on 2/19/2025, $76,609.47 on 3/17/2025, and erroneously paid $76,609.47 again on 3/20/2025, leaving an outstanding balance of $66,660.03 ($235,494.09 - $56,407.24 + $40,792.12 - $76,609.47 - $76,609.47 = $66,660.03)
+
+**Summary**: The disconnect notice was improper to issue as only the amounts from the 4 months preceding November 2024 plus charges in 2025 were allowed to be integrated into the charge of the disconnect notice, but the entire revised 12/13/2023–11/18/2024 $153,496.60 amount was integrated into the accounting.
 
 ### Supply
 
-Between 12/13/2023 to 3/19/2024, Pepco did not bill the Cairo any supply costs. Starting on 4/5/2024, Pepco began invoicing supply costs again. The revised [2024.11.25 — Pepco Bill](https://drive.google.com/file/d/17CkXToQOyYT-ZKWvCVe3pKpvpkx1rssg/view?usp=sharing) still did not bill any supply costs between 12/13/2023 to 4/4/2024.
+Between 12/13/2023–3/19/2024, Pepco did not bill the Cairo any supply costs. Starting on 4/5/2024, Pepco began invoicing supply costs again. The revised [2024.11.25 — Pepco Bill](https://drive.google.com/file/d/17CkXToQOyYT-ZKWvCVe3pKpvpkx1rssg/view?usp=sharing) still did not bill any supply costs between 12/13/2023 to 4/4/2024.
 
 <details>
 <summary>December 13, 2023 to March 19, 2024 Supply Charges</summary>
