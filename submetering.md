@@ -383,7 +383,8 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 #### Hettinger v. Bozzuto Management Company (23-3687)
 - https://casetext.com/case/hettinger-v-bozzuto-mgmt
 - https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2023cv03687/262856/19/
-- https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-03687/pdf/USCOURTS-dcd-1_23-cv-03687-0.pdf
+- https://www.govinfo.gov/app/details/USCOURTS-dcd-1_23-cv-03687/
+    - https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-03687/pdf/USCOURTS-dcd-1_23-cv-03687-0.pdf
 - https://www.vitallaw.com/news/advertising-d-d-c-dc-tenant-s-complaint-against-property-manager-adequately-states-consumer-protection-violation/ald01109b58e44cf14b47815425a1b8ca31a0?refURL=https%3A%2F%2Fwww.google.com%2F#.
 
 <details>
