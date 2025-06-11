@@ -161,3 +161,10 @@ This raise was
 > ([PSC](https://edocket.dcpsc.org/apis/api/Filing/download?attachId=222614&guidFileName=fce7d626-c5d5-4321-ba57-40dde8406dee.pdf))
 
 So, while the Cairo could have continued paying 0.09922/kWh until May 2025, we instead paid $0.11996/kWh due to the 2-year 100% green energy supply contract with Direct Energy Business, as negotiated by TNWLC and signed on behalf of all of their portfolio properties. While this led to increased energy costs between April 2024 and June 2025 when compared to the standard Pepco SOS supply rate, it will theoretically assuage our costs from June 2025 until the bulk energy contract with DEB expires in October 2026.
+
+## Sources
+- [2025.03.13 — Cairo Electric Usage and Score Analysis](https://docs.google.com/spreadsheets/d/1rpPNhvJfgax30Q8w3huwq8uQddCMBO-K/edit?gid=295762561)
+- [Pepco Bill Data](https://docs.google.com/spreadsheets/d/1Y6RNEzO4pqs5V5jlVL0BJy4v37tDcsqVmfSt825Ua20/edit?gid=62260000#gid=62260000)
+- [Pepco Bills](https://docs.google.com/document/d/1ScJ18XAZPqVM1hDpJeXvlubkvvbylRtJ/)
+- [[PEPCO] — Payment Plan Balanced per Unit](https://docs.google.com/spreadsheets/d/1vO-9xDn1zFr-QhFWWGrasudrGsrYqr-ycwU6Q3nFOBI/)
+- [[Research] — Billing methods for building utilities](https://docs.google.com/spreadsheets/d/1FZhg3V4gfrH8lmEG2JjxPUUpxgqIJ-jMWWiZbHIGVzM/)
