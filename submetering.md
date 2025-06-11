@@ -132,6 +132,32 @@ Page 16 ([pdf](https://github.com/user-attachments/files/20661008/SUBMETERING_CA
 > But Graham said tenants in rent-controlled apartment buildings should be better informed about the sub-meter legalization proposal that was added to the bill. He wanted to remove it from the bill and have a hearing. Brown argued that the sub-meters also could harm small-business owners leasing units in large buildings.
 >
 > The debate within the committee, which includes Marion Barry (D-Ward 8) and Tommy Wells (D-Ward 6), finally ended when Cheh realized she had the authority as chairman to simply withdraw the bill from consideration.
+>
+> Shaun Pharr, senior vice president of government affairs for the Apartment and Office Building Association, said he was disappointed that the sub-metering issue appeared to stop the bill from getting out of committee. The association approached Cheh with the idea after she introduced her legislation as a way for residents to save even more energy, he said.
+>
+> "The rent control issue that was raised . . . is a complete red herring," he said.
+>
+> Under rent control laws, a landlord would have to go through a "reduction of services" hearing before installing sub-meters, Pharr said. Rents would be reduced to balance the utilities, he said.
+
+
+[W. Shaun Pharr](https://www.aoba-metro.org/professional-members/w-shaun-pharr)
+```
+Senior Policy Advisor, Government Affairs
+1025 Connecticut Avenue Northwest Suite 1005 Washington, District Of Columbia 20036 United States
+(202) 296-3390
+```
+
+[Kwame R. Brown](https://en.wikipedia.org/wiki/Kwame_R._Brown)
+
+> In the midst of a significant revenue shortfall for the District, as chairman-elect of the Council, Brown requested the District order a Lincoln Navigator L for his use.[25] The vehicle costs the city $1,963.28 a month to lease and it was shown that Brown rejected an earlier model that did not have a "black on black" interior.[26]
+
+> On June 6, 2012, Federal prosecutors charged D.C. Council Chairman Kwame Brown with one count of bank fraud in U.S. District Court.[3] He resigned from the council later that day.[3] The following day, Brown was charged with misdemeanor unlawful cash campaign expenditures for violating the District's election law that prohibits cash campaign expenditures in excess of $50.[27] Brown pled guilty on June 8, 2012, to the bank fraud charge, a felony, in the U.S. District Court for the District of Columbia. Also that day, he pled guilty in the Superior Court of the District of Columbia to the campaign finance violation, a misdemeanor. He was sentenced to one day in jail, six months of home detention on a federal charge of bank fraud. He also was ordered to perform 480 hours of community service.[28] The investigation by the FBI implicated Brown's brother, Che, who was sentenced to prison for bank fraud.[29]
+
+[Jim Graham](https://en.wikipedia.org/wiki/Jim_Graham)
+
+> On September 24, 2009, Graham's Chief of Staff, Ted Loza, was arrested by the FBI and charged with two counts of accepting bribes.[11] The indictment alleges that Loza accepted two payments and promised to promote the legislation and policies concerning D.C. taxi cabs that the alleged briber wanted. Graham was the chairman of the committee that oversees taxi cab regulation, but voluntarily gave up oversight of cabs after Loza's arrest.
+
+> The District of Columbia Board of Ethics and Government Accountability found substantial evidence that Graham asked a developer to withdraw its bid for a real estate project so that another firm, who had donated to Graham, could win the bid.[12] In exchange, Graham offered to support the firm's bid for a lottery contract, violating the District employees code of conduct.[12] The District Council also reprimanded Graham for his inappropriate actions.[13] Graham described his actions as political horsetrading rather than anything illegal or unethical.[14]
 
 </details>
 
@@ -415,6 +441,110 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 > All hope is not yet lost for Plaintiff’s submetering theory.  While the PSC ban does not reach Defendant to make its submetering practice per se illegal, Plaintiff’s claim that such practice is nevertheless unfair, id., ¶ 92 (Subcount L), may still proceed.  Because submetering by a landlord removes tenants from protections set by the PSC against public-utility companies, see PSC March 1987 Order, a reasonable tenant may find this practice unfair.  See D.C. Code §§ 28-3904; Pearson, 961 A.2d at 1075.  In the instant case, Bozzuto’s submetering practice is  evenmore susceptible to such an unfairness finding because Defendant did not inform tenants of the additional utility charge until lease signing and because its charging of additional gas and electric utilities in the form of water heating and HVAC fees is  potentially misleading and deceptive.
 
 </details>
+
+---
+
+## [2017 Energy Conservation Code District of Columbia](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Energy%20Code.pdf)
+
+The Cairo is 12 stories, has a gross floor area of 135,733 square feet, and a tax record floor area of 96,026 square feet.
+
+The "Commercial" section of the 2017 DC Energy Conservation Code (DC ECC) applies to all buildings **except low-rise residential buildings** and multifamily buildings 3 stories or less above grade — essentially anything that falls under ASHRAE 90.1 (i.e., not "low-rise residential"). This classification aligns with ASHRAE 90.1 and the International Energy Conservation Code (IECC).
+
+**Excluded from Commercial Requirements**
+- **Low-rise residential buildings**, defined as:
+  - Single-family homes
+  - Multifamily buildings **three stories or fewer** above grade
+
+**Included in Commercial Requirements**
+- **Multifamily residential buildings four stories or more** (e.g., high-rise condos or apartments)
+- **All non-residential buildings**, such as:
+  - Office buildings
+  - Retail stores
+  - Warehouses
+  - Schools
+  - Hospitals
+  - Hotels
+- **Mixed-use buildings** with non-residential occupancies or four+ stories of residential units
+
+**Summary:** If a building is more than three stories of residential use or includes any non-residential occupancy, it must comply with the **Commercial** provisions of the 2017 DC ECC. The Cairo, a 12 story multifamily residential condominium, meets this minimum threshold and thus must abide by these provisions during major HVAC, electrical, and metering projects. ASHRAE 90.1 can be costly since it requires electrical submetering.
+
+Effective May 29, 2020
+
+<details>
+<summary>Source, Pages C-1-13-14</summary>
+
+> ANSI/ASHRAE/IES Standard 90.1-2013, Energy Standard for Buildings Except Low-Rise Residential Buildings (I-P Edition)
+
+> **low-rise residential buildings**: single-family houses, multifamily structures of three stories or fewer above grade, manufactured houses (mobile homes), and manufactured houses (modular).
+
+</details>
+
+<details>
+<summary>Source, Page C-87</summary>
+
+> **Exceptions:** Buildings designed and constructed such that the total usage of each of the load types described in Sections 8.4.3.2.1 through 8.4.3.2.5 shall be permitted to be measured through the use of installed sub-meters or other equivalent methods as approved.
+
+> **8.4.3.3 Energy-Type Metering.** Buildings shall be provided with the capability to determine energy use and peak demand as provided in this section for each of the energy types specified in Sections 8.4.3.3.1 through 8.4.3.3.7. Utility energy meters or supplemental sub-meters are permitted to be used to collect whole building data, and shall be equipped with a local data port connected to a data acquisition system in accordance with Section 8.4.3.5.
+
+</details>
+
+<details>
+
+<summary>Source, Page C-88</summary>
+
+**8.4.3.4 Energy Load-Type Sub-metering.** For projects that are 25,000 square feet (2323 m2) or larger in total floor area, the energy use of the categories specified in Section 8.4.3.2 shall be metered through the use of sub-meters or other approved equivalent methods meeting the capability requirements of Section 8.4.3.3. 
+
+</details>
+
+## [District of Columbia Energy Conservation Code Appendix Z](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/2017%20DC%20Energy%20Conservation%20Code_Appendix%20Z.pdf)
+
+<details>
+<summary>Source, Pages C-225</summary>
+
+> **Z1. GENERAL.** Appendix Z is intended to be an optional alternative compliance path for projects to comply with the energy conservation code-commercial provisions. The design of a net-zero energy building shall be achieved through the use of three complementary approaches, to be employed to the maximum extent feasible, in the following order:
+> 1. Reducing building energy demand for heating, cooling, lighting and ventilation through the use of passive design and improved envelope performance
+techniques.
+> 2. Reducing total building energy demand through the
+installation of high-efficiency mechanical systems,
+hot water systems, power systems, lighting, and process equipment.
+> 3. Supplying remaining building energy needs from
+renewable sources of energy.
+
+</details>
+
+## [District of Columbia Green Construction Code](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Green%20Construction%20Code.pdf)
+
+<details>
+<summary>Source, Pages 34-35</summary>
+
+> **SECTION 705**
+> **METERING**
+> **705.1 Metering.** Water consumed from any source associated with the building or building site shall be metered. Each
+potable and reclaimed source of water, and each onsite nonpotable water source, shall be metered separately. Meters
+shall be installed in accordance with the requirements of the
+Plumbing Code. For the purposes of Section 705.1.1, each
+meter identified in Table 705.1.1 shall be capable of communicating water consumption data remotely and at a minimum,
+be capable of providing daily data with electronic data storage and reporting capability that can produce reports that
+show daily, monthly, and annual water consumption.
+>
+> **705.1.1 Metering.** All potable and nonpotable water supplied to the applications listed in Table 705.1.1 shall be
+individually metered in accordance with the requirements
+indicated in Table 705.1.1. Similar appliances and equipment shall be permitted to be grouped and supplied from
+piping connected to a single meter.
+
+![Screenshot 2025-06-11 at 5 39 12 PM](https://github.com/user-attachments/assets/72233a8a-04dd-454e-821a-7b43ec739027)
+
+</details>
+
+### ASHRAE submetering articles
+
+- https://www.nema.org/standards/view/ASHRAE-90-1-2016-Building-Submetering-Requirements
+
+- https://www.eaton.com/us/en-us/products/low-voltage-power-distribution-control-systems/us-energy-codes/metering-faqs/ashrae90-1-iecc-energy-metering.html
+
+- https://qmeters.com/understanding-ashrae-90-1-standard-commercial-buildings/
+
+- [https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/solution_sheets/ASHRAE%2090.1-Submetering-Requirements-VerifEye-Series-7000.pdf](https://web.archive.org/web/20241122103404/https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/solution_sheets/ASHRAE%2090.1-Submetering-Requirements-VerifEye-Series-7000.pdf)
 
 ---
 
