@@ -496,6 +496,29 @@ Effective May 29, 2020
 
 </details>
 
+## [2017 District of Columbia Commercial Energy Conservation Code Training](presentationhttps://dob.dc.gov/sites/default/files/dc/sites/dob/2017%20Commercial%20Energy%20Code%20Training_FINAL_05.24.2021.pdf)
+
+<details>
+<summary>Source, Page 42</summary>
+
+![Screenshot 2025-06-12 at 4 35 24 PM](https://github.com/user-attachments/assets/71f7c211-7d19-47dd-8266-30e8842683f0)
+
+Electrical Power – Key Updates
+Requirements for energy metering (8.4.3)
+- Metering required for all forms of energy delivered to the
+building, produced or recovered on or in the building or building
+site
+- Load isolation and submetering requirements for projects 25,000
+sq. ft. and larger such that following data can be collected:
+  - HVAC system total energy use
+  - Lighting system total energy use
+  - Plug loads by devices, appliances and connected to convivence receptacles
+  - Process loads (data centers, etc.)
+  - Building operations and other miscellaneous loads (elevators, automatic doors etc.)
+- Projects less than 25,000 sq. ft. need to be submeter-ready (i.e. provide adequate space for the future installation of submeters)
+
+</details>
+
 ## [District of Columbia Energy Conservation Code Appendix Z](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/2017%20DC%20Energy%20Conservation%20Code_Appendix%20Z.pdf)
 
 <details>
@@ -512,7 +535,7 @@ renewable sources of energy.
 
 </details>
 
-## [District of Columbia Green Construction Code](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Green%20Construction%20Code.pdf)
+## [2017 District of Columbia Green Construction Code](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Green%20Construction%20Code.pdf)
 
 <details>
 <summary>Source, Pages 34-35</summary>
