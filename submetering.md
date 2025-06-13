@@ -315,6 +315,7 @@ P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. 
 - https://casetext.com/case/lewis-v-potomac-electric-power-co
 - https://repository.library.georgetown.edu/handle/10822/1051262
 - https://archive.org/details/dc_circ_1932_5661_lewis_v_potomac_elec_power_co/mode/2up
+- https://case-law.vlex.com/vid/lewis-v-potomac-electric-887212448
 
 <details>
 <summary>Source</summary>
