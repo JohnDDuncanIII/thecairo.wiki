@@ -683,3 +683,35 @@ piping connected to a single meter.
 > * * *
 
 </details>
+
+---
+
+## Misc
+### [Boston Real Estate Board v. Dept. of Pub. Utilities](https://www.mass.gov/files/boston_real_estate_bd_v_dpu_334_mass._477.pdf)
+
+334 Mass. 477, BOSTON REAL ESTATE BOARD et al. v. DEPARTMENT OF PUBLIC UTILITIES et al. QUAKER BUILDING CO. v. DEPARTMENT OF PUBLIC UTILITIES et al.
+
+> Supreme Judicial Court of Massachusetts, Suffolk.
+> Argued March 5, 1956.
+> Decided July 26, 1956
+
+- https://casetext.com/case/boston-real-estate-board-v-dept-of-pub-utilities
+
+<details>
+<summary>Source, Page 12</summary>
+
+> Other decisions showing the ending or disapproval of resale in other States are Re Potomac Electric Power Co.,
+D.C.P.U.C.(1929), P.U.R.1929B, 600, Karrick v. Photomac Electric Power Co. Supr.Ct. (1931), P.U.R.1932C, 40; Lewis
+v. Potomac Electric Power Co., 1933, 62 AppD.C. 63, 64 F.2d 701; Florida Power & Light Co. v. State ex rel. Malcolm,
+107 Fla. 317, 144 So. 657; Re City of Fulton, Mo.P.S.C. P.U.R.1930D, 11; Rogers Iron Works, Inc., v. Public Service
+Commission of Missouri [water], 1929, 323 Mo. 122, 18 S.W.2d 420, P.U.R.1929E, 293; Ex Parte M. W. Munson Water
+Works [water], La.P.S.C. (1949), 80 P.U.R. (N.S.) 188; Re W. F. Cobb, Colorado P.U.C. (1949), 78 P.U.R.(N.S.) 54; D.
+L. Stokes & Co. Inc. v. Georgia Power Co., GaP.S.C. (1947), 71 P.U.R. (N.S.) 15; Edgar Brothers Co. v. Atlanta Gas
+Light Co. [gas], Ga.P.S.C. (1946), 63 P.U.R. (N.S.) 86; Department of Public Service of Washington v. Puget Sound
+Power & Light Co., Wash.D.P.U. (1937), 20 P.U.R.(N.S.) 457; Pennsylvania Public Utility Commission v. Philadelphia
+Electric Co., Pa.P.U.G. (1942), 42 P.U.R.(N.S.) 126; Ambassador, Inc., v. United States [telephone], 325 U.S. 317, 322,
+65 S.Ct. 1151, 89 L.Ed. 1637; Tweed v. Delaware Power & Light Co., Del.P.S.C. (1955), 11 P.U.R. (3d) 226, 232–233;
+Del.Sup.Ct. (1955), 11 P.U.R. (3d) 239. (There are other decisions in some of these States.)
+
+</details>
+
