@@ -309,13 +309,15 @@ Public Utilities Commission was entered on December 23, 1931, and in January 193
 https://www.govinfo.gov/content/pkg/SERIALSET-09863_00_00-002-0134-0000/pdf/SERIALSET-09863_00_00-002-0134-0000.pdf
 
 ##### Lewis v. Potomac Electric Power Company
-P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. Court of Appeals No. 5661 (1933) 64 F.2d 701 62 App. D.C. 63 LEXIS 4195
+P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. Court of Appeals No. 5661 (1933) [62 App. D.C. 63](https://www.casemine.com/judgement/us/5914a591add7b049346cc58b) [64 F.2d 701](https://www.casemine.com/judgement/us/5914a591add7b049346cc58b) LEXIS 4195 
 - https://scholar.google.com/scholar_case?case=6628400805838396971
 - https://www.courtlistener.com/opinion/6957918/lewis-v-potomac-electric-power-co/
 - https://casetext.com/case/lewis-v-potomac-electric-power-co
 - https://repository.library.georgetown.edu/handle/10822/1051262
+  - http://hdl.handle.net/10822/1051262
 - https://archive.org/details/dc_circ_1932_5661_lewis_v_potomac_elec_power_co/mode/2up
 - https://case-law.vlex.com/vid/lewis-v-potomac-electric-887212448
+- https://www.casemine.com/judgement/us/5914a591add7b049346cc58b
 
 <details>
 <summary>Source</summary>
