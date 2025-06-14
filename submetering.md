@@ -280,6 +280,8 @@ Senior Policy Advisor, Government Affairs
 ### 1928
 #### SIXTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1928
 
+Formal Case No. 152, In the Matter of a Reduction in the Rates of the Potomac Electric Power Company; Order No. 737 at 12, rel. December 31, 1928.
+
 https://www.govinfo.gov/content/pkg/SERIALSET-09174_00_00-002-0045-0000/pdf/SERIALSET-09174_00_00-002-0045-0000.pdf
 
 <details>
@@ -299,8 +301,6 @@ https://www.govinfo.gov/content/pkg/SERIALSET-09174_00_00-002-0045-0000/pdf/SERI
 tenants. 
 
 </details>
-
-Formal Case No. 152, In the Matter of a Reduction in the Rates of the Potomac Electric Power Company; Order No. 737 at 12, rel. December 31, 1928.
 
 <details>
 <summary>Source, Page 77</summary>
