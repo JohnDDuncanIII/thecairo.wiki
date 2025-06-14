@@ -1,5 +1,4 @@
-## Reporting
-### Washington Post
+## Washington Post
 1929.03.02: [REMETERING RULED ILLEGAL IN HEARING ON SALE OF POWER: Practice Contrary to Terms of Contract, Utilities Commission Finds. NO DECISION IS MADE ON PREVENTION PLAN Current Bought at Wholesale and Retailed at Increase, Company Declares.](https://www.proquest.com/docview/150030608/CDCD0491061842A2PQ/7?accountid=46320&sourcetype=Newspapers)
 
 Page 22 ([pdf](https://github.com/user-attachments/files/20734714/REMETERING.RULED.ILLEGAL.IN.HEARING.ON.SALE.OF.POWER.pdf))
@@ -45,6 +44,8 @@ Page 22 ([pdf](https://github.com/user-attachments/files/20734714/REMETERING.RUL
 
 </details>
 
+---
+
 1933.03.28: [“SUBMETERING CASE WON BY POWER FIRM AFTER LONG BATTLE: Court of Appeals Approves Pepco Control of Resale of Electricity.”](https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers)
 
 Page 16 ([pdf](https://github.com/user-attachments/files/20661008/SUBMETERING_CASE_WON_BY_POWER_.pdf))
@@ -88,6 +89,8 @@ Page 16 ([pdf](https://github.com/user-attachments/files/20661008/SUBMETERING_CA
 > *Reproduced with permission of the copyright owner. Further reproduction prohibited without permission.*
 
 </details>
+
+---
 
 1987.03.07: ["DEVELOPER SEEKS REVERSAL OF LAW ON SEPARATE METERS"](https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/) ([proquest](https://www.proquest.com/docview/139188830/pageviewPDF/B228D1472FEF46D2PQ/2?accountid=46320&sourcetype=Newspapers))
 
@@ -168,6 +171,8 @@ Page E3 ([pdf](https://github.com/user-attachments/files/20734797/Developer.Seek
 
 </details>
 
+---
+
 1987.07.15: ["BILL TO ALLOW WOMEN IN D.C. CLUBS ADVANCES"](https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/) ([proquest](https://www.proquest.com/docview/139222141/abstract/D830EEBE611746C4PQ/1?accountid=46320&sourcetype=Newspapers))
 
 Page B3 ([pdf](https://github.com/user-attachments/files/20734786/Bill_to_Allow_Women_in_D.C._Cl.pdf))
@@ -191,10 +196,18 @@ Page B3 ([pdf](https://github.com/user-attachments/files/20734786/Bill_to_Allow_
 
 </details>
 
-1987.09.17: ["CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING"](https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/)
+---
+
+1987.09.17: ["CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING"](https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/) ([proquest](https://www.proquest.com/docview/139268036/fulltextPDF/263E9E0018AB4C32PQ/1?accountid=46320&sourcetype=Newspapers))
+
+Page D.C. 1 ([pdf](https://github.com/user-attachments/files/20734831/City_Hall_Climate_Shows_No_Sig.pdf))
 
 <details>
 <summary>Source</summary>
+
+![City_Hall_Climate_Shows_No_Sig](https://github.com/user-attachments/assets/beb7adc0-7233-4968-aef6-f8d751d80032)
+
+![City_Hall_Climate_Shows_No_Sig1](https://github.com/user-attachments/assets/9a9e0f42-c5b8-4ee9-8470-385ef009ef71)
 
 > Submetering simmers: Just before its summer vacation, the D.C. Council tabled a bill that would prohibit so-called submetering by landlords -- charging individual commercial and residential tenants for specific use of utilities rather than including such costs in overall rents.
 > 
@@ -208,10 +221,16 @@ Page B3 ([pdf](https://github.com/user-attachments/files/20734786/Bill_to_Allow_
 
 </details>
 
-2008.05.22: ["Energy Bill Stalls Over Aid to Poor"](https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/)
+---
+
+2008.05.22: ["Energy Bill Stalls Over Aid to Poor"](https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/) ([proquest](https://www.proquest.com/docview/3053223097/abstract/A988B9028ED64555PQ/1?accountid=46320&sourcetype=Newspapers))
+
+Page D.C. B7 ([pdf](https://github.com/user-attachments/files/20734858/Energy_Bill_Stalls_Over_Aid_to.pdf))
 
 <details>
 <summary>Source</summary>
+
+![Energy_Bill_Stalls_Over_Aid_to](https://github.com/user-attachments/assets/4eda3160-8edc-4b50-93ca-03299ba23216)
 
 > D.C. Council member Mary M. Cheh delayed a committee vote on an energy bill yesterday because of concerns that low-income residents, already struggling to pay utilities and rent, could be hurt financially by some parts of the comprehensive legislation.
 >
@@ -254,6 +273,8 @@ Senior Policy Advisor, Government Affairs
 > The District of Columbia Board of Ethics and Government Accountability found substantial evidence that Graham asked a developer to withdraw its bid for a real estate project so that another firm, who had donated to Graham, could win the bid.[12] In exchange, Graham offered to support the firm's bid for a lottery contract, violating the District employees code of conduct.[12] The District Council also reprimanded Graham for his inappropriate actions.[13] Graham described his actions as political horsetrading rather than anything illegal or unethical.[14]
 
 </details>
+
+---
 
 ## Case Law
 ### 1928
