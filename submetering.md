@@ -806,6 +806,8 @@ piping connected to a single meter.
 
 - https://casetext.com/regulation/district-of-columbia-administrative-code/title-15-public-utilities-and-cable-television/chapter-15-44-submetering-and-energy-allocation/
 
+- https://dcpsc.org/PSCDC/media/Images/15-44-Compiled.pdf
+
 <details>
 <summary>Source, Pages 1-23</summary>
 
