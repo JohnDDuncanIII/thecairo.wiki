@@ -804,9 +804,11 @@ piping connected to a single meter.
 
 ## [Title 15, District of Columbia Municipal Regulations](https://dcpsc.org/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1.aspx): [Chapter 44: Submetering and Energy Allocation](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-44-Compiled.pdf.aspx?lang=en-US)
 
+- https://dcpsc.org/PSCDC/media/Images/15-44-Compiled.pdf
+
 - https://casetext.com/regulation/district-of-columbia-administrative-code/title-15-public-utilities-and-cable-television/chapter-15-44-submetering-and-energy-allocation/
 
-- https://dcpsc.org/PSCDC/media/Images/15-44-Compiled.pdf
+- http://dcrules.elaws.us/dcmr/t15_ch15-44
 
 <details>
 <summary>Source, Pages 1-23</summary>
