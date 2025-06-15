@@ -1199,6 +1199,68 @@ piping connected to a single meter.
 
 ---
 
+## [THE DISTRICT OF COLUMBIA CLIMATE AND ENERGY ACTION PLAN: CLEAN ENERGY DC](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/Clean%20Energy%20DC%20-%20Full%20Report_0.pdf)
+
+- https://doee.dc.gov/cleanenergydc
+
+<details>
+<summary>Source, Pages 111–113</summary>
+
+> # CCB.4 Incentivize and require submetering
+> 
+> **Action:** Phase submetering requirements for new construction and major renovations into District Government building codes. Change District laws and regulations to allow residential building owners to submeter residential tenants for billing purposes.
+> 
+> **Relevance:** The energy used by tenants within their spaces can amount to up to 50% of the energy consumed in typical commercial office buildings.<sup>174,175</sup> In commercial, multi-tenant buildings with a single or master meter, tenants are typically charged on a per-square-foot basis, and have limited or no visibility on their actual energy consumption. A recent U.S. DOE report highlighted the importance of submetering in reducing market barriers such as poor information availability and misaligned incentives between tenants and landlords.<sup>176</sup>
+> 
+> Submetering these spaces and requiring building owners to inform tenants about their energy consumption gives tenants the information they need to track and reduce consumption. While submetering alone does not reduce energy consumption, it provides a window into a building's tenant- and system-level energy consumption, and allows market actors to make informed operational and capital-investment decisions. Research by commercial real estate practitioners indicates that submetering tenant spaces can contribute to reducing building energy costs by more than 20%. Residential submetering also allows residents to capture the benefits of more efficient behavior and appliances.
+> 
+> <sup>174</sup> Base building systems such as heating and cooling, common area lighting, and elevator operations make up the other portion of commercial building energy use.
+> 
+> <sup>175</sup> U.S. Department of Energy, Office of Energy Efficiency & Renewable Energy. Energy Efficiency in Separate Tenant Spaces – A Feasibility Study. April 2016. http://energy.gov/sites/prod/files/2016/04/f30/DOE%20-%20Energy%20Efficiency%20in%20Separate%20Tenant%20Spaces_0.pdf (p.1)
+> 
+> <sup>176</sup> Ibid.
+> 
+> It should be noted that this action can be particularly sensitive—and important—for affordable housing. As buildings increase in their efficiency toward net-zero energy levels of performance, developers of affordable housing must be able to provide a reduced utility allowance and proportionally increase the rent. However, the District should ensure that the net level of affordability for the tenant remains the same.
+> 
+> **Details:** The District should take several steps to phase in incentives and later requirements related to submetering to secure the energy saving-benefits of submetering. The following sequence will ensure that adequate infrastructure is in place and that owners will have sufficient time to prepare for and respond to requirements.
+> 
+> First, submetering should be added to the list of equipment that the DCSEU is able to incentivize. Currently, standard rebates are only available for certain types of equipment, such as lighting, HVAC, refrigeration, and food service, among others. To reduce the upfront cost of installing submeters, incentives should be expanded to potentially include hardware and installation costs for installing submeters. In addition, the DCSEU should provide training to building contractors, designers, and operators on the purpose, installation and use of submeters to promote energy efficiency as part of a broader set of operational-focused training offerings. As discussed in Action EB.2, the DCSEU should receive credit for any energy use reductions associated with such operational training programs, pending an appropriate methodology to account for savings. The District's building codes should also include submetering requirements for new construction and renovation. This will ensure that all newly constructed and renovated spaces will be submetered, and will phase-in submetering over time with the construction and renovation cycle.
+> 
+> Once a broader market share for submetering is established, the District should investigate a submetering policy similar to New York City's Local Law 88. Along with requirements for lighting upgrades in large non-residential buildings, LL88 includes a provision that requires non-residential building owners to install electric submeters for their non-residential tenants, providing monthly energy statements to those tenants.<sup>177</sup>
+> 
+> The District of Columbia Code §34-1552 et seq. already requires the Commission to announce rules and standards for building owners of nonresidential buildings to install submetering infrastructure for the purposes of billing tenants for their share of energy consumption.<sup>178</sup> By omission, residential units are not included in this code. To realize the energy-saving benefits of submetering in residential spaces, the District Government should therefore legalize and regulate the practice of submetering in residential buildings. Coordination with OPC and the Office of the Tenant Advocate will be needed to enable residential submetering for billing purposes. For rent-controlled buildings, the District Government should work with tenants and landlords to devise and pass legislation to enact a fair and streamlined system of automatically lowering rents when tenants begin to assume utility costs previously born by the landlord.
+> 
+> <sup>177</sup> New York City Mayor's Office of Sustainability, Local Law 88, http://www.nyc.gov/html/gbee/html/plan/ll88.shtml.
+> 
+> <sup>178</sup> National Conference of State Legislatures, Utility Submetering, http://www.ncsl.org/research/energy/utility-submetering.aspx
+> 
+> ## Next Steps
+> 
+> 1. Work with the DCSEU to include submeters as qualifying equipment for incentives, and offer submetering training to building contractors, designers and operators within the District as part of its educational curriculum. Pending the identification of an appropriate methodology, credit the DCSEU with energy use reductions associated with these sorts of training programs.
+> 
+> 2. As part of the next building code update, require submetering at new construction and major renovations for non-residential buildings, and include the latest national model codes and standards.
+> 
+> 3. By 2018, petition the Public Service Commission to open a formal case to consider changing its regulations to allow for submetering and billing in residential spaces, or introduce legislation to do so, while also regulating the interaction of submeter rates and rent increases so as to preserve housing affordability.
+> 
+> 4. Work with industry to investigate, and if appropriate, enact a new law that requires tenant spaces in large new buildings to be submetered or separately metered.
+
+</details>
+
+## [THE DISTRICT OF COLUMBIA CLIMATE AND ENERGY ACTION PLAN: CLEAN ENERGY DC SUMMARY REPORT](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/Clean%20Energy%20DC%20-%20Summary%20Report_0.pdf)
+
+- https://doee.dc.gov/cleanenergydc
+
+<details>
+<summary>Source, Page 29</summary>
+
+> **CCB.4 Incentivize and require submetering**
+
+> Change laws and regulations to allow residential building owners to meter the energy consumption of residential tenants on an individual basis to better understand and reduce energy use, and phase-in requirements for commercial building owners to meter the energy consumption of commercial tenants.
+
+</details>
+
+---
+
 ## Misc
 ### [Boston Real Estate Board v. Dept. of Pub. Utilities](https://www.mass.gov/files/boston_real_estate_bd_v_dpu_334_mass._477.pdf)
 
@@ -1228,3 +1290,8 @@ Del.Sup.Ct. (1955), 11 P.U.R. (3d) 239. (There are other decisions in some of th
 
 </details>
 
+- https://www.energy.gov/sites/prod/files/2016/04/f30/DOE%20-%20Energy%20Efficiency%20in%20Separate%20Tenant%20Spaces_0.pdf
+- https://www.gsa.gov/system/files/Submetering_Business_Case_How_to_calculate_cost-effective_solutions_in_the_building_context.pdf
+- https://web.archive.org/web/20161021092821/https://www.whitehouse.gov/sites/default/files/microsites/ostp/submetering_of_building_energy_and_water_usage.pdf
+- https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/energy/submetering
+- https://www.nist.gov/news-events/news/2011/11/government-issues-building-energy-and-water-submetering-report
