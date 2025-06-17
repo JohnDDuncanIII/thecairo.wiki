@@ -1210,6 +1210,17 @@ piping connected to a single meter.
 
 ---
 
+[Notice of Availability Inclusionary Zoning Units & Affordable Dwelling Units](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2024-05-02-NOA.docx)
+
+<details>
+<summary>Source, Page 2</summary>
+
+> Service/submetering fee (Conservice Studebaker, etc.)
+
+</details>
+
+---
+
 ## [THE DISTRICT OF COLUMBIA CLIMATE AND ENERGY ACTION PLAN: CLEAN ENERGY DC](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/Clean%20Energy%20DC%20-%20Full%20Report_0.pdf)
 
 - https://doee.dc.gov/cleanenergydc
