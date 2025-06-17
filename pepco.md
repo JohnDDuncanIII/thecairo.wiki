@@ -103,8 +103,9 @@ As far as the board is aware, Pepco has no way of knowing how much energy was ac
 **Summary**: All kWh billed by Pepcto to meter KZD398923137 between 12/13/23 and 10/17/24 was 000000kWh. In 11/25/24 revised bill, all readings were estimated, so all kWh reportedly used in months between 12/13/23 and 10/17/24 are inaccurate, leading to the unusual 2024 usage reflected in chart shown above.
 
 ## [GENERAL TERMS AND CONDITIONS FOR FURNISHING ELECTRIC SERVICE IN THE DISTRICT OF COLUMBIA](https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/bltdf7b115ad393d5e9/65d4a85c602413000d2dc980/Pepco_DC_Terms_and_Conditions_clean-_CURRENT-1130_and_1155_EV_Make_Ready_2.19.24.pdf?branch=prod_alias)
-### 6. ACCURACY OF ELECTRIC METERS
 
+> ### 6. ACCURACY OF ELECTRIC METERS
+>
 > Whenever a meter tested by the Company or by the Commission is found to have an error in excess of that allowed by the Commission, the provisions for the adjustment of bills set forth in this Section will be observed.
 >
 > c. <ins>Adjustment for Under-Registration</ins>
