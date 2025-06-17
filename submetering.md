@@ -1197,6 +1197,17 @@ piping connected to a single meter.
 
 </details>
 
+
+---
+
+## [NET-ZERO ENERGY PROJECT GUIDE A PROCESS FOR PLANNING, DESIGNING, CONSTRUCTING, AND OPERATING YOUR NEW NET-ZERO ENERGY BUILDING](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/DC-ZEProjectGuide.pdf)
+
+<details>
+<summary>Source, Page 10</summary>
+
+> Note that energy submetering in the District is only allowed for energy management purposes in multifamily buildings and cannot be used for other purposes.
+</details>
+
 ---
 
 ## [THE DISTRICT OF COLUMBIA CLIMATE AND ENERGY ACTION PLAN: CLEAN ENERGY DC](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/Clean%20Energy%20DC%20-%20Full%20Report_0.pdf)
