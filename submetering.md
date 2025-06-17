@@ -1210,7 +1210,7 @@ piping connected to a single meter.
 
 ---
 
-[Notice of Availability Inclusionary Zoning Units & Affordable Dwelling Units](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2024-05-02-NOA.docx)
+## [Notice of Availability Inclusionary Zoning Units & Affordable Dwelling Units](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2024-05-02-NOA.docx)
 
 <details>
 <summary>Source, Page 2</summary>
