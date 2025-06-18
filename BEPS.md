@@ -47,7 +47,7 @@ https://buildingperformancedc.org/#dc/2023?layer=energy_star_score&sort=energy_s
 > - BEPS Period 2, which covers private buildings 25,000 square feet and up, starts January 1, 2034 (currently it is scheduled to start January 1, 2028);
 > - BEPS Period 3, which covers private buildings 10,000 square feet and up, starts January 1, 2040 (from January 1, 2034);
 > - DOEE changes the compliance cycle from a fixed length to ending one year before the start of the next cycle. If a building does not meet the BEPS, the deadline for compliance is established as January 1 of the year preceding the beginning of the next compliance cycle. By pushing out the start of BEPS Period 2 this creates a delay of the current BEPS compliance deadline year from 2026 to 2032.
-
+>
 > ## Current BEPS Timeline
 > | Cycle   | Buildings     | First Year of Cycle | Last Year of Cycle | Evaluation Year |
 > |---------|---------------|---------------------|---------------------|------------------|
