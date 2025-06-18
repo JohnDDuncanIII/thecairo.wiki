@@ -1221,6 +1221,53 @@ piping connected to a single meter.
 
 ---
 
+## [DC Green Jobs Final Report](https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/dc_green_jobs_final_report.pdf)
+
+<details>
+<summary>Source, Pages 51–52</summary>
+
+> # Submetering
+> 
+> The Submetering component of the CAEA is expected to spur demand for building retrofits, as owners change from single, or net, metering systems for commercial office and multi-dwelling unit properties to individual metering systems for each unit. This change in the law will not require unit-by-unit metering, but will allow for it. The change is expected to create greater incentives for building owners to raise the level of energy efficiency in their buildings, as individual unit occupants will prefer the option of greater control over their utility costs. In economic terms, this is eliminating a market failure, where building occupants have been shielded from accurate information about their consumption levels. The absence of effective price signals left occupants with imperfect information and even the perverse incentive to "free load" (consume more energy than other occupants) without paying the real cost.
+> 
+> While this sub-initiative is not in itself expected to create significant demand for jobs beyond an initial wave of retrofits to install the submetering systems, it will contribute to demand for occupations involved in building retrofits as part of a slew of incentives and requirements under both the CAEA and Green Building Act.
+> 
+> ## Findings
+> 
+> The analysis for the installation of submetering systems assumes that each private commercial building with more than one unit will want to submeter and that each unit represents one meter. Using DC tax database data, an estimate of 83,518 units in private commercial buildings was derived.³⁰ However, the assumed market demand for the metering, was altered to show the various potential levels of market response. The most aggressive scenario assumes all of the buildings in DC will become submetered and each additional scenario will calculate the impact based on a 10 percent downward revision of market response, equating to a pessimistic response of 80 percent. Another key assumption for estimating the likely labor impacts for the submetering law change is time. All of the scenarios will assume a consistent disbursement of submetering installations, as illustrated in Table 1-33.
+> 
+> ### Table 1-33
+> 
+> | Year | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
+> |------|------|------|------|------|------|------|------|------|
+> | Building Units Submetering | 20.0% | 20.0% | 15.0% | 15.0% | 10.0% | 10.0% | 5.0% | 5.0% |
+> 
+> The total estimated investment cost per submeter is $450 to install.³¹ It is assumed that electricians will perform the work. Licensed electrical contractors should be able to provide this service with little or no new training. Table 1-34 provides the labor requirements and investment estimates for the three scenarios.
+> 
+> ### Table 1-34
+> 
+> | Scenario | Investment Amount (in millions) | Total Labor Requirements (in person years) | Average Annual Labor Requirements | Duration of Initiative (in years) |
+> |----------|--------------------------------|-------------------------------------------|-----------------------------------|-----------------------------------|
+> | Aggressive | $37.6 | 243 | 30 | 8 |
+> | Conservative | $33.8 | 219 | 27 | 8 |
+> | Pessimistic | $37.6 | 243 | 30 | 8 |
+> 
+> Costs for submetering have come down in recent years and vary by region. A 2008 per unit submeter cost estimate of $62.50 was provided to the District's Office of Planning by a submetering contractor.³² Using this per unit cost would trigger roughly $4.6 million in expenditures over an eight year period, which would generate demand for 30 total jobs, or an annual labor demand of four. The labor impact of this submetering initiative is likely to come in the form of new training requirements for installing more sophisticated, energy efficient metering systems in order to meet standards from both the Green Building Act of 2006 and the Clean and Affordable Energy Act of 2008.
+> 
+> ---
+> 
+> **Footnotes:**
+> 
+> ³⁰ Estimate of individual units in private commercial units derived from DC Tax Database data provided by District of Planning. This data was used to estimate total of 2,655 private commercial buildings with at least one unit.
+> 
+> ³¹ Your Home; The Case for Submetering, New York Times, July 8, 2001.
+> 
+> ³² A private submetering contractor SUBMETERONE, LLC provided a sample cost breakdown to the Institute for Market Transformation and the District Office of Planning in October, 2008.
+
+</details> 
+
+---
+
 ## [THE DISTRICT OF COLUMBIA CLIMATE AND ENERGY ACTION PLAN: CLEAN ENERGY DC](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/Clean%20Energy%20DC%20-%20Full%20Report_0.pdf)
 
 - https://doee.dc.gov/cleanenergydc
