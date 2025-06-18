@@ -680,6 +680,8 @@ piping connected to a single meter.
 
 ### ASHRAE submetering articles
 
+- https://www.ashrae.org/technical-resources/standards-and-guidelines/read-only-versions-of-ashrae-standards
+
 - https://www.nema.org/standards/view/ASHRAE-90-1-2016-Building-Submetering-Requirements
 
 - https://www.eaton.com/us/en-us/products/low-voltage-power-distribution-control-systems/us-energy-codes/metering-faqs/ashrae90-1-iecc-energy-metering.html
@@ -687,6 +689,10 @@ piping connected to a single meter.
 - https://qmeters.com/understanding-ashrae-90-1-standard-commercial-buildings/
 
 - [https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/solution_sheets/ASHRAE%2090.1-Submetering-Requirements-VerifEye-Series-7000.pdf](https://web.archive.org/web/20241122103404/https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/solution_sheets/ASHRAE%2090.1-Submetering-Requirements-VerifEye-Series-7000.pdf)
+
+- https://qmeters.com/ashrae-90-1-submetering-vital-partnership-energy-efficiency/
+
+- https://leviton.com/products/commercial/submetering/verifeye-submetering-solutions/submetering-101
 
 ---
 
@@ -1265,6 +1271,19 @@ piping connected to a single meter.
 > ³² A private submetering contractor SUBMETERONE, LLC provided a sample cost breakdown to the Institute for Market Transformation and the District Office of Planning in October, 2008.
 
 </details> 
+
+---
+
+## [Clean Energy DC 2.0 Plan Draft](https://dcdatahub.maps.arcgis.com/sharing/rest/content/items/ec0f4b33112e4f31a5752181dcc8cd85/data)
+
+- https://clean-energy-dc-dcgis.hub.arcgis.com/pages/0d474394bb754c898b300f2c2e74a767
+
+<details>
+<summary>Source, Page 7</summary>
+
+> **B2.1.2** Require commercial electric submetering, and allow and incentivize residential electric submetering
+
+</details>
 
 ---
 
