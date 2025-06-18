@@ -1290,6 +1290,7 @@ piping connected to a single meter.
 ## [THE DISTRICT OF COLUMBIA CLIMATE AND ENERGY ACTION PLAN: CLEAN ENERGY DC](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/Clean%20Energy%20DC%20-%20Full%20Report_0.pdf)
 
 - https://doee.dc.gov/cleanenergydc
+- https://cleanenergy.dc.gov/
 
 <details>
 <summary>Source, Pages 111–113</summary>
