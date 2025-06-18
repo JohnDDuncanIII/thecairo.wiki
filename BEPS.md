@@ -27,17 +27,17 @@ https://buildingperformancedc.org/#dc/2023?layer=energy_star_score&sort=energy_s
 - https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/FY26_BSA_Council_transmittal_version_05_27_2025_0.pdf (Pages 215-217)
 
 ## Honeydew
-Hi John,
+> Hi John,
+>
+> Thanks so much for sharing this, I’m really glad you brought it to our attention. I had seen the proposed BEPS pause in the budget, but I hadn’t dug into the amendment language yet, so this was very helpful.
+>
+> Based on what I’m reading and our understanding of the current regulations, your original BEPS Cycle 1 deadline is (and still remains until this amendment passes) December 31, 2026, not 2025. That marks the end of Cycle 1 under existing law.
+>
+> If the FY26 budget and the Subtitle VI(G) amendment are adopted, and Cycle 2 is officially pushed back to begin in 2034, then the new deadline to comply with Cycle 1 would shift to January 1, 2033 (even better). In practice, that means all savings would need to be realized by calendar year 2032, since DOEE will most likely evaluate 2032 energy data.
+>
+> We’re in close communication with CAI’s lobbyist and will monitor both the DC Council process and Congressional approval of the budget, which could take some time. We’ll keep you posted on any updates as they unfold. In fact, we’re hosting another webinar through CAI’s DC Legislative Action Committee on 6/26, where we’ll highlight success stories from community associations that have already achieved BEPS compliance through various energy conservation measures. We’ll also provide legislative updates, including the potential BEPS pause and the proposed removal of ENERGY STAR Portfolio Manager (tool used for benchmarking) along with the 30% Solar Investment Tax Credit as outlined in the current version of the “Big Beautiful Bill.” You can sign up using the link below:
 
-Thanks so much for sharing this, I’m really glad you brought it to our attention. I had seen the proposed BEPS pause in the budget, but I hadn’t dug into the amendment language yet, so this was very helpful.
-
-Based on what I’m reading and our understanding of the current regulations, your original BEPS Cycle 1 deadline is (and still remains until this amendment passes) December 31, 2026, not 2025. That marks the end of Cycle 1 under existing law.
-
-If the FY26 budget and the Subtitle VI(G) amendment are adopted, and Cycle 2 is officially pushed back to begin in 2034, then the new deadline to comply with Cycle 1 would shift to January 1, 2033 (even better). In practice, that means all savings would need to be realized by calendar year 2032, since DOEE will most likely evaluate 2032 energy data.
-
-We’re in close communication with CAI’s lobbyist and will monitor both the DC Council process and Congressional approval of the budget, which could take some time. We’ll keep you posted on any updates as they unfold. In fact, we’re hosting another webinar through CAI’s DC Legislative Action Committee on 6/26, where we’ll highlight success stories from community associations that have already achieved BEPS compliance through various energy conservation measures. We’ll also provide legislative updates, including the potential BEPS pause and the proposed removal of ENERGY STAR Portfolio Manager (tool used for benchmarking) along with the 30% Solar Investment Tax Credit as outlined in the current version of the “Big Beautiful Bill.” You can sign up using the link below:
-
-https://caidc.glueup.com/event/legislative-update-series-washington-dc-144519/
+> https://caidc.glueup.com/event/legislative-update-series-washington-dc-144519/
 
 ## Building Innovation Hub
 
