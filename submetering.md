@@ -682,6 +682,8 @@ piping connected to a single meter.
 
 - https://www.ashrae.org/technical-resources/standards-and-guidelines/read-only-versions-of-ashrae-standards
 
+- https://krex.k-state.edu/server/api/core/bitstreams/6826e835-ef68-4f5a-8756-297697591027/content
+
 - https://www.nema.org/standards/view/ASHRAE-90-1-2016-Building-Submetering-Requirements
 
 - https://www.eaton.com/us/en-us/products/low-voltage-power-distribution-control-systems/us-energy-codes/metering-faqs/ashrae90-1-iecc-energy-metering.html
