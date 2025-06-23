@@ -99,3 +99,79 @@ Effective May 29, 2020
 > **For SI:** 1 gallon = 3.8 L, 1 gallon per minute = 3.8 Lpm, 1 ton = 12,000 Btu, 1 British thermal unit per hour = 0.00029 kWh.
 
 </details>
+
+## [Long Term Control Plan Modification for Green Infrastructure](https://www.dcwater.com/sites/default/files/green-infrastructure-ltcp-modificaitons.pdf)
+
+<details>
+
+<summary>Source, Pages 569–570 (7-1, 7-2)</summary>
+
+> # 7 Rainwater Harvesting
+> 
+> ## 7.1 Description
+> 
+> The practice of rainwater harvesting includes the storage of stormwater for later reuse on the site. The types of suitable uses can include such non-potable demands as landscape irrigation, use in toilets and urinals, use in cooling towers, exterior washing applications, supply for replenishing water fountains or other features, or sprinkler systems. Use of stormwater for these purposes can reduce the volume of runoff from the site and reduces the demand from potable sources.
+> 
+> While the specific design and type of rainwater harvesting systems can vary significantly, there are basic components that most have in common (more specifics are provided in Section 7.3:
+> 
+> • Rooftop
+> • Collection/conveyance system
+> • Screen and first-flush diverter
+> • Cistern/storage system
+> • Distribution system
+> • Overflow system
+> 
+> Rainwater can be stored in tanks or cisterns made of fiberglass, concrete, plastic, brick, or other materials. They can be located above or below ground and can be sized to contain various volumes to meet the desired goals of the project.
+> 
+> The practice of harvesting rainwater is ideally suited for urban situations – while space is limited, this practice can be designed to fit in the urban landscape and many of the re-use applications are suitable for high density, urban environments where higher water demands exist. An important consideration, however, is that certain re-uses require and are subject to review and approval from the local regulatory authority.
+
+</details>
+
+## [District Of Columbia Stormwater Management Guidebook: January 2020](https://octo.quickbase.com/up/bjezqk3qc/a/r257/e6/v0)
+
+- https://doee.dc.gov/swguidebook
+
+<details>
+
+<summary>Source, Page 51</summary>
+
+> # 7 Rainwater Harvesting
+> 
+> ## 7.1 Description
+> 
+> The practice of rainwater harvesting includes the storage of stormwater for later reuse on the site. The types of suitable uses can include such non-potable demands as landscape irrigation, use in toilets and urinals, use in cooling towers, exterior washing applications, supply for replenishing water fountains or other features, or sprinkler systems. Use of stormwater for these purposes can reduce the volume of runoff from the site and reduces the demand from potable sources.
+> 
+> While the specific design and type of rainwater harvesting systems can vary significantly, there are basic components that most have in common (more specifics are provided in Section 7.3:
+> 
+> - Rooftop
+> - Collection/conveyance system
+> - Screen and first-flush diverter
+> - Cistern/storage system
+> - Distribution system
+> - Overflow system
+> 
+> Rainwater can be stored in tanks or cisterns made of fiberglass, concrete, plastic, brick, or other materials. They can be located above or below ground and can be sized to contain various volumes to meet the desired goals of the project.
+> 
+> The practice of harvesting rainwater is ideally suited for urban situations – while space is limited, this practice can be designed to fit in the urban landscape and many of the re-use applications are suitable for high density, urban environments where higher water demands exist. An important consideration, however, is that certain re-uses require and are subject to review and approval from the local regulatory authority.
+> 
+> ## 3.3 Rainwater Harvesting
+> 
+> **Definition.** Rainwater harvesting systems store rainfall and release it for future use. Rainwater that falls on a rooftop or other impervious surface is collected and conveyed into an above- or below-ground tank (also referred to as a cistern), where it is stored for non-potable uses or for on-site disposal or infiltration as stormwater. Cisterns can be sized for commercial as well as residential purposes. Residential cisterns are commonly called rain barrels. The design includes the following:
+> 
+> **R-1 Rainwater harvesting for non-potable uses**
+> 
+> Non-potable uses of harvested rainwater may include the following:
+> 
+> - Landscape irrigation,
+> - Exterior washing (e.g., car washes, building facades, sidewalks, street sweepers, and fire trucks),
+> - Flushing of toilets and urinals,
+> - Fire suppression (e.g., sprinkler systems),
+> - Supply for cooling towers, evaporative coolers, fluid coolers, and chillers,
+> - Supplemental water for closed loop systems and steam boilers,
+> - Replenishment of water features and water fountains,
+> - Distribution to a green wall or living wall system, and
+> - Laundry.
+> 
+> By providing a reliable and renewable source of water to end users, rainwater harvesting systems can also have environmental and economic benefits beyond stormwater management (e.g., increased water conservation, water supply during drought and mandatory municipal water supply restrictions, decreased demand on municipal water supply, decreased water costs for the end user, and potential for increased groundwater recharge).
+
+</details>
