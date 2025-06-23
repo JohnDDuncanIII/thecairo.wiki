@@ -134,7 +134,7 @@ Effective May 29, 2020
 <details>
 
 <summary>Source, Page 51</summary>
-> 
+
 > ## 3.3 Rainwater Harvesting
 > 
 > **Definition.** Rainwater harvesting systems store rainfall and release it for future use. Rainwater that falls on a rooftop or other impervious surface is collected and conveyed into an above- or below-ground tank (also referred to as a cistern), where it is stored for non-potable uses or for on-site disposal or infiltration as stormwater. Cisterns can be sized for commercial as well as residential purposes. Residential cisterns are commonly called rain barrels. The design includes the following:
