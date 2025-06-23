@@ -175,3 +175,11 @@ Effective May 29, 2020
 > By providing a reliable and renewable source of water to end users, rainwater harvesting systems can also have environmental and economic benefits beyond stormwater management (e.g., increased water conservation, water supply during drought and mandatory municipal water supply restrictions, decreased demand on municipal water supply, decreased water costs for the end user, and potential for increased groundwater recharge).
 
 </details>
+
+<details>
+
+<summary>Source, Page 62</summary>
+
+> Based on these concepts, this specification focuses on system design configurations that harvest rainwater for internal building uses, seasonal irrigation, and other activities, such as cooling tower use and vehicle washing. While harvested rainwater will be in year-round demand for many internal building uses, some other uses will have varied demand depending on the time of year (e.g., cooling towers and seasonal irrigation). Thus, a lower retention value is assigned to a type of use that has reduced demand.
+
+</details>
