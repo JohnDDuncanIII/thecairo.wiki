@@ -134,25 +134,6 @@ Effective May 29, 2020
 <details>
 
 <summary>Source, Page 51</summary>
-
-> # 7 Rainwater Harvesting
-> 
-> ## 7.1 Description
-> 
-> The practice of rainwater harvesting includes the storage of stormwater for later reuse on the site. The types of suitable uses can include such non-potable demands as landscape irrigation, use in toilets and urinals, use in cooling towers, exterior washing applications, supply for replenishing water fountains or other features, or sprinkler systems. Use of stormwater for these purposes can reduce the volume of runoff from the site and reduces the demand from potable sources.
-> 
-> While the specific design and type of rainwater harvesting systems can vary significantly, there are basic components that most have in common (more specifics are provided in Section 7.3:
-> 
-> - Rooftop
-> - Collection/conveyance system
-> - Screen and first-flush diverter
-> - Cistern/storage system
-> - Distribution system
-> - Overflow system
-> 
-> Rainwater can be stored in tanks or cisterns made of fiberglass, concrete, plastic, brick, or other materials. They can be located above or below ground and can be sized to contain various volumes to meet the desired goals of the project.
-> 
-> The practice of harvesting rainwater is ideally suited for urban situations – while space is limited, this practice can be designed to fit in the urban landscape and many of the re-use applications are suitable for high density, urban environments where higher water demands exist. An important consideration, however, is that certain re-uses require and are subject to review and approval from the local regulatory authority.
 > 
 > ## 3.3 Rainwater Harvesting
 > 
