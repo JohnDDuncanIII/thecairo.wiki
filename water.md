@@ -59,3 +59,43 @@ systems.
 > \* As of April 18, 2011
 
 </details>
+
+## [2017 DC Green Construction Code](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Green%20Construction%20Code.pdf)
+
+Effective May 29, 2020
+
+<details>
+
+<summary>Source, Pages 34–35</summary>
+
+> # SECTION 705 - METERING
+> 
+> ## **705.1 Metering**
+> 
+> Water consumed from any source associated with the building or building site shall be metered. Each potable and reclaimed source of water, and each onsite nonpotable water source, shall be metered separately. Meters shall be installed in accordance with the requirements of the *Plumbing Code*. For the purposes of Section 705.1.1, each meter identified in Table 705.1.1 shall be capable of communicating water consumption data remotely and at a minimum, be capable of providing daily data with electronic data storage and reporting capability that can produce reports that show daily, monthly, and annual water consumption.
+> 
+> ### 705.1.1 Metering
+> 
+> All potable and nonpotable water supplied to the applications listed in Table 705.1.1 shall be individually metered in accordance with the requirements indicated in Table 705.1.1. Similar appliances and equipment shall be permitted to be grouped and supplied from piping connected to a single meter.
+> 
+> ## TABLE 705.1.1 - METERING REQUIREMENTS
+> 
+> | APPLICATION | REQUIREMENTS |
+> |-------------|--------------|
+> | Irrigation | Irrigation systems that are automatically controlled shall be metered. |
+> | Tenant spaces | Tenant spaces that are estimated to consume over 1000 gallons of water per day shall be metered individually. |
+> | Onsite water collection systems | The makeup water lines supplying onsite water collection systems shall be metered. |
+> | Ornamental water features | Ornamental water features with a permanently installed water supply shall be required to utilize a meter on makeup water supply lines. |
+> | Pools and in-ground spas | Indoor and outdoor pools and in-ground spas shall be required to utilize a meter on makeup water supply lines. |
+> | Cooling towers | Cooling towers of 100 tons capacity or greater or groups of towers shall be required to utilize a meter on makeup water and blow-down water supply lines. |
+> | Steam boilers | The makeup water supply line to steam boilers anticipated to draw more than 100,000 gallons annually or having a rating of 500,000 Btu/h or greater shall be metered. |
+> | Industrial processes | Industrial processes consuming more than 1,000 gallons per day on average shall be metered individually. |
+> | Evaporative coolers | Evaporative coolers supplying in excess of 0.6 gpm, on average, makeup water shall be metered. |
+> | Fluid coolers and chillers | Water-cooled fluid coolers and chillers that do not utilize closed-loop recirculation shall be metered. |
+> | Roof spray systems | Roof spray systems for irrigating vegetated roofs or thermal conditioning shall be metered. |
+> 
+> ---
+> 
+> **For SI:** 1 gallon = 3.8 L, 1 gallon per minute = 3.8 Lpm, 1 ton = 12,000 Btu, 1 British thermal unit per hour = 0.00029 kWh.
+
+</details>
