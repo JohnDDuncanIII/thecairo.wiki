@@ -127,9 +127,8 @@ Effective May 29, 2020
 
 </details>
 
-## [District Of Columbia Stormwater Management Guidebook: January 2020](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/EntireDraftStormwaterManagementGuidebook_0.pdf)
+## [District Of Columbia Stormwater Management Guidebook: January 2020](https://octo.quickbase.com/up/bjezqk3qc/a/r257/e6/v0)
 
-- https://octo.quickbase.com/up/bjezqk3qc/a/r257/e6/v0
 - https://doee.dc.gov/swguidebook
 
 <details>
