@@ -31,7 +31,7 @@
 
 </details>
 
-### [Fiscal Year 2026 Local Budget Act of 2025](https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/FY26_BSA_Council_transmittal_version_05_27_2025_0.pdf)
+### [Fiscal Year 2026 Budget Support Act of 2025](https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/FY26_BSA_Council_transmittal_version_05_27_2025_0.pdf)
 
 <details>
 
