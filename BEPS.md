@@ -20,7 +20,7 @@
 > 
 > ## Background
 > 
-> The District requires all buildings to meet building energy performance standards (BEPS) set by the Department of Energy and Environment (DOEE).<sup>104</sup> All privately-owned buildings with at least 25,000 and 100,000 square feet of gross floor area must meet BEPS by 2028 and 2034, respectively. The subtitle extends BEPS applicability for 25,000 and 10,000 square foot buildings from 2028 and 2034 to 2034 and 2040. The subtitle also delays from 2028 to 2034 the start of the six-year cycle for DOEE to establish and update property types and BEPS for each property type.
+> The District requires all buildings to meet building energy performance standards (BEPS) set by the Department of Energy and Environment (DOEE).<sup>106</sup> All privately-owned buildings with at least 25,000 and 100,000 square feet of gross floor area must meet BEPS by 2028 and 2034, respectively. The subtitle extends BEPS applicability for 25,000 and 10,000 square foot buildings from 2028 and 2034 to 2034 and 2040. The subtitle also delays from 2028 to 2034 the start of the six-year cycle for DOEE to establish and update property types and BEPS for each property type.
 >
 > The subtitle also eliminates a defined compliance cycle of five years in favor of a compliance cycle defined by DOEE administratively. When a building fails to meet BEPS, the subtitle gives the building owner until January 1<sup>st</sup> of the year preceding the beginning of the next compliance period to become compliant.
 > 
