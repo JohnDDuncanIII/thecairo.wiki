@@ -1,13 +1,13 @@
 # Building Energy Performance Standards
 
 ## Delay
-- https://dc.beam-portal.org/helpdesk/kb/BEPS_Guidebook/74/
+- [Building Performance Helpdesk: Guidebook, Chapter 5 – Delay of Compliance](https://dc.beam-portal.org/helpdesk/kb/BEPS_Guidebook/74/)
 
 ## Data
 
-[Building Energy Performance: Open Data DC](https://opendata.dc.gov/datasets/DCGIS::building-energy-performance/explore?location=38.910895%2C-77.037477%2C18.39)
+- [Building Energy Performance: Open Data DC](https://opendata.dc.gov/datasets/DCGIS::building-energy-performance/explore?location=38.910895%2C-77.037477%2C18.39)
 
-[Building Energy Performance: DC Department of Energy and Environment (DOEE)](https://buildingperformancedc.org/#dc/2023?layer=energy_star_score&sort=energy_star_score&order=desc&lat=38.91179797482432&lng=-77.03592896461487&zoom=17&building=PM14009898)
+- [Building Energy Performance: DC Department of Energy and Environment (DOEE)](https://buildingperformancedc.org/#dc/2023?layer=energy_star_score&sort=energy_star_score&order=desc&lat=38.91179797482432&lng=-77.03592896461487&zoom=17&building=PM14009898)
 
 ## [FY 2026 budget](https://mayor.dc.gov/page/mayor-bowser-presents-grow-dc-our-fiscal-year-2026-budget)
 ### [Fiscal Impact Statement – “Fiscal Year 2026 Budget Support Act of 2025](https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/FY26_BSA__Fiscal_Impact_Statement.pdf)
