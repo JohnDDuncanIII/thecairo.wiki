@@ -17,16 +17,65 @@ https://opendata.dc.gov/datasets/DCGIS::building-energy-performance/explore?loca
 
 https://buildingperformancedc.org/#dc/2023?layer=energy_star_score&sort=energy_star_score&order=desc&lat=38.91179797482432&lng=-77.03592896461487&zoom=17&building=PM14009898
 
-## FY 2026 budget
+## [FY 2026 budget](https://mayor.dc.gov/page/mayor-bowser-presents-grow-dc-our-fiscal-year-2026-budget)
+### [Fiscal Impact Statement – “Fiscal Year 2026 Budget Support Act of 2025](https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/FY26_BSA__Fiscal_Impact_Statement.pdf)
 
-- https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/FY26_BSA__Fiscal_Impact_Statement.pdf (Page 54)
+<details>
+
+<summary>Page 54</summary>
 
 > The subtitle also eliminates a defined compliance cycle of five years in favor of a compliance cycle defined by DOEE administratively. When a building fails to meet BEPS, the subtitle gives the building owner until january 1st of the year preceding the beginning of the next compliance period to become compliant.
-> 
 
-- https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/FY26_BSA_Council_transmittal_version_05_27_2025_0.pdf (Pages 215-217)
+</details>
+
+### [Fiscal Year 2026 Local Budget Act of 2025](https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/page_content/attachments/FY26_BSA_Council_transmittal_version_05_27_2025_0.pdf)
+
+<details>
+
+<summary>Pages 215-217</summary>
+
+> # SUBTITLE G. BUILDING ENERGY PERFORMANCE STANDARDS
+> 
+> ## Sec. 6061. Short title.
+> 
+> This subtitle may be cited as the "Building Energy Performance Standards Amendment Act of 2025".
+> 
+> ---
+> 
+> ## Sec. 6062. Section 301 of the CleanEnergy DC Omnibus Amendment Act of 2018, effective March 22, 2019 (D.C. Law 22-257; D.C. Official Code § 8-1772.21), is > amended as follows:
+> 
+> ### (a) Subsection (a) is amended as follows:
+> 
+> (1) Paragraph (2) is amended by striking the phrase "Beginning January 1, 2028" and inserting the phrase "Beginning January 1, 2034" in its place.
+> 
+> (2) Paragraph (3) is amended by striking the phrase "Beginning January 1, 2034" and inserting the phrase "Beginning January 1, 2040" in its place.
+> 
+> ### (b) Subsection (b)(1) is amended as follows:
+> 
+> (1) Subparagraph (A) is amended by striking the date "January 1, 2028" and inserting the date "January 1, 2034" in its place.
+> 
+> (2) Subparagraph (B) is amended by striking the phrase "each 5-year compliance cycle" and inserting the phrase "each compliance cycle" in its place.
+> 
+> ### (c) Subsection (c) is amended to read as follows:
+> 
+> "(c) All buildings below the energy performance standard for their property type, established pursuant to subsection (b)(1) and (2) of this section, shall have > until January 1 of the year preceding the beginning of the next compliance cycle to meet the building energy performance requirements established by DOEE.".
+> 
+> ### (d) Subsection (d) is amended as follows:
+> 
+> (1) Paragraph (1) is amended by striking the phrase "5-year compliance cycle" each place it appears and inserting the phrase "compliance period" in its place.
+> 
+> (2) Paragraph (2A) is amended by striking the phrase "beginning January 1, 2028" and inserting the phrase "beginning January 1, 2034" in its place.
+> 
+> ### (e) Subsection (g) is amended by striking the phrase "5-year compliance period" and inserting the phrase "compliance period" in its place.
+
+</details>
 
 ## Honeydew
+
+<details>
+
+<summary>Email, </summary>
+
 > Hi John,
 >
 > Thanks so much for sharing this, I’m really glad you brought it to our attention. I had seen the proposed BEPS pause in the budget, but I hadn’t dug into the amendment language yet, so this was very helpful.
@@ -36,12 +85,16 @@ https://buildingperformancedc.org/#dc/2023?layer=energy_star_score&sort=energy_s
 > If the FY26 budget and the Subtitle VI(G) amendment are adopted, and Cycle 2 is officially pushed back to begin in 2034, then the new deadline to comply with Cycle 1 would shift to January 1, 2033 (even better). In practice, that means all savings would need to be realized by calendar year 2032, since DOEE will most likely evaluate 2032 energy data.
 >
 > We’re in close communication with CAI’s lobbyist and will monitor both the DC Council process and Congressional approval of the budget, which could take some time. We’ll keep you posted on any updates as they unfold. In fact, we’re hosting another webinar through CAI’s DC Legislative Action Committee on 6/26, where we’ll highlight success stories from community associations that have already achieved BEPS compliance through various energy conservation measures. We’ll also provide legislative updates, including the potential BEPS pause and the proposed removal of ENERGY STAR Portfolio Manager (tool used for benchmarking) along with the 30% Solar Investment Tax Credit as outlined in the current version of the “Big Beautiful Bill.” You can sign up using the link below:
-
+>
 > https://caidc.glueup.com/event/legislative-update-series-washington-dc-144519/
 
-## Building Innovation Hub
+</details>
 
-- https://buildinginnovationhub.org/beps-2026-dc-budget-changes/
+## [Building Innovation Hub](https://buildinginnovationhub.org/beps-2026-dc-budget-changes/)
+
+<details>
+
+<summary>Source</summary>
 
 > - The BEPS 1 compliance deadline be effectively pushed from December 31, 2026 to December 31, 2032;
 > - BEPS Period 2, which covers private buildings 25,000 square feet and up, starts January 1, 2034 (currently it is scheduled to start January 1, 2028);
@@ -61,6 +114,8 @@ https://buildingperformancedc.org/#dc/2023?layer=energy_star_score&sort=energy_s
 > | Cycle 1 | >50,000 GFA   | 2021                | 2032                | 2033             |
 > | Cycle 2 | >25,000 GFA   | 2034                | 2038                | 2039             |
 > | Cycle 3 | >10,000 GFA   | 2040                | 2044                | 2045             |
+
+</details>
 
 ## [Zero Energy/Zero Carbon](https://dob.dc.gov/page/zero-energy-zero-carbon)
 ### [District Of Columbia Multifamily Guide An Advanced Guideline To Achieve Significant, Predictable Energy Savings In Multifamily Buildings](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/DC_MFGuide.pdf)
