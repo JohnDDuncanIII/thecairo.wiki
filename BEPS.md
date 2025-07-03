@@ -14,9 +14,29 @@
 
 <details>
 
-<summary>Page 54</summary>
+<summary>Page 54–55</summary>
 
-> The subtitle also eliminates a defined compliance cycle of five years in favor of a compliance cycle defined by DOEE administratively. When a building fails to meet BEPS, the subtitle gives the building owner until january 1st of the year preceding the beginning of the next compliance period to become compliant.
+> # Subtitle (VI)(G) – Building Energy Performance Standards Amendment Act of 2025
+> 
+> ## Background
+> 
+> The District requires all buildings to meet building energy performance standards (BEPS) set by the Department of Energy and Environment (DOEE).<sup>104</sup> All privately-owned buildings with at least 25,000 and 100,000 square feet of gross floor area must meet BEPS by 2028 and 2034, respectively. The subtitle extends BEPS applicability for 25,000 and 10,000 square foot buildings from 2028 and 2034 to 2034 and 2040. The subtitle also delays from 2028 to 2034 the start of the six-year cycle for DOEE to establish and update property types and BEPS for each property type.
+> 
+> ---
+> 
+> <sup>104</sup> For a first offense, a driver can have the $100 fine suspended if they, subsequent to the offense, purchase a hands-free device.
+> 
+> <sup>105</sup> Distracted Driving Safety Act of 2004, effective March 30, 2004 (D.C. Law 15-124; D.C. Official Code § 50-1731.01 et seq.).
+> 
+> <sup>106</sup> CleanEnergy DC Omnibus Amendment Act of 2018, effective March 22, 2019 (D.C. Law 22-257; D.C. Official Code § 8-1772.21).
+> 
+> ---
+> 
+> The subtitle also eliminates a defined compliance cycle of five years in favor of a compliance cycle defined by DOEE administratively. When a building fails to meet BEPS, the subtitle gives the building owner until January 1<sup>st</sup> of the year preceding the beginning of the next compliance period to become compliant.
+> 
+> ## Financial Plan Impact
+> 
+> DOEE manages the BEPS program through the setting of standards, receipt of energy benchmarking reports, enforcement, and monitoring of compliance efforts. DOEE is able to manage the bill's changes to the compliance timelines within its approved budget.
 
 </details>
 
