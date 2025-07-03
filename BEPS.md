@@ -14,7 +14,7 @@
 
 <details>
 
-<summary>Page 54–55</summary>
+<summary>Pages 54–55</summary>
 
 > # Subtitle (VI)(G) – Building Energy Performance Standards Amendment Act of 2025
 > 
