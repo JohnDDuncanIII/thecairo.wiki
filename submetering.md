@@ -1360,7 +1360,9 @@ piping connected to a single meter.
 
 ---
 
-## [2008 Clean Energy Law Spurs Progress But District Can Do More To Cut Emissions](https://dcauditor.org/report/2008-clean-energy-law-spurs-progress-but-district-can-do-more-to-cut-emissions/)
+## [2008 Clean Energy Law Spurs Progress But District Can Do More To Cut Emissions](https://dcauditor.wpenginepowered.com/wp-content/uploads/2023/08/Clean.Affordable.Energy.2.27.20.pdf)
+
+- https://dcauditor.org/report/2008-clean-energy-law-spurs-progress-but-district-can-do-more-to-cut-emissions/
 
 - Published February 27, 2020, A report by the Office of the District of Columbia Auditor
 
