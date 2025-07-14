@@ -1226,6 +1226,8 @@ piping connected to a single meter.
 
 ## [Notice of Availability Inclusionary Zoning Units & Affordable Dwelling Units](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2024-05-02-NOA.docx)
 
+- https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/page_content/attachments/Annual%20Report%20Template%202024-02-28.xlsx
+
 <details>
 <summary>Source, Page 2</summary>
 
@@ -1353,6 +1355,74 @@ piping connected to a single meter.
 > **CCB.4 Incentivize and require submetering**
 
 > Change laws and regulations to allow residential building owners to meter the energy consumption of residential tenants on an individual basis to better understand and reduce energy use, and phase-in requirements for commercial building owners to meter the energy consumption of commercial tenants.
+
+</details>
+
+---
+
+## [2008 Clean Energy Law Spurs Progress But District Can Do More To Cut Emissions](https://dcauditor.org/report/2008-clean-energy-law-spurs-progress-but-district-can-do-more-to-cut-emissions/)
+
+- Published February 27, 2020, A report by the Office of the District of Columbia Auditor
+
+<details>
+
+<summary>Source, Page 3</summary>
+
+>  The Council should consider incentives for
+submetering of non-residential buildings and
+changes to District law to allow residential
+submetering.
+
+</details>
+
+<details>
+
+<summary>Source, Page 52–53</summary>
+
+> **Residential Submetering Has the Potential to Save Tenants Money**
+> In evaluating whether there are any additional avenues to improve the energy efficiency of the District’s building stock we identified two policy areas that the Council and DOEE could consider. Encouraging the practice of “submetering” represents one policy tool that the District does not currently employ. “Submetering” refers to when the building owner pays a bulk rate for electricity on the basis of a utility owned master meter, and then charges tenants for their actual individual usage based on property-owned submeters. “Direct metering” is when each unit is supplied with a utility-owned meter and the utility bills each tenant for electricity usage at the retail residential rate. “Master metering” is when the building owner pays a bulk rate for electricity on the basis of a utility-owned master meter, and then charges tenants equally for the electricity costs without regard for actual usage. New York City requires submetering of non-residential buildings greater than 25,000 square feet. In the District, the D.C. code expressly permits but does not require submetering of non residential buildings but is silent on submetering of residential buildings.<sup>78</sup>
+
+> Submetering has the potential to reduce energy consumption because it allows tenants to save money when they use less electricity. The practice of residential submetering generally involves installing electric meters (“submeters”) for each unit in a building that is master metered. A master-metered building typically pays a bulk-rate for electricity, and without submeters each residential unit pays the same amount per square foot toward the master-metered electricity bill regardless of actual electricity consumption. If the building owner decides to install submetering equipment, the building continues to be master-metered but each unit is now only responsible for paying the building owner for the amount of electricity they consume. The possible benefits are two-fold: the building continues pay the bulk-rate for electricity and the tenant is motivated to reduce energy consumption because the occupant realizes any resulting savings.
+
+> Residential submetering could, however, present complications for low-income and rent-controlled housing. In master-metered buildings where tenants’ utility costs are normally included in the total rent, submetering would allow the landlord to offer a decrease in rent in return for the tenant taking on the cost of paying utilities. However, the District might need to establish an oversight mechanism to allow the tenant some recourse in the event that paying for utilities significantly outweighs the savings on rent. And submetering presents further complications for master-metered buildings participating in low-income housing programs because the subsidy to the landlord usually includes an amount for utility costs. Submetering in these situations would require a mechanism to equitably share with the tenant any savings on utilities that result if the tenant uses less energy. To capitalize on the potential for submetering to realize energy savings and cost savings for tenants, the Council may need to enact legislation explicitly legalizing submetering in residential buildings and authorize District agencies to provide incentives for building owners to install submetering equipment in residential and non-residential buildings.
+
+> **Recommendation 10**
+
+> **The D.C. Council should consider incentives or requirements for submetering of nonresidential buildings, and changes to District law to allow residential submetering.**
+
+> <sup>78 District law and regulations allow submetering of non-residential buildings but omit any mention of residential submetering, see
+D.C. Code §34-1552 et seq..</sup>
+
+</details>
+
+<details>
+
+<summary>Source, Page 89</summary>
+
+> With regard to ODCA’s recommendations related to reducing energy consumption from commercial and residential buildings in the District, DOEE agreed that the District’s policies should encourage submetering—particularly in residential buildings—and the use of green leases. Where DOEE disagreed is in the need for creating new incentives and requirements to encourage these practices; DOEE believes that the agency’s plans for implementing the Building Energy Performance Standard (BEPS) program will include sufficient incentives for building owners to invest in submetering—at least where it is allowed in non-residential buildings—and also sufficient incentives for buildings owners to adopt green leases. ODCA acknowledges that the BEPS program will, by setting standards for certain size-classes of privately owned commercial and residential buildings in the District, encourage building owners to identify the most cost-effective means of improving energy efficiency. Although the timeline for fully implementing BEPS stretches to 2026, ODCA encourages DOEE to adopt ODCA’s recommendations and use the implementation of BEPS as evidence of compliance.
+
+</details>
+
+<details>
+
+<summary>Source, Page 92</summary>
+
+> | **Recommendation** | **Is There a Cost to the Agency to Implement?** | **Potential to Generate Revenue or Savings to the District?** | **Specific Agency/Entity or District-Wide Goal Advanced by Recommendation** |
+> |--------------------|--------------------------------------------------|---------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+> | 10. The D.C. Council should consider incentives or requirements for submetering of nonresidential buildings, and changes to District law to allow residential submetering. | No | No | DOEE FY 2020 strategic objective #4: “Increase engagement with District residents, businesses, and institutions in meaningful and equitable ways to increase understanding and adoption of innovative sustainability practices and implement cutting edge programs and policies that ensure the District remains a national and international leader in areas of sustainability, green building deployment, and climate change mitigation and adaptation.” |
+
+</details>
+
+<details>
+
+<summary>Source, Page 99</summary>
+
+> Implementation Status— Clean and Affordable Energy Act of 2008
+>
+> Other Provisions
+> | **Provision** | **Statutory Reference** | **Implementation Summary** |
+> |---------------|--------------------------|------------------------------|
+> | Submetering | Title VII Submetering provisions Sec. 701 Sec. 702 Sec. 703 | The Public Service Commission has adopted rules incorporating the changes to submetering rules in the CAEA. |
 
 </details>
 
