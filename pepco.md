@@ -1,3 +1,23 @@
+## Business
+BCSTPEPCO@exeloncorp.com
+
+833-504-8659
+
+Attn: Matti for billing/invoices
+
+From Ms. Cash @ 2300 Martin Luther King, Jr., Ave., S.E.
+
+## Residential
+https://www.pepco.com/SiteCollectionDocuments/Pepco%20MD%20At%20Your%20Service.pdf
+
+| Location              | Address                                     | Office            | Days      | Hours                   |
+|-----------------------|---------------------------------------------|-------------------|-----------|-------------------------|
+| **Washington, D.C.**  | 701 Ninth Street, N.W.                      | —                 | M–F       | 8:30 a.m. – 5:15 p.m.   |
+|                       | 2300 Martin Luther King, Jr., Ave., S.E.    | —                 | M–F       | 9 a.m. – 5 p.m.         |
+| **Maryland**          | 8300 Old Marlboro Pike, Forestville, MD*    | Cashier’s window  | M, W, F   | 10 a.m. – 2 p.m.        |
+|                       |                                             | Business office   | M–F       | 10 a.m. – 2 p.m.        |
+|                       | 201 West Gude Drive, Rockville, MD*         | —                 | M–F       | 10 a.m. – 2 p.m.        |
+
 ## Pepco Meter Error
 ### Meter Replacement
 According to the [2024.03.01 — Pepco Bill](https://drive.google.com/file/d/1DskSsBWRFf_M392YdWUijp091GDtvBUG/view?usp=sharing), "[our] meter was changed on Dec 13 [2023]."
