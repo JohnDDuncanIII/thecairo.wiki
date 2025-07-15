@@ -1,11 +1,7 @@
 ## Business
-BCSTPEPCO@exeloncorp.com
-
-833-504-8659
-
-Attn: Matti for billing/invoices
-
-From Ms. Cash @ 2300 Martin Luther King, Jr., Ave., S.E.
+| **Location** | **Address**                              | **Email** | **Phone** | **Hours** | **Primary Contacts** |
+|--------------|------------------------------------------|-----------|-----------|-----------|----------------------|
+| Washington, DC | 2300 Martin Luther King Jr. Ave SE | [BCSTPEPCO@exeloncorp.com](mailto:BCSTPEPCO@exeloncorp.com) | 833‑504‑8659 | — | **Matti** — billing/invoices<br>**Ms. Cash** |
 
 ## Residential
 https://www.pepco.com/SiteCollectionDocuments/Pepco%20MD%20At%20Your%20Service.pdf
