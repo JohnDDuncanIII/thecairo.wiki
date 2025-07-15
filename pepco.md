@@ -198,6 +198,10 @@ So, while the Cairo could have continued paying 0.09922/kWh until May 2025, we i
 - https://www.dcregs.dc.gov/Common/DCMR/RuleList.aspx?ChapterNum=15-3&ChapterId=278
 - https://dcpsc.org/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1.aspx
 
+<details>
+
+<summary>Source, Pages 14–16</summary>
+
 > # District of Columbia Municipal Regulations
 > ## CHAPTER 3: CONSUMER RIGHTS AND RESPONSIBILITIES
 > 
