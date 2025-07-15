@@ -1,10 +1,15 @@
 ## Business
-| **Location** | **Address**                              | **Email** | **Phone** | **Hours** | **Primary Contacts** |
-|--------------|------------------------------------------|-----------|-----------|-----------|----------------------|
-| Washington, DC | 2300 Martin Luther King Jr. Ave SE | [BCSTPEPCO@exeloncorp.com](mailto:BCSTPEPCO@exeloncorp.com) | 833‑504‑8659 | — | **Matti** — billing/invoices<br>**Ms. Cash** |
+- **Email:** [BCSTPEPCO@exeloncorp.com](mailto:BCSTPEPCO@exeloncorp.com)  
+- **Phone:** 833-504-8659  
+- **Attention:** Matti (for billing/invoices)  
+- **Referred by:** Ms. Cash @ 2300 Martin Luther King, Jr. Ave., S.E.
 
 ## Residential
-https://www.pepco.com/SiteCollectionDocuments/Pepco%20MD%20At%20Your%20Service.pdf
+- https://www.pepco.com/my-account/customer-support/contact-us/customer-guides
+- [Maryland Electric Customer Handbook: At Your Service 2016-2017](https://www.pepco.com/SiteCollectionDocuments/Pepco%20MD%20At%20Your%20Service.pdf)
+- [Maryland Electric Customer Handbook: At Your Service 2024–2025](https://azure-na-assets.contentstack.com/v3/assets/bltbb7c204688a1a6a8/bltb614da37169223d7/676420cc48ed59e05a475e13/AYS_Pepco-MD_Customer_Handbook_12.24_ada.pdf)
+- [DC Electric Customer Handbook: At Your Service 2024-2025](https://azure-na-assets.contentstack.com/v3/assets/bltbb7c204688a1a6a8/blt6b4515e85411093d/676420cc206a960ef6ae4d1d/AYS_Pepco-DC_Guide_10.24-ADA.pdf)
+- [https://opc-dc.gov/consumer-assistance/utilities-help/electric/](https://web.archive.org/web/20240715092926/https://opc-dc.gov/consumer-assistance/utilities-help/electric/)
 
 | Location              | Address                                     | Office            | Days      | Hours                   |
 |-----------------------|---------------------------------------------|-------------------|-----------|-------------------------|
@@ -13,6 +18,15 @@ https://www.pepco.com/SiteCollectionDocuments/Pepco%20MD%20At%20Your%20Service.p
 | **Maryland**          | 8300 Old Marlboro Pike, Forestville, MD*    | Cashier’s window  | M, W, F   | 10 a.m. – 2 p.m.        |
 |                       |                                             | Business office   | M–F       | 10 a.m. – 2 p.m.        |
 |                       | 201 West Gude Drive, Rockville, MD*         | —                 | M–F       | 10 a.m. – 2 p.m.        |
+
+### Customer Service
+7 a.m. –  8 p.m. M–F
+202-833-7500
+202-872-4641 (Spanish)
+
+### Outages & report downed wires and life-threatening emergencies by phone
+1-877-PEPCO-62 (1-877-737-2662)
+202-872-2369 (TTY/TTD)
 
 ## Pepco Meter Error
 ### Meter Replacement
