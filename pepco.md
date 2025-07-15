@@ -193,6 +193,88 @@ This raise was
 
 So, while the Cairo could have continued paying 0.09922/kWh until May 2025, we instead paid $0.11996/kWh due to the 2-year 100% green energy supply contract with Direct Energy Business, as negotiated by TNWLC and signed on behalf of all of their portfolio properties. While this led to increased energy costs between April 2024 and June 2025 when compared to the standard Pepco SOS supply rate, it will theoretically assuage our costs from June 2025 until the bulk energy contract with DEB expires in October 2026.
 
+## [District of Columbia Municipal Regulations: CHAPTER 3: CONSUMER RIGHTS AND RESPONSIBILITIES](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-3-Compiled-(3).pdf.aspx?lang=en-US)
+
+- https://www.dcregs.dc.gov/Common/DCMR/RuleList.aspx?ChapterNum=15-3&ChapterId=278
+- https://dcpsc.org/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1.aspx
+
+> # District of Columbia Municipal Regulations
+> ## CHAPTER 3: CONSUMER RIGHTS AND RESPONSIBILITIES
+> 
+> ### 304.16
+> When a billing error has occurred, the Electric Utility, Natural Gas Utility or the Energy Supplier shall:
+> 
+> (a) Notify the Commission and the Office of the People's Counsel when a billing error has affected one hundred (100) or more customers or when the number of affected customers is equal to or more than two (2) percent of the Electric Utility, Natural Gas Utility or Energy Supplier's customer base in the District, whichever is fewer. The Electric Utility, Natural Gas Utility or Energy Supplier with a customer base of fewer than one hundred (100) customers shall report errors when ten (10) or more customers are affected.
+> 
+> (b) Submit an initial billing error notification within five (5) business days of discovering or being notified of the error. After submitting the initial notification, the Electric Utility, Natural Gas Utility or Energy Supplier must submit a follow-up written report within fourteen (14) calendar days and a final written report within sixty (60) calendar days.
+> 
+> (c) Send the initial billing error notification via e-mail to the Commission's Office of Compliance & Enforcement and the Office of the People's Counsel, and subsequently file the notice required by Subsection 304.16(b) with the Commission and provide a copy to the Office of the People's Counsel.
+> 
+> ### 304.17
+> The initial billing error notification shall contain the following information:
+> 
+> (a) Type(s) of billing error(s) found;
+> 
+> (b) Date and time the billing error(s) was discovered;
+> 
+> (c) How the Electric Utility, Natural Gas Utility or Energy Supplier discovered the error(s); and
+> 
+> (d) Approximate number of customers affected.
+> 
+> ### 304.18
+> The Electric Utility, Natural Gas Utility or Energy Supplier shall file a follow-up written report with the Commission, with a copy provided to the Office of the People's Counsel, within fourteen (14) calendar days of the initial report. The follow-up written report, shall contain the following information:
+> 
+> (a) Type(s) of billing error(s);
+> 
+> (b) Date and time of the billing error(s);
+> 
+> (c) Number of customers affected;
+> 
+> (d) Cause of the error and status of any and all corrective action(s) taken; and
+> 
+> (e) Timeline for completing any and all other required corrective action(s) which must include the provision of refunds and/or credits, to be received by the customer, no later than 60 days after the billing error(s) was discovered, as necessary to correct the billing error(s).
+> 
+> ### 304.19
+> The Electric Utility, Natural Gas Utility or Energy Supplier shall file a final written report with the Commission and provide a copy to the Office of the People's Counsel. The final written report shall contain the following information:
+> 
+> (a) Type(s) of billing error(s);
+> 
+> (b) Date and time of billing error(s);
+> 
+> (c) Number of customers affected, and the dollar amount involved;
+> 
+> (d) Duration of the billing error(s);
+> 
+> (e) Cause of the error, corrective action(s) and preventative measure(s) taken; and
+> 
+> (f) Lessons learned, if any.
+> 
+> ### 304.20
+> Upon receipt of the final written report, the Commission shall determine whether any further investigation is necessary.
+> 
+> ### 304.21
+> No later than sixty (60) days after the date the Electric Utility, Natural Gas Utility or Energy Supplier discovers or is notified of the billing error(s), consistent with the requirements of Subsection 304.16, it shall notify each affected customer of the following:
+> 
+> (a) The nature of the error;
+> 
+> (b) The amount by which the customer's previous bill(s) was inaccurate;
+> 
+> (c) If appropriate, the steps the Electric Utility, Natural Gas Utility or Energy Supplier will take to ensure that the customer receives a full refund if overbilled, or when customers will be required to make payment if underbilled, no later than sixty (60) days; and
+> 
+> (d) The Electric Utility, Natural Gas Utility or Energy Supplier shall by letter, bill insert, or any other means by which the Electric Utility, Natural Gas Utility or Energy Supplier and the customer have agreed to communicate, summarize and describe to customers the nature of the billing error and the corrective action that the company intends to implement. If a refund or outstanding balance change occurs on a customer's billing statement, the Electric Utility, Natural Gas Utility or Energy Supplier shall provide a clear description and explanation of the billing error in the letter, bill insert, or other means by which the customer has agreed to receive communication.
+> 
+> ### 304.22
+> Any Electric Utility, Natural Gas Utility or Energy Supplier that violates this section may be subject to Sanctions as determined by the Commission consistent with D.C. Official Code § 34-607.
+>
+> SOURCE: Final Rulemaking published at 25 DCR 10381, 10391 (June 1, 1979); as amended
+by Notice of Final Rulemaking published at 55 DCR 10014 (September 26, 2008); as amended
+by Notice of Final Rulemaking published at 55 DCR 12494 (December 12, 2008); as amended
+by Final Rulemaking published at 67 DCR 4551 (April 24, 2020).
+
+### [Section: 15-399: DEFINITIONS](https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=15-399)
+
+> Customer: An accountholder or purchaser of electric, natural gas or Telecommunications services for residential use in the District of Columbia, excluding master-metered apartments with four or more units.  An Account holder is a person in whose name an account with a Utility, Energy Supplier, or Telecommunications Service Provider has been established.
+
 ## Sources
 ### Pepco
 - [Pepco GENERAL TERMS AND CONDITIONS FOR FURNISHING ELECTRIC SERVICE IN THE DISTRICT OF COLUMBIA](https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/bltdf7b115ad393d5e9/65d4a85c602413000d2dc980/Pepco_DC_Terms_and_Conditions_clean-_CURRENT-1130_and_1155_EV_Make_Ready_2.19.24.pdf?branch=prod_alias)
