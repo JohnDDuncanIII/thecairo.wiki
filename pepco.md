@@ -1,8 +1,24 @@
+
 ## Business
 - **Email:** [BCSTPEPCO@exeloncorp.com](mailto:BCSTPEPCO@exeloncorp.com)  
 - **Phone:** 833-504-8659  
 - **Attention:** Matti (for billing/invoices)  
 - **Referred by:** Ms. Cash @ 2300 Martin Luther King, Jr. Ave., S.E.
+
+## Office of People's Counsel (OPC)
+https://opc-dc.gov/connect-with-opc/
+
+- **Hours**: M–F, 8:45 AM to 5:15 PM
+- **Address**: 1133 15th Street N.W., Suite 500, Washington, DC 20005
+- **Phone**: (202) 727-3071
+- **Fax**: (202) 727-1014
+- **TTY-TTD**: (202) 727-2876
+- **Email**: info@opc-dc.gov
+
+### Direct Contact
+Ms. Linda Jefferson
+- jefferson@opc-dc-gov
+- 202-819-2889
 
 ## Residential
 - https://www.pepco.com/my-account/customer-support/contact-us/customer-guides
