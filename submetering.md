@@ -708,6 +708,11 @@ piping connected to a single meter.
 ### Subtitle IIIA. Electrical and Natural Gas Metering.
 #### Chapter 15A. Installation of Submetering Equipment.
 
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/CAEA_of_2008_B17-0492.pdf
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/BYLAWS%20OF%20THE%20SUSTAINABLE%20ENERGY%20UTILITY_Amended120915.pdf
+- https://code.dccouncil.gov/us/dc/council/laws/17-250
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/CAEA_of_2008_B17-0492.pdf
+
 <details>
 <summary>Source, §§ 34-1551 – 34-1553 from DC Code</summary>
 
