@@ -508,8 +508,8 @@ Court of Appeals No. 5661 (1933) [62 App. D.C. 63](https://www.casemine.com/judg
 > 738d Congress, 2d Session - House Document No. 134 - Twenty-first Annual Report Of The Public Utilities Commission Of The District Of Columbia		
 > These causes involved orders of the Public Utilities Commission approving regulations of the Potomac Electric Power Co. prohibiting the resale of electric current. The orders were sustained by the Supreme Court of the District of Columbia and the appeal was argued February 14, 1933, in the Court of Appeals. The Court of Appeals affirmed decision of the lower court on March 27, 1933. ( p.34)
 
-## 2024
-### [Hettinger v. Bozzuto Management Company](https://portal-dc.tylertech.cloud/app/RegisterOfActions/#/27C55DBD9CDAA83BC3339955AD62C713D42F5E8C5D3F33ECA29AE6FC5782CBE278D9A45590BCC40F6C30DB3946D824B84F56C5BAD54C302179B5359FC1AD66E0A921C348126EFCC2D576D09AFC88EC08/anon/portalembed)
+## 2023–2025
+### [Hettinger v. Bozzuto Management Company](https://portal-dc.tylertech.cloud/app/RegisterOfActions/#/27C55DBD9CDAA83BC3339955AD62C713D42F5E8C5D3F33ECA29AE6FC5782CBE278D9A45590BCC40F6C30DB3946D824B84F56C5BAD54C302179B5359FC1AD66E0A921C348126EFCC2D576D09AFC88EC08/anon/portalembed) (2023–2024, DC Superior Court)
 - https://casetext.com/case/hettinger-v-bozzuto-mgmt
 - https://www.govinfo.gov/app/details/USCOURTS-dcd-1_23-cv-03687/
 
@@ -551,6 +551,10 @@ Court of Appeals No. 5661 (1933) [62 App. D.C. 63](https://www.casemine.com/judg
 #### Reporting
 - https://www.tzlegal.com/news/hettinger-v-bozzuto-motion-to-dismiss-largely-denied/
 - https://www.vitallaw.com/news/advertising-d-d-c-dc-tenant-s-complaint-against-property-manager-adequately-states-consumer-protection-violation/ald01109b58e44cf14b47815425a1b8ca31a0?refURL=https%3A%2F%2Fwww.google.com%2F#.
+
+### [Hettinger v. Bozzuto Management Company](https://www.courtlistener.com/docket/68079823/hettinger-v-bozzuto-management-company/) (2023–2025, DC District Court)
+
+- https://www.pacermonitor.com/public/case/51658094/HETTINGER_v_BOZZUTO_MANAGEMENT_COMPANY
 
 # DC Government
 
