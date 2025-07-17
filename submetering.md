@@ -704,9 +704,7 @@ piping connected to a single meter.
 
 ---
 
-## [Code of the District of Columbia](https://code.dccouncil.gov/dc/council/code)
-### Subtitle IIIA. Electrical and Natural Gas Metering.
-#### Chapter 15A. Installation of Submetering Equipment.
+## [Code of the District of Columbia: Subtitle IIIA. Electrical and Natural Gas Metering: Chapter 15A. Installation of Submetering Equipment](https://code.dccouncil.gov/us/dc/council/code/titles/34/chapters/15A)
 
 - https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/CAEA_of_2008_B17-0492.pdf
 - https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/BYLAWS%20OF%20THE%20SUSTAINABLE%20ENERGY%20UTILITY_Amended120915.pdf
@@ -1478,8 +1476,60 @@ D.C. Code §34-1552 et seq..</sup>
 
 ---
 
-## Misc
-### [Boston Real Estate Board v. Dept. of Pub. Utilities](https://www.mass.gov/files/boston_real_estate_bd_v_dpu_334_mass._477.pdf)
+## [District of Columbia Municipal Regulations: CHAPTER 1: PUBLIC SERVICE COMMISSION RULES OF PRACTICE AND PROCEDURE](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-1-Compiled-(1).pdf.aspx?lang=en-US)
+
+<details>
+
+<summary>Source, Pages 53–54</summary>
+
+> # District of Columbia Municipal Regulations:
+> ## CHAPTER 1: PUBLIC SERVICE COMMISSION RULES OF PRACTICE AND PROCEDURE
+> 
+> ---
+> 
+> ## 144 DECLARATORY ORDERS
+> 
+> ### 144.1
+> Upon written petition of any interested person, the Commission, within its discretion, may issue a declaratory order regarding the applicability of any rule, regulation, or statute enforceable by it, to terminate a controversy (other than a contested case) or to remove uncertainty.
+> 
+> ### 144.2
+> A declaratory order, as provided in this section, shall be binding between the Commission and the petitioner as to a particular set of facts and circumstances unless such order is altered or set aside by a court.
+> 
+> ### 144.3
+> A declaratory order is subject to review in the manner provided in D.C. Code, title 43, Chapter 9 for the review of orders and decisions, except that the refusal of the Commission to issue a declaratory order shall not be subject to review.
+> 
+> ### 144.4
+> Each petition shall contain the following information:
+> 
+> (a) The name and address of petitioner;
+> 
+> (b) A clear and concise statement of facts and issues upon which the petition is based, and the position and interest of the petitioner;
+> 
+> (c) A reference to the specific section or sections of the statute, rule, or regulation, for which a declaratory order is sought;
+> 
+> (d) Signature of petitioner; and
+> 
+> (e) The signatory's address and telephone number.
+> 
+> ### 144.5
+> The Commission may decline to issue a declaratory order in its discretion and will not consider requests based upon hypothetical facts, past transactions, or nameless parties.
+> 
+> **SOURCE:** Final Rulemaking published at 34 DCR 2034 (March 27, 1987).
+> 
+> ---
+> 
+> ## 145 ADVISORY OPINIONS
+> 
+> ### 145.1
+> Any employee of the Commission or person may apply to the Office of General Counsel for an advisory opinion as to the interpretation or applicability of any Commission rule or action. Advisory opinions requested in writing or rendered in writing by the Office of General Counsel in the course of a pending proceeding shall be forwarded to all parties > of record.
+> 
+> **SOURCE:** Final Rulemaking published at 29 DCR 97 (January 1, 1982).
+
+</details>
+
+---
+
+## [Boston Real Estate Board v. Dept. of Pub. Utilities](https://www.mass.gov/files/boston_real_estate_bd_v_dpu_334_mass._477.pdf)
 
 334 Mass. 477, BOSTON REAL ESTATE BOARD et al. v. DEPARTMENT OF PUBLIC UTILITIES et al. QUAKER BUILDING CO. v. DEPARTMENT OF PUBLIC UTILITIES et al.
 
@@ -1506,6 +1556,10 @@ Electric Co., Pa.P.U.G. (1942), 42 P.U.R.(N.S.) 126; Ambassador, Inc., v. United
 Del.Sup.Ct. (1955), 11 P.U.R. (3d) 239. (There are other decisions in some of these States.)
 
 </details>
+
+---
+
+## Misc# 
 
 - https://www.energy.gov/sites/prod/files/2016/04/f30/DOE%20-%20Energy%20Efficiency%20in%20Separate%20Tenant%20Spaces_0.pdf
 - https://www.gsa.gov/system/files/Submetering_Business_Case_How_to_calculate_cost-effective_solutions_in_the_building_context.pdf
