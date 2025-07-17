@@ -277,7 +277,7 @@ Senior Policy Advisor, Government Affairs
 
 </details>
 
-- [SIXTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1928](https://www.govinfo.gov/content/pkg/SERIALSET-09174_00_00-002-0045-0000/pdf/SERIALSET-09174_00_00-002-0045-0000.pdf)
+##### [SIXTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1928](https://www.govinfo.gov/content/pkg/SERIALSET-09174_00_00-002-0045-0000/pdf/SERIALSET-09174_00_00-002-0045-0000.pdf)
 
 <details>
 <summary>Source, Page 4</summary>
@@ -310,7 +310,7 @@ tenants.
 #### Formal Case No. 203, IN THE MATTER OF THE Consideration whether the practice of sub-metering electric energy should be discontinued
 ##### [Order No. 748](https://edocket.dcpsc.org/apis/api/Filing/download?attachId=1604&guidFileName=OA/748.pdf) at rel. February 28, 1929.
 
-- [SEVENTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1929](https://www.govinfo.gov/content/pkg/SERIALSET-09301_00_00-002-0454-0000/pdf/SERIALSET-09301_00_00-002-0454-0000.pdf)
+##### [SEVENTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1929](https://www.govinfo.gov/content/pkg/SERIALSET-09301_00_00-002-0454-0000/pdf/SERIALSET-09301_00_00-002-0454-0000.pdf)
 
 <details>
 <summary>Source, Page 5</summary>
@@ -379,10 +379,8 @@ Co., which contract provided, among other things, that one who received electric
 
 </details>
 
-## 1932
-### TWENTIETH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1932
-
-https://www.govinfo.gov/content/pkg/SERIALSET-09720_00_00-002-0427-0000/pdf/SERIALSET-09720_00_00-002-0427-0000.pdf
+### 1932
+##### [TWENTIETH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1932](https://www.govinfo.gov/content/pkg/SERIALSET-09720_00_00-002-0427-0000/pdf/SERIALSET-09720_00_00-002-0427-0000.pdf)
 
 <details>
 <summary>Source, Page 8</summary>
@@ -401,20 +399,20 @@ Public Utilities Commission was entered on December 23, 1931, and in January 193
 
 </details>
 
-## 1933
-### TWENTY-FIRST ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1933
-
-https://www.govinfo.gov/content/pkg/SERIALSET-09863_00_00-002-0134-0000/pdf/SERIALSET-09863_00_00-002-0134-0000.pdf
+### 1933
+##### [TWENTY-FIRST ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1933](https://www.govinfo.gov/content/pkg/SERIALSET-09863_00_00-002-0134-0000/pdf/SERIALSET-09863_00_00-002-0134-0000.pdf)
 
 ## Case Law
 
-## 1931
-### Karrick v. Potomac Electric Power Co (1931)
+### 1931
+#### Karrick (James L. Karrick) v. Potomac Electric Power Company (1931)
 
 P.U.R. 1929B, 600
 
-### Moebs v. Potomac Electric Power Company
-Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 (1933) 64 F.2d 702 62 App. D.C. 64 LEXIS 4196
+### 1933
+#### Moebs (Joseph J. Moebs) v. Potomac Electric Power Company (1933)
+
+Court of Appeals No. 5662 (1933) 64 F.2d 702 62 App. D.C. 64 LEXIS 4196
 - https://scholar.google.com/scholar_case?case=7749081352091249860
 - https://www.courtlistener.com/opinion/6957919/moebs-v-potomac-electric-power-co/pdf/
 - https://case-law.vlex.com/vid/moebs-v-potomac-electric-895405016
@@ -447,8 +445,9 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 
 </details>
 
-### Lewis v. Potomac Electric Power Company (1933)
-P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. Court of Appeals No. 5661 (1933) [62 App. D.C. 63](https://www.casemine.com/judgement/us/5914a591add7b049346cc58b) [64 F.2d 701](https://www.casemine.com/judgement/us/5914a591add7b049346cc58b) LEXIS 4195 
+#### Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Company (1933)
+
+Court of Appeals No. 5661 (1933) [62 App. D.C. 63](https://www.casemine.com/judgement/us/5914a591add7b049346cc58b) [64 F.2d 701](https://www.casemine.com/judgement/us/5914a591add7b049346cc58b) LEXIS 4195 
 
 - https://scholar.google.com/scholar_case?case=6628400805838396971
 - https://www.courtlistener.com/opinion/6957918/lewis-v-potomac-electric-power-co/
@@ -506,8 +505,6 @@ P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. 
 
 </details>
 
-> Potomac Electric Power Co. D.C. P.U.C. (1929)
-
 > 738d Congress, 2d Session - House Document No. 134 - Twenty-first Annual Report Of The Public Utilities Commission Of The District Of Columbia		
 > These causes involved orders of the Public Utilities Commission approving regulations of the Potomac Electric Power Co. prohibiting the resale of electric current. The orders were sustained by the Supreme Court of the District of Columbia and the appeal was argued February 14, 1933, in the Court of Appeals. The Court of Appeals affirmed decision of the lower court on March 27, 1933. ( p.34)
 
@@ -515,10 +512,6 @@ P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. 
 ### [Hettinger v. Bozzuto Management Company](https://portal-dc.tylertech.cloud/app/RegisterOfActions/#/27C55DBD9CDAA83BC3339955AD62C713D42F5E8C5D3F33ECA29AE6FC5782CBE278D9A45590BCC40F6C30DB3946D824B84F56C5BAD54C302179B5359FC1AD66E0A921C348126EFCC2D576D09AFC88EC08/anon/portalembed)
 - https://casetext.com/case/hettinger-v-bozzuto-mgmt
 - https://www.govinfo.gov/app/details/USCOURTS-dcd-1_23-cv-03687/
-
-#### Reporting
-- https://www.tzlegal.com/news/hettinger-v-bozzuto-motion-to-dismiss-largely-denied/
-- https://www.vitallaw.com/news/advertising-d-d-c-dc-tenant-s-complaint-against-property-manager-adequately-states-consumer-protection-violation/ald01109b58e44cf14b47815425a1b8ca31a0?refURL=https%3A%2F%2Fwww.google.com%2F#.
 
 #### Memorandum opinion (4/26/24)
 - https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2023cv3687-19
@@ -554,6 +547,10 @@ P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. 
 > All hope is not yet lost for Plaintiff’s submetering theory.  While the PSC ban does not reach Defendant to make its submetering practice per se illegal, Plaintiff’s claim that such practice is nevertheless unfair, id., ¶ 92 (Subcount L), may still proceed.  Because submetering by a landlord removes tenants from protections set by the PSC against public-utility companies, see PSC March 1987 Order, a reasonable tenant may find this practice unfair.  See D.C. Code §§ 28-3904; Pearson, 961 A.2d at 1075.  In the instant case, Bozzuto’s submetering practice is  evenmore susceptible to such an unfairness finding because Defendant did not inform tenants of the additional utility charge until lease signing and because its charging of additional gas and electric utilities in the form of water heating and HVAC fees is  potentially misleading and deceptive.
 
 </details>
+
+#### Reporting
+- https://www.tzlegal.com/news/hettinger-v-bozzuto-motion-to-dismiss-largely-denied/
+- https://www.vitallaw.com/news/advertising-d-d-c-dc-tenant-s-complaint-against-property-manager-adequately-states-consumer-protection-violation/ald01109b58e44cf14b47815425a1b8ca31a0?refURL=https%3A%2F%2Fwww.google.com%2F#.
 
 # DC Government
 
