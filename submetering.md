@@ -1,5 +1,6 @@
+# Reporting
 ## Washington Post
-1929.03.02: [REMETERING RULED ILLEGAL IN HEARING ON SALE OF POWER: Practice Contrary to Terms of Contract, Utilities Commission Finds. NO DECISION IS MADE ON PREVENTION PLAN Current Bought at Wholesale and Retailed at Increase, Company Declares.](https://www.proquest.com/docview/150030608/CDCD0491061842A2PQ/7?accountid=46320&sourcetype=Newspapers)
+### [REMETERING RULED ILLEGAL IN HEARING ON SALE OF POWER: Practice Contrary to Terms of Contract, Utilities Commission Finds. NO DECISION IS MADE ON PREVENTION PLAN Current Bought at Wholesale and Retailed at Increase, Company Declares.](https://www.proquest.com/docview/150030608/CDCD0491061842A2PQ/7?accountid=46320&sourcetype=Newspapers) (3/2/1929)
 
 Page 22 ([pdf](https://github.com/user-attachments/files/20734714/REMETERING.RULED.ILLEGAL.IN.HEARING.ON.SALE.OF.POWER.pdf))
 
@@ -44,9 +45,7 @@ Page 22 ([pdf](https://github.com/user-attachments/files/20734714/REMETERING.RUL
 
 </details>
 
----
-
-1933.03.28: [“SUBMETERING CASE WON BY POWER FIRM AFTER LONG BATTLE: Court of Appeals Approves Pepco Control of Resale of Electricity.”](https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers)
+### [“SUBMETERING CASE WON BY POWER FIRM AFTER LONG BATTLE: Court of Appeals Approves Pepco Control of Resale of Electricity.”](https://www.proquest.com/docview/150451460/39653CB20E824369PQ/1?accountid=46320&sourcetype=Newspapers) (3/28/1933)
 
 Page 16 ([pdf](https://github.com/user-attachments/files/20661008/SUBMETERING_CASE_WON_BY_POWER_.pdf))
 
@@ -90,9 +89,7 @@ Page 16 ([pdf](https://github.com/user-attachments/files/20661008/SUBMETERING_CA
 
 </details>
 
----
-
-1987.03.07: ["DEVELOPER SEEKS REVERSAL OF LAW ON SEPARATE METERS"](https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/) ([proquest](https://www.proquest.com/docview/139188830/pageviewPDF/B228D1472FEF46D2PQ/2?accountid=46320&sourcetype=Newspapers))
+### ["DEVELOPER SEEKS REVERSAL OF LAW ON SEPARATE METERS"](https://www.washingtonpost.com/archive/realestate/1987/03/07/developer-seeks-reversal-of-law-on-separate-meters/8c108579-bee3-4c2c-8a6b-f0d59cf7b03d/) ([proquest](https://www.proquest.com/docview/139188830/pageviewPDF/B228D1472FEF46D2PQ/2?accountid=46320&sourcetype=Newspapers)) (3/7/1987)
 
 Page E3 ([pdf](https://github.com/user-attachments/files/20734797/Developer.Seeks.Reversal.of.Law.On.Separate.Meters.pdf))
 
@@ -171,9 +168,7 @@ Page E3 ([pdf](https://github.com/user-attachments/files/20734797/Developer.Seek
 
 </details>
 
----
-
-1987.07.15: ["BILL TO ALLOW WOMEN IN D.C. CLUBS ADVANCES"](https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/) ([proquest](https://www.proquest.com/docview/139222141/abstract/D830EEBE611746C4PQ/1?accountid=46320&sourcetype=Newspapers))
+### ["BILL TO ALLOW WOMEN IN D.C. CLUBS ADVANCES"](https://www.washingtonpost.com/archive/local/1987/07/15/bill-to-allow-women-in-dc-clubs-advances/3f5a3e33-bf6c-4157-bc09-4ff6f49fca3f/) ([proquest](https://www.proquest.com/docview/139222141/abstract/D830EEBE611746C4PQ/1?accountid=46320&sourcetype=Newspapers)) (7/15/1987)
 
 Page B3 ([pdf](https://github.com/user-attachments/files/20734786/Bill_to_Allow_Women_in_D.C._Cl.pdf))
 
@@ -196,9 +191,7 @@ Page B3 ([pdf](https://github.com/user-attachments/files/20734786/Bill_to_Allow_
 
 </details>
 
----
-
-1987.09.17: ["CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING"](https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/) ([proquest](https://www.proquest.com/docview/139268036/fulltextPDF/263E9E0018AB4C32PQ/1?accountid=46320&sourcetype=Newspapers))
+### ["CITY HALL CLIMATE SHOWS NO SIGNS OF COOLING"](https://www.washingtonpost.com/archive/local/1987/09/17/city-hall-climate-shows-no-signs-of-cooling/850745a1-e847-41a4-b105-20f8c01bc5ae/) ([proquest](https://www.proquest.com/docview/139268036/fulltextPDF/263E9E0018AB4C32PQ/1?accountid=46320&sourcetype=Newspapers)) (9/17/1987)
 
 Page D.C. 1 ([pdf](https://github.com/user-attachments/files/20734831/City_Hall_Climate_Shows_No_Sig.pdf))
 
@@ -221,9 +214,7 @@ Page D.C. 1 ([pdf](https://github.com/user-attachments/files/20734831/City_Hall_
 
 </details>
 
----
-
-2008.05.22: ["Energy Bill Stalls Over Aid to Poor"](https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/) ([proquest](https://www.proquest.com/docview/3053223097/abstract/A988B9028ED64555PQ/1?accountid=46320&sourcetype=Newspapers))
+### ["Energy Bill Stalls Over Aid to Poor"](https://www.washingtonpost.com/archive/local/2008/05/22/energy-bill-stalls-over-aid-to-poor/02469756-d2ee-4cf7-bb9d-0e0c18ebfbd5/) ([proquest](https://www.proquest.com/docview/3053223097/abstract/A988B9028ED64555PQ/1?accountid=46320&sourcetype=Newspapers)) (5/22/2008)
 
 Page D.C. B7 ([pdf](https://github.com/user-attachments/files/20734858/Energy_Bill_Stalls_Over_Aid_to.pdf))
 
@@ -252,7 +243,6 @@ Page D.C. B7 ([pdf](https://github.com/user-attachments/files/20734858/Energy_Bi
 >
 > Under rent control laws, a landlord would have to go through a "reduction of services" hearing before installing sub-meters, Pharr said. Rents would be reduced to balance the utilities, he said.
 
-
 [W. Shaun Pharr](https://www.aoba-metro.org/professional-members/w-shaun-pharr)
 ```
 Senior Policy Advisor, Government Affairs
@@ -274,15 +264,20 @@ Senior Policy Advisor, Government Affairs
 
 </details>
 
----
-
-## Case Law
+# Legal
+## Public Utilities Commission (PUC) / Public Service Commission (PSC)
 ### 1928
-#### SIXTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1928
+#### Formal Case No. 152, In the Matter of a Reduction in the Rates of the Potomac Electric Power Company
+##### [Order No. 737](https://edocket.dcpsc.org/apis/api/Filing/download?attachId=331&guidFileName=OA/737.pdf) at 11–12, rel. December 31, 1928.
 
-Formal Case No. 152, In the Matter of a Reduction in the Rates of the Potomac Electric Power Company; Order No. 737 at 12, rel. December 31, 1928.
+<details>
+<summary>Source, Pages 11–12</summary>
 
-https://www.govinfo.gov/content/pkg/SERIALSET-09174_00_00-002-0045-0000/pdf/SERIALSET-09174_00_00-002-0045-0000.pdf
+> 1 The consumer agrees not to use the current for any purpose or for any additional equipment other than that provided for in this contract without first having notified the company in writing and having received the company's consent thereto. It is expressly understood and agreed that electric service furnished to the consumer shall be for his (her or their) own use and may not be remetered (or subbmetered) by the consumer for the purpose of selling electric service to another or others,
+
+</details>
+
+- [SIXTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1928](https://www.govinfo.gov/content/pkg/SERIALSET-09174_00_00-002-0045-0000/pdf/SERIALSET-09174_00_00-002-0045-0000.pdf)
 
 <details>
 <summary>Source, Page 4</summary>
@@ -311,12 +306,11 @@ tenants.
 
 </details>
 
----
-
 ### 1929
-#### SEVENTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA 
+#### Formal Case No. 203, IN THE MATTER OF THE Consideration whether the practice of sub-metering electric energy should be discontinued
+##### [Order No. 748](https://edocket.dcpsc.org/apis/api/Filing/download?attachId=1604&guidFileName=OA/748.pdf) at rel. February 28, 1929.
 
-https://www.govinfo.gov/content/pkg/SERIALSET-09301_00_00-002-0454-0000/pdf/SERIALSET-09301_00_00-002-0454-0000.pdf
+- [SEVENTEENTH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1929](https://www.govinfo.gov/content/pkg/SERIALSET-09301_00_00-002-0454-0000/pdf/SERIALSET-09301_00_00-002-0454-0000.pdf)
 
 <details>
 <summary>Source, Page 5</summary>
@@ -385,17 +379,8 @@ Co., which contract provided, among other things, that one who received electric
 
 </details>
 
----
-
-Order No. 748, Feb, 28, 1929 (F.C. No. 203);
-
----
-
-### 1931
-##### P.U.R. 1929B, 600, Karrick v. Potomac Electric Power Co. Supr. Ct. (1931)
-
-### 1932
-#### TWENTIETH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1932
+## 1932
+### TWENTIETH ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1932
 
 https://www.govinfo.gov/content/pkg/SERIALSET-09720_00_00-002-0427-0000/pdf/SERIALSET-09720_00_00-002-0427-0000.pdf
 
@@ -416,15 +401,55 @@ Public Utilities Commission was entered on December 23, 1931, and in January 193
 
 </details>
 
----
-
-### 1933
-#### TWENTY-FIRST ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1933
+## 1933
+### TWENTY-FIRST ANNUAL REPORT OF THE PUBLIC UTILITIES COMMISSION OF THE DISTRICT OF COLUMBIA, 1933
 
 https://www.govinfo.gov/content/pkg/SERIALSET-09863_00_00-002-0134-0000/pdf/SERIALSET-09863_00_00-002-0134-0000.pdf
 
-##### Lewis v. Potomac Electric Power Company
+## Case Law
+
+## 1931
+### Karrick v. Potomac Electric Power Co (1931)
+
+P.U.R. 1929B, 600
+
+### Moebs v. Potomac Electric Power Company
+Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 (1933) 64 F.2d 702 62 App. D.C. 64 LEXIS 4196
+- https://scholar.google.com/scholar_case?case=7749081352091249860
+- https://www.courtlistener.com/opinion/6957919/moebs-v-potomac-electric-power-co/pdf/
+- https://case-law.vlex.com/vid/moebs-v-potomac-electric-895405016
+
+<details>
+<summary>Source</summary>
+
+> 64 F.2d 702 (1933)
+> Joseph J. MOEBS, Appellant,
+> v.
+> POTOMAC ELECTRIC POWER COMPANY, a Corporation, Mason M. Patrick, Harleigh H. Hartman et al., Appellees.
+> No. 5662.
+> Court of Appeals of the District of Columbia.
+> 
+> Argued February 14, 1933.
+> Decided March 27, 1933.
+> Charles F. Diggs, Richard E. Shands, and Cornelius H. Bull, all of Washington, D. C., for appellant.
+> 
+> S. R. Bowen and John S. Barbour, both of Washington, D. C., for appellee Potomac Electric Power Co.
+> 
+> William W. Bride and William A. Roberts, both of Washington, D. C., for intervener Public Utilities Commission.
+> 
+> Before MARTIN, Chief Justice, and ROBB, VAN ORSDEL, HITZ, and GRONER, Associate Justices.
+> 
+> 703*703 GRONER, Associate Justice.
+> 
+> This case is controlled by the opinion and decision in Lewis v. Potomac Electric Power Co., ___ App. D. C. ___, 64 F.(2d) 701, decided this day, and the decree of > the lower court is therefore affirmed.
+> 
+> Affirmed.
+
+</details>
+
+### Lewis v. Potomac Electric Power Company (1933)
 P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. Court of Appeals No. 5661 (1933) [62 App. D.C. 63](https://www.casemine.com/judgement/us/5914a591add7b049346cc58b) [64 F.2d 701](https://www.casemine.com/judgement/us/5914a591add7b049346cc58b) LEXIS 4195 
+
 - https://scholar.google.com/scholar_case?case=6628400805838396971
 - https://www.courtlistener.com/opinion/6957918/lewis-v-potomac-electric-power-co/
 - https://casetext.com/case/lewis-v-potomac-electric-power-co
@@ -481,56 +506,25 @@ P.U.R. 1932C, 40, Lewis (Myron P. Lewis, et al.,) v. Potomac Electric Power Co. 
 
 </details>
 
----
-
-##### Moebs v. Potomac Electric Power Company
-Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 (1933) 64 F.2d 702 62 App. D.C. 64 LEXIS 4196
-- https://scholar.google.com/scholar_case?case=7749081352091249860
-- https://www.courtlistener.com/opinion/6957919/moebs-v-potomac-electric-power-co/pdf/
-- https://case-law.vlex.com/vid/moebs-v-potomac-electric-895405016
-
-<details>
-<summary>Source</summary>
-
-> 64 F.2d 702 (1933)
-> Joseph J. MOEBS, Appellant,
-> v.
-> POTOMAC ELECTRIC POWER COMPANY, a Corporation, Mason M. Patrick, Harleigh H. Hartman et al., Appellees.
-> No. 5662.
-> Court of Appeals of the District of Columbia.
-> 
-> Argued February 14, 1933.
-> Decided March 27, 1933.
-> Charles F. Diggs, Richard E. Shands, and Cornelius H. Bull, all of Washington, D. C., for appellant.
-> 
-> S. R. Bowen and John S. Barbour, both of Washington, D. C., for appellee Potomac Electric Power Co.
-> 
-> William W. Bride and William A. Roberts, both of Washington, D. C., for intervener Public Utilities Commission.
-> 
-> Before MARTIN, Chief Justice, and ROBB, VAN ORSDEL, HITZ, and GRONER, Associate Justices.
-> 
-> 703*703 GRONER, Associate Justice.
-> 
-> This case is controlled by the opinion and decision in Lewis v. Potomac Electric Power Co., ___ App. D. C. ___, 64 F.(2d) 701, decided this day, and the decree of > the lower court is therefore affirmed.
-> 
-> Affirmed.
-
-</details>
-
----
-
 > Potomac Electric Power Co. D.C. P.U.C. (1929)
 
 > 738d Congress, 2d Session - House Document No. 134 - Twenty-first Annual Report Of The Public Utilities Commission Of The District Of Columbia		
 > These causes involved orders of the Public Utilities Commission approving regulations of the Potomac Electric Power Co. prohibiting the resale of electric current. The orders were sustained by the Supreme Court of the District of Columbia and the appeal was argued February 14, 1933, in the Court of Appeals. The Court of Appeals affirmed decision of the lower court on March 27, 1933. ( p.34)
 
-### 2024
-#### Hettinger v. Bozzuto Management Company (23-3687)
+## 2024
+### [Hettinger v. Bozzuto Management Company](https://portal-dc.tylertech.cloud/app/RegisterOfActions/#/27C55DBD9CDAA83BC3339955AD62C713D42F5E8C5D3F33ECA29AE6FC5782CBE278D9A45590BCC40F6C30DB3946D824B84F56C5BAD54C302179B5359FC1AD66E0A921C348126EFCC2D576D09AFC88EC08/anon/portalembed)
 - https://casetext.com/case/hettinger-v-bozzuto-mgmt
-- https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2023cv03687/262856/19/
 - https://www.govinfo.gov/app/details/USCOURTS-dcd-1_23-cv-03687/
-    - https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-03687/pdf/USCOURTS-dcd-1_23-cv-03687-0.pdf
+
+#### Reporting
+- https://www.tzlegal.com/news/hettinger-v-bozzuto-motion-to-dismiss-largely-denied/
 - https://www.vitallaw.com/news/advertising-d-d-c-dc-tenant-s-complaint-against-property-manager-adequately-states-consumer-protection-violation/ald01109b58e44cf14b47815425a1b8ca31a0?refURL=https%3A%2F%2Fwww.google.com%2F#.
+
+#### Memorandum opinion (4/26/24)
+- https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2023cv3687-19
+- https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-03687/pdf/USCOURTS-dcd-1_23-cv-03687-0.pdf
+- https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2023cv03687/262856/19/
+- https://www.casemine.com/judgement/us/662dd1238261c30ceced525c
 
 <details>
 <summary>Source, Page 7</summary>
@@ -561,265 +555,97 @@ Moebs (Joseph J. Moebs) v. Potomac Electric Power Co. Court of Appeals No. 5662 
 
 </details>
 
----
+# DC Government
 
-## [2017 Energy Conservation Code District of Columbia](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Energy%20Code.pdf)
+## [District of Columbia Municipal Regulations: Title 15](https://dcpsc.org/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1.aspx)
 
-The Cairo is 12 stories, has a gross floor area of 135,733 square feet, and a tax record floor area of 96,026 square feet.
-
-The "Commercial" section of the 2017 DC Energy Conservation Code (DC ECC) applies to all buildings **except low-rise residential buildings** and multifamily buildings 3 stories or less above grade — essentially anything that falls under ASHRAE 90.1 (i.e., not "low-rise residential"). This classification aligns with ASHRAE 90.1 and the International Energy Conservation Code (IECC).
-
-**Excluded from Commercial Requirements**
-- **Low-rise residential buildings**, defined as:
-  - Single-family homes
-  - Multifamily buildings **three stories or fewer** above grade
-
-**Included in Commercial Requirements**
-- **Multifamily residential buildings four stories or more** (e.g., high-rise condos or apartments)
-- **All non-residential buildings**, such as:
-  - Office buildings
-  - Retail stores
-  - Warehouses
-  - Schools
-  - Hospitals
-  - Hotels
-- **Mixed-use buildings** with non-residential occupancies or four+ stories of residential units
-
-**Summary:** If a building is more than three stories of residential use or includes any non-residential occupancy, it must comply with the **Commercial** provisions of the 2017 DC ECC. The Cairo, a 12 story multifamily residential condominium, meets this minimum threshold and thus must abide by these provisions during major HVAC, electrical, and metering projects. ASHRAE 90.1 can be costly since it requires electrical submetering.
-
-Effective May 29, 2020
-
-<details>
-<summary>Source, Pages C-1-13-14</summary>
-
-> ANSI/ASHRAE/IES Standard 90.1-2013, Energy Standard for Buildings Except Low-Rise Residential Buildings (I-P Edition)
-
-> **low-rise residential buildings**: single-family houses, multifamily structures of three stories or fewer above grade, manufactured houses (mobile homes), and manufactured houses (modular).
-
-</details>
-
-<details>
-<summary>Source, Page C-87</summary>
-
-> **Exceptions:** Buildings designed and constructed such that the total usage of each of the load types described in Sections 8.4.3.2.1 through 8.4.3.2.5 shall be permitted to be measured through the use of installed sub-meters or other equivalent methods as approved.
-
-> **8.4.3.3 Energy-Type Metering.** Buildings shall be provided with the capability to determine energy use and peak demand as provided in this section for each of the energy types specified in Sections 8.4.3.3.1 through 8.4.3.3.7. Utility energy meters or supplemental sub-meters are permitted to be used to collect whole building data, and shall be equipped with a local data port connected to a data acquisition system in accordance with Section 8.4.3.5.
-
-</details>
+### [Chapter 1: Public Service Commission Rules Of Practice And Procedure](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-1-Compiled-(1).pdf.aspx?lang=en-US)
 
 <details>
 
-<summary>Source, Page C-88</summary>
+<summary>Source, Pages 53–54</summary>
 
-**8.4.3.4 Energy Load-Type Sub-metering.** For projects that are 25,000 square feet (2323 m2) or larger in total floor area, the energy use of the categories specified in Section 8.4.3.2 shall be metered through the use of sub-meters or other approved equivalent methods meeting the capability requirements of Section 8.4.3.3. 
+> # District of Columbia Municipal Regulations:
+> ## CHAPTER 1: PUBLIC SERVICE COMMISSION RULES OF PRACTICE AND PROCEDURE
+> 
+> ## 144 DECLARATORY ORDERS
+> 
+> ### 144.1
+> Upon written petition of any interested person, the Commission, within its discretion, may issue a declaratory order regarding the applicability of any rule, regulation, or statute enforceable by it, to terminate a controversy (other than a contested case) or to remove uncertainty.
+> 
+> ### 144.2
+> A declaratory order, as provided in this section, shall be binding between the Commission and the petitioner as to a particular set of facts and circumstances unless such order is altered or set aside by a court.
+> 
+> ### 144.3
+> A declaratory order is subject to review in the manner provided in D.C. Code, title 43, Chapter 9 for the review of orders and decisions, except that the refusal of the Commission to issue a declaratory order shall not be subject to review.
+> 
+> ### 144.4
+> Each petition shall contain the following information:
+> 
+> (a) The name and address of petitioner;
+> 
+> (b) A clear and concise statement of facts and issues upon which the petition is based, and the position and interest of the petitioner;
+> 
+> (c) A reference to the specific section or sections of the statute, rule, or regulation, for which a declaratory order is sought;
+> 
+> (d) Signature of petitioner; and
+> 
+> (e) The signatory's address and telephone number.
+> 
+> ### 144.5
+> The Commission may decline to issue a declaratory order in its discretion and will not consider requests based upon hypothetical facts, past transactions, or nameless parties.
+> 
+> **SOURCE:** Final Rulemaking published at 34 DCR 2034 (March 27, 1987).
+> 
+> ## 145 ADVISORY OPINIONS
+> 
+> ### 145.1
+> Any employee of the Commission or person may apply to the Office of General Counsel for an advisory opinion as to the interpretation or applicability of any Commission rule or action. Advisory opinions requested in writing or rendered in writing by the Office of General Counsel in the course of a pending proceeding shall be forwarded to all parties > of record.
+> 
+> **SOURCE:** Final Rulemaking published at 29 DCR 97 (January 1, 1982).
 
 </details>
 
-## [2017 District of Columbia Commercial Energy Conservation Code Training](https://dob.dc.gov/sites/default/files/dc/sites/dob/2017%20Commercial%20Energy%20Code%20Training_FINAL_05.24.2021.pdf)
+### [District of Columbia Municipal Regulations: Chapter 4: Master-metered Apartment Buildings](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-4-Compiled.pdf.aspx?lang=en-US)
 
 <details>
-<summary>Source, Page 42</summary>
 
-![Screenshot 2025-06-12 at 4 35 24 PM](https://github.com/user-attachments/assets/71f7c211-7d19-47dd-8266-30e8842683f0)
+<summary>Source, Page 5</summary>
 
-Electrical Power – Key Updates
-Requirements for energy metering (8.4.3)
-- Metering required for all forms of energy delivered to the
-building, produced or recovered on or in the building or building
-site
-- Load isolation and submetering requirements for projects 25,000
-sq. ft. and larger such that following data can be collected:
-  - HVAC system total energy use
-  - Lighting system total energy use
-  - Plug loads by devices, appliances and connected to convivence receptacles
-  - Process loads (data centers, etc.)
-  - Building operations and other miscellaneous loads (elevators, automatic doors etc.)
-- Projects less than 25,000 sq. ft. need to be submeter-ready (i.e. provide adequate space for the future installation of submeters)
-
-</details>
-
-## [District of Columbia Energy Conservation Code Appendix Z](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/2017%20DC%20Energy%20Conservation%20Code_Appendix%20Z.pdf)
-
-<details>
-<summary>Source, Pages C-225</summary>
-
-> **Z1. GENERAL.** Appendix Z is intended to be an optional alternative compliance path for projects to comply with the energy conservation code-commercial provisions. The design of a net-zero energy building shall be achieved through the use of three complementary approaches, to be employed to the maximum extent feasible, in the following order:
-> 1. Reducing building energy demand for heating, cooling, lighting and ventilation through the use of passive design and improved envelope performance
-techniques.
-> 2. Reducing total building energy demand through the
-installation of high-efficiency mechanical systems,
-hot water systems, power systems, lighting, and process equipment.
-> 3. Supplying remaining building energy needs from
-renewable sources of energy.
-
-</details>
-
-## [2017 District of Columbia Green Construction Code](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Green%20Construction%20Code.pdf)
-
-<details>
-<summary>Source, Pages 34-35</summary>
-
-> **SECTION 705**
-> **METERING**
-> **705.1 Metering.** Water consumed from any source associated with the building or building site shall be metered. Each
-potable and reclaimed source of water, and each onsite nonpotable water source, shall be metered separately. Meters
-shall be installed in accordance with the requirements of the
-Plumbing Code. For the purposes of Section 705.1.1, each
-meter identified in Table 705.1.1 shall be capable of communicating water consumption data remotely and at a minimum,
-be capable of providing daily data with electronic data storage and reporting capability that can produce reports that
-show daily, monthly, and annual water consumption.
->
-> **705.1.1 Metering.** All potable and nonpotable water supplied to the applications listed in Table 705.1.1 shall be
-individually metered in accordance with the requirements
-indicated in Table 705.1.1. Similar appliances and equipment shall be permitted to be grouped and supplied from
-piping connected to a single meter.
-
-![Screenshot 2025-06-11 at 5 39 12 PM](https://github.com/user-attachments/assets/72233a8a-04dd-454e-821a-7b43ec739027)
+> # District of Columbia Municipal Regulations
+> ## CHAPTER 4: MASTER-METERED APARTMENT BUILDINGS
+> 
+> ### 403 STATEMENT OF PRACTICABILITY
+> 
+> #### 403.1
+> The utility company shall prepare and submit to the Public Service Commission a Statement of Practicability for Individual Metering for any master-metered apartment house for which termination of service is sought and for which at least sixty percent (60%) of the tenants have indicated an interest in the individual metering option on their Preliminary Election Sheets.
+> 
+> #### 403.2
+> The Statement of Practicability shall contain the following information:
+> 
+> (a) The address of the apartment house;
+> 
+> (b) The name of the owner;
+> 
+> (c) The number of units;
+> 
+> (d) Whether the entire apartment house can be individually metered;
+> 
+> (e) Whether it is feasible to individually meter less than the entire apartment house;
+> 
+> (f) The total cost of individual metering for the apartment house, the proposed cost to each tenant of individual metering, and the basis for the determination of both of these costs;
+> 
+> (g) If individual metering is not possible, whether the apartment house can be **sub-metered** and, if so, how (e.g. by floor, by groups of units, etc.);
+> 
+> (h) The total cost of **sub-metering** and the proposed cost to each tenant; and
+> 
+> (i) Any special considerations pertaining to the apartment house and its service which may have a bearing on the utility's decision on practicability.
+> 
+> **SOURCE:** Final Rulemaking published at 28 DCR 3329, 3334 (July 24, 1981).
 
 </details>
 
-### ASHRAE Multi-load/Voltage submeters
-
-- https://www.setra.com/product/power-meters/setra-power-meter
-
-### ASHRAE submetering articles
-
-- https://www.ashrae.org/technical-resources/standards-and-guidelines/read-only-versions-of-ashrae-standards
-
-- https://krex.k-state.edu/server/api/core/bitstreams/6826e835-ef68-4f5a-8756-297697591027/content
-
-- https://www.nema.org/standards/view/ASHRAE-90-1-2016-Building-Submetering-Requirements
-
-- https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/power-energy-meters/power-xpert-dashboard/whitepapers/building-energy-codes-driving-efficient-design-wp150001en.pdf
-
-- https://www.eaton.com/us/en-us/products/low-voltage-power-distribution-control-systems/us-energy-codes/metering-faqs/ashrae90-1-iecc-energy-metering.html
-
-- https://qmeters.com/understanding-ashrae-90-1-standard-commercial-buildings/
-
-- [https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/solution_sheets/ASHRAE%2090.1-Submetering-Requirements-VerifEye-Series-7000.pdf](https://web.archive.org/web/20241122103404/https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/solution_sheets/ASHRAE%2090.1-Submetering-Requirements-VerifEye-Series-7000.pdf)
-
-- https://qmeters.com/ashrae-90-1-submetering-vital-partnership-energy-efficiency/
-
-- https://leviton.com/products/commercial/submetering/verifeye-submetering-solutions/submetering-101
-
----
-
-## [Code of the District of Columbia: Subtitle IIIA. Electrical and Natural Gas Metering: Chapter 15A. Installation of Submetering Equipment](https://code.dccouncil.gov/us/dc/council/code/titles/34/chapters/15A)
-
-- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/CAEA_of_2008_B17-0492.pdf
-- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/BYLAWS%20OF%20THE%20SUSTAINABLE%20ENERGY%20UTILITY_Amended120915.pdf
-- https://code.dccouncil.gov/us/dc/council/laws/17-250
-- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/CAEA_of_2008_B17-0492.pdf
-
-<details>
-<summary>Source, §§ 34-1551 – 34-1553 from DC Code</summary>
-
-> § 34–1551. Definitions.
-> -----------------------
-> 
-> For the purposes of this chapter, the term:
-> 
-> (1) “Building” means all of the individual units served through the same utility-owned meter within a property defined as Class 2 Property under [§ 47-813(c-6)](/us/dc/council/code/sections/47-813#(c-6)).
-> 
-> (2) “Building owner, operator, or manager” means any person or entity responsible for the operation and management of a building.
-> 
-> (3) “Commission” means the Public Service Commission.
-> 
-> (4) “Energy allocation equipment” means any device, other than submetering equipment, used to determine approximate electric or natural gas usage for any nonresidential rental unit within a building.
-> 
-> (5) “Electricity supplier” shall have the same meaning as in [§ 34-1501(17)](/us/dc/council/code/sections/34-1501#(17)).
-> 
-> (6) “Natural gas supplier” shall have the same meaning as in [§ 34-1671.02(12)](/us/dc/council/code/sections/34-1671.02#(12)).
-> 
-> (7) “Nonresidential rental unit” means real property leased for commercial purposes.
-> 
-> (8) “Owner-paid areas” means the portion of the real property for which the owner bears financial responsibility for energy costs, which portions include areas outside individual units or in owner-occupied or shared areas.
-> 
-> (9) “Public utility,” “utility,” or “utility company” shall have the same meaning as in [§ 34-214](/us/dc/council/code/sections/34-214 "§ 34–214. “Public utility”, “utility” or “utility company” defined.").
-> 
-> (10) “Submetering equipment” means equipment used to measure actual electricity or natural gas usage in any nonresidential rental unit when the equipment is not owned or controlled by the electric or natural gas utility serving the building in which the nonresidential rental unit is located.
-> 
-> ([Oct. 22, 2008, D.C. Law 17-250, § 701, 55 DCR 9225](/us/dc/council/laws/17-250#§701 "§ 701.").)
-> 
-> ### Emergency Legislation
-> 
-> For temporary (90 day) addition, see § 701 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
-> 
-> #### Editor's Notes
-> 
-> Section 801 of [D.C. Law 17-250](/us/dc/council/laws/17-250 "D.C. Law 17-250. Clean and Affordable energy Amendment Act of 2008.") provided: “Sec. 801. Applicability. This act shall apply on the later of October 1, 2008, or the effective date of this act.”
-> 
-> * * *
-> 
-> § 34–1552. Commission to promulgate rules, including standards.
-> ---------------------------------------------------------------
-> 
-> (a) The Commission shall promulgate rules, including standards, under which any owner, operator, or manager of a building which is not individually metered for electricity or gas for each nonresidential rental unit may install submetering equipment or energy allocation equipment for the purpose of fairly allocating:
-> 
-> (1) The cost of electrical or gas consumption for each nonresidential rental unit; and
-> 
-> (2) Electrical or gas demand and customer charges made by the utility and electricity and natural gas supplier.
-> 
-> (b) In addition to other appropriate safeguards for the tenant, the rules shall require that a building owner, operator, or manager:
-> 
-> (1) Shall not impose on the tenant any charges over and above the cost per kilowatt hour, cubic foot or therm, plus demand and customer charges, where applicable, which are charged by the utility company, the electricity supplier, and natural gas supplier to the building owner, operator, or manager, including any sales, local utility, or other taxes, if any; provided, that additional service charges permitted by [§ 34-1553](/us/dc/council/code/sections/34-1553 "§ 34–1553. Energy submetering and energy allocation equipment.") may be collected to pay administrative costs and billing; and
-> 
-> (2) Shall maintain adequate records regarding submetering and energy allocation equipment and shall make such records available for inspection by the Commission during reasonable business hours.
-> 
-> (c)(1) For the purposes of Commission enforcement of the rules adopted under this section, building owners, operators, or managers shall be treated as public utilities for the purposes of making a complaint under [§ 34-917](/us/dc/council/code/sections/34-917 "§ 34–917. Utility may make complaint.") and any rules governing the making of complaints adopted under [§ 34-902](/us/dc/council/code/sections/34-902 "§ 34–902. Commission may adopt rules and regulations.").
-> 
-> (2) All submetering equipment shall be subject to the same rules, including standards, established by the Commission for accuracy, testing, and recordkeeping of meters installed by electric or gas utilities and shall be subject to the meter requirements of [§ 34-303](/us/dc/council/code/sections/34-303 "§ 34–303. Inspectors of gas and electric meters; inspection of meters; Commission to make rules and regulations.").
-> 
-> (3) All energy allocation equipment shall be subject to rules, including standards established by the Commission to ensure that such systems result in a reasonable determination of energy use and the resulting costs for each nonresidential rental unit.
-> 
-> (4) Violations of Commission rules and orders issued under this section shall be subject to the penalty provisions set forth in §§ [34-708](/us/dc/council/code/sections/34-708 "§ 34–708. Each day’s default to constitute separate and distinct offense.") and [34-731](/us/dc/council/code/sections/34-731 "§ 34–731. Prosecution for violation of rules.").
-> 
-> (d) In implementing this section, no building owner, operator, or manager shall be considered a public utility engaged in the business of distributing or reselling electricity or gas except as provided in subsection (c) of this section. The building owner, operator, or manager may use submetering or energy allocation equipment solely to allocate the costs of electric or gas service fairly among the tenants using the building.
-> 
-> ([Oct. 22, 2008, D.C. Law 17-250, § 702, 55 DCR 9225](/us/dc/council/laws/17-250#§702 "§ 702.").)
-> 
-> ### Section References
-> 
-> This section is referenced in [§ 34-1553](/us/dc/council/code/sections/34-1553 "§ 34–1553. Energy submetering and energy allocation equipment.").
-> 
-> #### Emergency Legislation
-> 
-> For temporary (90 day) addition, see § 702 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
-> 
-> * * *
-> 
-> § 34–1553. Energy submetering and energy allocation equipment.
-> --------------------------------------------------------------
-> 
-> (a) Energy submetering equipment or energy allocation equipment may be used in a building if it is authorized in the rental agreement or lease for the nonresidential rental unit. All energy submetering equipment and energy allocation equipment shall meet the requirements and standards established and enforced by the Commission pursuant to subsection (b) of this section.
-> 
-> (b)(1) If energy submetering equipment or energy allocation equipment is used in any building, the building owner, operator, or manager shall bill the tenant for electricity or natural gas for the same billing period as the utility, the electricity supplier, or the natural gas supplier serving the building, unless the rental agreement or lease expressly provides otherwise.
-> 
-> (2) A late payment charge shall not be imposed on all amounts, including deferred payment installments, paid by the due date or on amounts in dispute before the Commission. Amounts paid after the due date shall bear a late payment charge of 1%, and an additional late payment charge at the rate of 1 1/2% on the remaining unpaid balance per billing month thereafter.
-> 
-> (c) Energy allocation equipment shall be tested periodically under Commission rules by the building owner, operator, or manager. Upon the request by a tenant, the building owner, operator, or manager shall test the energy allocation equipment without charge. The test shall be conducted without charge to the tenant and shall not be conducted more frequently than once in a 24-month period for the same tenant. The tenant or his designated representative may be present during the testing of the energy allocation equipment. A written report of the results of the test shall be made to the tenant within 10 business days after the completion of the test.
-> 
-> (d) A building owner, operator, or manager shall maintain adequate records regarding energy submetering equipment or energy allocation equipment. A tenant may inspect and copy the records for the nonresidential unit during reasonable business hours at a convenient location within the building. The building owner, operator, or manager may impose and collect a reasonable charge for copying documents, reflecting the actual costs of materials and labor for copying, prior to providing copies of the records to the tenant.
-> 
-> (e) Notwithstanding any enforcement action undertaken by the Commission pursuant to its authority under [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards."), tenants and owners, operators, or managers shall retain any private right of action resulting from any breach of the rental agreement or lease terms required by this section or [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards.").
-> 
-> ([Oct. 22, 2008, D.C. Law 17-250, § 703, 55 DCR 9225](/us/dc/council/laws/17-250#§703 "§ 703.").)
-> 
-> ### Section References
-> 
-> This section is referenced in [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards.").
-> 
-> #### Emergency Legislation
-> 
-> For temporary (90 day) addition, see § 703 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
-> 
-> * * *
-
-</details>
-
----
-
-## [Title 15, District of Columbia Municipal Regulations](https://dcpsc.org/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1.aspx): [Chapter 44: Submetering and Energy Allocation](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-44-Compiled.pdf.aspx?lang=en-US)
+### [Chapter 44: Submetering and Energy Allocation](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-44-Compiled.pdf.aspx?lang=en-US)
 
 - https://dcpsc.org/PSCDC/media/Images/15-44-Compiled.pdf
 
@@ -1214,8 +1040,120 @@ piping connected to a single meter.
 
 </details>
 
+## [2017 Energy Conservation Code District of Columbia](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Energy%20Code.pdf)
 
----
+The Cairo is 12 stories, has a gross floor area of 135,733 square feet, and a tax record floor area of 96,026 square feet.
+
+The "Commercial" section of the 2017 DC Energy Conservation Code (DC ECC) applies to all buildings **except low-rise residential buildings** and multifamily buildings 3 stories or less above grade — essentially anything that falls under ASHRAE 90.1 (i.e., not "low-rise residential"). This classification aligns with ASHRAE 90.1 and the International Energy Conservation Code (IECC).
+
+**Excluded from Commercial Requirements**
+- **Low-rise residential buildings**, defined as:
+  - Single-family homes
+  - Multifamily buildings **three stories or fewer** above grade
+
+**Included in Commercial Requirements**
+- **Multifamily residential buildings four stories or more** (e.g., high-rise condos or apartments)
+- **All non-residential buildings**, such as:
+  - Office buildings
+  - Retail stores
+  - Warehouses
+  - Schools
+  - Hospitals
+  - Hotels
+- **Mixed-use buildings** with non-residential occupancies or four+ stories of residential units
+
+**Summary:** If a building is more than three stories of residential use or includes any non-residential occupancy, it must comply with the **Commercial** provisions of the 2017 DC ECC. The Cairo, a 12 story multifamily residential condominium, meets this minimum threshold and thus must abide by these provisions during major HVAC, electrical, and metering projects. ASHRAE 90.1 can be costly since it requires electrical submetering.
+
+Effective May 29, 2020
+
+<details>
+<summary>Source, Pages C-1-13-14</summary>
+
+> ANSI/ASHRAE/IES Standard 90.1-2013, Energy Standard for Buildings Except Low-Rise Residential Buildings (I-P Edition)
+
+> **low-rise residential buildings**: single-family houses, multifamily structures of three stories or fewer above grade, manufactured houses (mobile homes), and manufactured houses (modular).
+
+</details>
+
+<details>
+<summary>Source, Page C-87</summary>
+
+> **Exceptions:** Buildings designed and constructed such that the total usage of each of the load types described in Sections 8.4.3.2.1 through 8.4.3.2.5 shall be permitted to be measured through the use of installed sub-meters or other equivalent methods as approved.
+
+> **8.4.3.3 Energy-Type Metering.** Buildings shall be provided with the capability to determine energy use and peak demand as provided in this section for each of the energy types specified in Sections 8.4.3.3.1 through 8.4.3.3.7. Utility energy meters or supplemental sub-meters are permitted to be used to collect whole building data, and shall be equipped with a local data port connected to a data acquisition system in accordance with Section 8.4.3.5.
+
+</details>
+
+<details>
+
+<summary>Source, Page C-88</summary>
+
+**8.4.3.4 Energy Load-Type Sub-metering.** For projects that are 25,000 square feet (2323 m2) or larger in total floor area, the energy use of the categories specified in Section 8.4.3.2 shall be metered through the use of sub-meters or other approved equivalent methods meeting the capability requirements of Section 8.4.3.3. 
+
+</details>
+
+## [2017 District of Columbia Commercial Energy Conservation Code Training](https://dob.dc.gov/sites/default/files/dc/sites/dob/2017%20Commercial%20Energy%20Code%20Training_FINAL_05.24.2021.pdf)
+
+<details>
+<summary>Source, Page 42</summary>
+
+![Screenshot 2025-06-12 at 4 35 24 PM](https://github.com/user-attachments/assets/71f7c211-7d19-47dd-8266-30e8842683f0)
+
+Electrical Power – Key Updates
+Requirements for energy metering (8.4.3)
+- Metering required for all forms of energy delivered to the
+building, produced or recovered on or in the building or building
+site
+- Load isolation and submetering requirements for projects 25,000
+sq. ft. and larger such that following data can be collected:
+  - HVAC system total energy use
+  - Lighting system total energy use
+  - Plug loads by devices, appliances and connected to convivence receptacles
+  - Process loads (data centers, etc.)
+  - Building operations and other miscellaneous loads (elevators, automatic doors etc.)
+- Projects less than 25,000 sq. ft. need to be submeter-ready (i.e. provide adequate space for the future installation of submeters)
+
+</details>
+
+## [District of Columbia Energy Conservation Code Appendix Z](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/2017%20DC%20Energy%20Conservation%20Code_Appendix%20Z.pdf)
+
+<details>
+<summary>Source, Pages C-225</summary>
+
+> **Z1. GENERAL.** Appendix Z is intended to be an optional alternative compliance path for projects to comply with the energy conservation code-commercial provisions. The design of a net-zero energy building shall be achieved through the use of three complementary approaches, to be employed to the maximum extent feasible, in the following order:
+> 1. Reducing building energy demand for heating, cooling, lighting and ventilation through the use of passive design and improved envelope performance
+techniques.
+> 2. Reducing total building energy demand through the
+installation of high-efficiency mechanical systems,
+hot water systems, power systems, lighting, and process equipment.
+> 3. Supplying remaining building energy needs from
+renewable sources of energy.
+
+</details>
+
+## [2017 District of Columbia Green Construction Code](https://dob.dc.gov/sites/default/files/dc/sites/dob/publication/attachments/2017%20DC%20Green%20Construction%20Code.pdf)
+
+<details>
+<summary>Source, Pages 34-35</summary>
+
+> **SECTION 705**
+> **METERING**
+> **705.1 Metering.** Water consumed from any source associated with the building or building site shall be metered. Each
+potable and reclaimed source of water, and each onsite nonpotable water source, shall be metered separately. Meters
+shall be installed in accordance with the requirements of the
+Plumbing Code. For the purposes of Section 705.1.1, each
+meter identified in Table 705.1.1 shall be capable of communicating water consumption data remotely and at a minimum,
+be capable of providing daily data with electronic data storage and reporting capability that can produce reports that
+show daily, monthly, and annual water consumption.
+>
+> **705.1.1 Metering.** All potable and nonpotable water supplied to the applications listed in Table 705.1.1 shall be
+individually metered in accordance with the requirements
+indicated in Table 705.1.1. Similar appliances and equipment shall be permitted to be grouped and supplied from
+piping connected to a single meter.
+
+![Screenshot 2025-06-11 at 5 39 12 PM](https://github.com/user-attachments/assets/72233a8a-04dd-454e-821a-7b43ec739027)
+
+</details>
 
 ## [NET-ZERO ENERGY PROJECT GUIDE A PROCESS FOR PLANNING, DESIGNING, CONSTRUCTING, AND OPERATING YOUR NEW NET-ZERO ENERGY BUILDING](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/DC-ZEProjectGuide.pdf)
 
@@ -1225,7 +1163,142 @@ piping connected to a single meter.
 > Note that energy submetering in the District is only allowed for energy management purposes in multifamily buildings and cannot be used for other purposes.
 </details>
 
----
+### ASHRAE Multi-load/Voltage submeters
+
+- https://www.setra.com/product/power-meters/setra-power-meter
+
+### ASHRAE submetering articles
+
+- https://www.ashrae.org/technical-resources/standards-and-guidelines/read-only-versions-of-ashrae-standards
+
+- https://krex.k-state.edu/server/api/core/bitstreams/6826e835-ef68-4f5a-8756-297697591027/content
+
+- https://www.nema.org/standards/view/ASHRAE-90-1-2016-Building-Submetering-Requirements
+
+- https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/power-energy-meters/power-xpert-dashboard/whitepapers/building-energy-codes-driving-efficient-design-wp150001en.pdf
+
+- https://www.eaton.com/us/en-us/products/low-voltage-power-distribution-control-systems/us-energy-codes/metering-faqs/ashrae90-1-iecc-energy-metering.html
+
+- https://qmeters.com/understanding-ashrae-90-1-standard-commercial-buildings/
+
+- [https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/solution_sheets/ASHRAE%2090.1-Submetering-Requirements-VerifEye-Series-7000.pdf](https://web.archive.org/web/20241122103404/https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/solution_sheets/ASHRAE%2090.1-Submetering-Requirements-VerifEye-Series-7000.pdf)
+
+- https://qmeters.com/ashrae-90-1-submetering-vital-partnership-energy-efficiency/
+
+- https://leviton.com/products/commercial/submetering/verifeye-submetering-solutions/submetering-101
+
+## [Code of the District of Columbia: Subtitle IIIA. Electrical and Natural Gas Metering: Chapter 15A. Installation of Submetering Equipment](https://code.dccouncil.gov/us/dc/council/code/titles/34/chapters/15A)
+
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/CAEA_of_2008_B17-0492.pdf
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/BYLAWS%20OF%20THE%20SUSTAINABLE%20ENERGY%20UTILITY_Amended120915.pdf
+- https://code.dccouncil.gov/us/dc/council/laws/17-250
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/CAEA_of_2008_B17-0492.pdf
+
+<details>
+<summary>Source, §§ 34-1551 – 34-1553 from DC Code</summary>
+
+> § 34–1551. Definitions.
+> -----------------------
+> 
+> For the purposes of this chapter, the term:
+> 
+> (1) “Building” means all of the individual units served through the same utility-owned meter within a property defined as Class 2 Property under [§ 47-813(c-6)](/us/dc/council/code/sections/47-813#(c-6)).
+> 
+> (2) “Building owner, operator, or manager” means any person or entity responsible for the operation and management of a building.
+> 
+> (3) “Commission” means the Public Service Commission.
+> 
+> (4) “Energy allocation equipment” means any device, other than submetering equipment, used to determine approximate electric or natural gas usage for any nonresidential rental unit within a building.
+> 
+> (5) “Electricity supplier” shall have the same meaning as in [§ 34-1501(17)](/us/dc/council/code/sections/34-1501#(17)).
+> 
+> (6) “Natural gas supplier” shall have the same meaning as in [§ 34-1671.02(12)](/us/dc/council/code/sections/34-1671.02#(12)).
+> 
+> (7) “Nonresidential rental unit” means real property leased for commercial purposes.
+> 
+> (8) “Owner-paid areas” means the portion of the real property for which the owner bears financial responsibility for energy costs, which portions include areas outside individual units or in owner-occupied or shared areas.
+> 
+> (9) “Public utility,” “utility,” or “utility company” shall have the same meaning as in [§ 34-214](/us/dc/council/code/sections/34-214 "§ 34–214. “Public utility”, “utility” or “utility company” defined.").
+> 
+> (10) “Submetering equipment” means equipment used to measure actual electricity or natural gas usage in any nonresidential rental unit when the equipment is not owned or controlled by the electric or natural gas utility serving the building in which the nonresidential rental unit is located.
+> 
+> ([Oct. 22, 2008, D.C. Law 17-250, § 701, 55 DCR 9225](/us/dc/council/laws/17-250#§701 "§ 701.").)
+> 
+> ### Emergency Legislation
+> 
+> For temporary (90 day) addition, see § 701 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
+> 
+> #### Editor's Notes
+> 
+> Section 801 of [D.C. Law 17-250](/us/dc/council/laws/17-250 "D.C. Law 17-250. Clean and Affordable energy Amendment Act of 2008.") provided: “Sec. 801. Applicability. This act shall apply on the later of October 1, 2008, or the effective date of this act.”
+> 
+> * * *
+> 
+> § 34–1552. Commission to promulgate rules, including standards.
+> ---------------------------------------------------------------
+> 
+> (a) The Commission shall promulgate rules, including standards, under which any owner, operator, or manager of a building which is not individually metered for electricity or gas for each nonresidential rental unit may install submetering equipment or energy allocation equipment for the purpose of fairly allocating:
+> 
+> (1) The cost of electrical or gas consumption for each nonresidential rental unit; and
+> 
+> (2) Electrical or gas demand and customer charges made by the utility and electricity and natural gas supplier.
+> 
+> (b) In addition to other appropriate safeguards for the tenant, the rules shall require that a building owner, operator, or manager:
+> 
+> (1) Shall not impose on the tenant any charges over and above the cost per kilowatt hour, cubic foot or therm, plus demand and customer charges, where applicable, which are charged by the utility company, the electricity supplier, and natural gas supplier to the building owner, operator, or manager, including any sales, local utility, or other taxes, if any; provided, that additional service charges permitted by [§ 34-1553](/us/dc/council/code/sections/34-1553 "§ 34–1553. Energy submetering and energy allocation equipment.") may be collected to pay administrative costs and billing; and
+> 
+> (2) Shall maintain adequate records regarding submetering and energy allocation equipment and shall make such records available for inspection by the Commission during reasonable business hours.
+> 
+> (c)(1) For the purposes of Commission enforcement of the rules adopted under this section, building owners, operators, or managers shall be treated as public utilities for the purposes of making a complaint under [§ 34-917](/us/dc/council/code/sections/34-917 "§ 34–917. Utility may make complaint.") and any rules governing the making of complaints adopted under [§ 34-902](/us/dc/council/code/sections/34-902 "§ 34–902. Commission may adopt rules and regulations.").
+> 
+> (2) All submetering equipment shall be subject to the same rules, including standards, established by the Commission for accuracy, testing, and recordkeeping of meters installed by electric or gas utilities and shall be subject to the meter requirements of [§ 34-303](/us/dc/council/code/sections/34-303 "§ 34–303. Inspectors of gas and electric meters; inspection of meters; Commission to make rules and regulations.").
+> 
+> (3) All energy allocation equipment shall be subject to rules, including standards established by the Commission to ensure that such systems result in a reasonable determination of energy use and the resulting costs for each nonresidential rental unit.
+> 
+> (4) Violations of Commission rules and orders issued under this section shall be subject to the penalty provisions set forth in §§ [34-708](/us/dc/council/code/sections/34-708 "§ 34–708. Each day’s default to constitute separate and distinct offense.") and [34-731](/us/dc/council/code/sections/34-731 "§ 34–731. Prosecution for violation of rules.").
+> 
+> (d) In implementing this section, no building owner, operator, or manager shall be considered a public utility engaged in the business of distributing or reselling electricity or gas except as provided in subsection (c) of this section. The building owner, operator, or manager may use submetering or energy allocation equipment solely to allocate the costs of electric or gas service fairly among the tenants using the building.
+> 
+> ([Oct. 22, 2008, D.C. Law 17-250, § 702, 55 DCR 9225](/us/dc/council/laws/17-250#§702 "§ 702.").)
+> 
+> ### Section References
+> 
+> This section is referenced in [§ 34-1553](/us/dc/council/code/sections/34-1553 "§ 34–1553. Energy submetering and energy allocation equipment.").
+> 
+> #### Emergency Legislation
+> 
+> For temporary (90 day) addition, see § 702 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
+> 
+> * * *
+> 
+> § 34–1553. Energy submetering and energy allocation equipment.
+> --------------------------------------------------------------
+> 
+> (a) Energy submetering equipment or energy allocation equipment may be used in a building if it is authorized in the rental agreement or lease for the nonresidential rental unit. All energy submetering equipment and energy allocation equipment shall meet the requirements and standards established and enforced by the Commission pursuant to subsection (b) of this section.
+> 
+> (b)(1) If energy submetering equipment or energy allocation equipment is used in any building, the building owner, operator, or manager shall bill the tenant for electricity or natural gas for the same billing period as the utility, the electricity supplier, or the natural gas supplier serving the building, unless the rental agreement or lease expressly provides otherwise.
+> 
+> (2) A late payment charge shall not be imposed on all amounts, including deferred payment installments, paid by the due date or on amounts in dispute before the Commission. Amounts paid after the due date shall bear a late payment charge of 1%, and an additional late payment charge at the rate of 1 1/2% on the remaining unpaid balance per billing month thereafter.
+> 
+> (c) Energy allocation equipment shall be tested periodically under Commission rules by the building owner, operator, or manager. Upon the request by a tenant, the building owner, operator, or manager shall test the energy allocation equipment without charge. The test shall be conducted without charge to the tenant and shall not be conducted more frequently than once in a 24-month period for the same tenant. The tenant or his designated representative may be present during the testing of the energy allocation equipment. A written report of the results of the test shall be made to the tenant within 10 business days after the completion of the test.
+> 
+> (d) A building owner, operator, or manager shall maintain adequate records regarding energy submetering equipment or energy allocation equipment. A tenant may inspect and copy the records for the nonresidential unit during reasonable business hours at a convenient location within the building. The building owner, operator, or manager may impose and collect a reasonable charge for copying documents, reflecting the actual costs of materials and labor for copying, prior to providing copies of the records to the tenant.
+> 
+> (e) Notwithstanding any enforcement action undertaken by the Commission pursuant to its authority under [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards."), tenants and owners, operators, or managers shall retain any private right of action resulting from any breach of the rental agreement or lease terms required by this section or [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards.").
+> 
+> ([Oct. 22, 2008, D.C. Law 17-250, § 703, 55 DCR 9225](/us/dc/council/laws/17-250#§703 "§ 703.").)
+> 
+> ### Section References
+> 
+> This section is referenced in [§ 34-1552](/us/dc/council/code/sections/34-1552 "§ 34–1552. Commission to promulgate rules, including standards.").
+> 
+> #### Emergency Legislation
+> 
+> For temporary (90 day) addition, see § 703 of Clean and Affordable Energy Emergency Act of 2008 (D.C. Act 17-508, September 25, 2008, 55 DCR 10856).
+> 
+> * * *
+
+</details>
 
 ## [Notice of Availability Inclusionary Zoning Units & Affordable Dwelling Units](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2024-05-02-NOA.docx)
 
@@ -1237,8 +1310,6 @@ piping connected to a single meter.
 > Service/submetering fee (Conservice Studebaker, etc.)
 
 </details>
-
----
 
 ## [DC Green Jobs Final Report](https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/dc_green_jobs_final_report.pdf)
 
@@ -1285,8 +1356,6 @@ piping connected to a single meter.
 
 </details> 
 
----
-
 ## [Clean Energy DC 2.0 Plan Draft](https://dcdatahub.maps.arcgis.com/sharing/rest/content/items/ec0f4b33112e4f31a5752181dcc8cd85/data)
 
 - https://clean-energy-dc-dcgis.hub.arcgis.com/pages/0d474394bb754c898b300f2c2e74a767
@@ -1297,8 +1366,6 @@ piping connected to a single meter.
 > **B2.1.2** Require commercial electric submetering, and allow and incentivize residential electric submetering
 
 </details>
-
----
 
 ## [THE DISTRICT OF COLUMBIA CLIMATE AND ENERGY ACTION PLAN: CLEAN ENERGY DC](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/Clean%20Energy%20DC%20-%20Full%20Report_0.pdf)
 
@@ -1360,8 +1427,6 @@ piping connected to a single meter.
 > Change laws and regulations to allow residential building owners to meter the energy consumption of residential tenants on an individual basis to better understand and reduce energy use, and phase-in requirements for commercial building owners to meter the energy consumption of commercial tenants.
 
 </details>
-
----
 
 ## [2008 Clean Energy Law Spurs Progress But District Can Do More To Cut Emissions](https://dcauditor.wpenginepowered.com/wp-content/uploads/2023/08/Clean.Affordable.Energy.2.27.20.pdf)
 
@@ -1431,104 +1496,6 @@ D.C. Code §34-1552 et seq..</sup>
 
 </details>
 
----
-
-## [District of Columbia Municipal Regulations: CHAPTER 4: MASTER-METERED APARTMENT BUILDINGS](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-4-Compiled.pdf.aspx?lang=en-US)
-
-<details>
-
-<summary>Source, Page 5</summary>
-
-> # District of Columbia Municipal Regulations
-> ## CHAPTER 4: MASTER-METERED APARTMENT BUILDINGS
-> 
-> ### 403 STATEMENT OF PRACTICABILITY
-> 
-> #### 403.1
-> The utility company shall prepare and submit to the Public Service Commission a Statement of Practicability for Individual Metering for any master-metered apartment house for which termination of service is sought and for which at least sixty percent (60%) of the tenants have indicated an interest in the individual metering option on their Preliminary Election Sheets.
-> 
-> #### 403.2
-> The Statement of Practicability shall contain the following information:
-> 
-> (a) The address of the apartment house;
-> 
-> (b) The name of the owner;
-> 
-> (c) The number of units;
-> 
-> (d) Whether the entire apartment house can be individually metered;
-> 
-> (e) Whether it is feasible to individually meter less than the entire apartment house;
-> 
-> (f) The total cost of individual metering for the apartment house, the proposed cost to each tenant of individual metering, and the basis for the determination of both of these costs;
-> 
-> (g) If individual metering is not possible, whether the apartment house can be **sub-metered** and, if so, how (e.g. by floor, by groups of units, etc.);
-> 
-> (h) The total cost of **sub-metering** and the proposed cost to each tenant; and
-> 
-> (i) Any special considerations pertaining to the apartment house and its service which may have a bearing on the utility's decision on practicability.
-> 
-> ---
-> 
-> **SOURCE:** Final Rulemaking published at 28 DCR 3329, 3334 (July 24, 1981).
-
-</details>
-
----
-
-## [District of Columbia Municipal Regulations: CHAPTER 1: PUBLIC SERVICE COMMISSION RULES OF PRACTICE AND PROCEDURE](https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-1-Compiled-(1).pdf.aspx?lang=en-US)
-
-<details>
-
-<summary>Source, Pages 53–54</summary>
-
-> # District of Columbia Municipal Regulations:
-> ## CHAPTER 1: PUBLIC SERVICE COMMISSION RULES OF PRACTICE AND PROCEDURE
-> 
-> ---
-> 
-> ## 144 DECLARATORY ORDERS
-> 
-> ### 144.1
-> Upon written petition of any interested person, the Commission, within its discretion, may issue a declaratory order regarding the applicability of any rule, regulation, or statute enforceable by it, to terminate a controversy (other than a contested case) or to remove uncertainty.
-> 
-> ### 144.2
-> A declaratory order, as provided in this section, shall be binding between the Commission and the petitioner as to a particular set of facts and circumstances unless such order is altered or set aside by a court.
-> 
-> ### 144.3
-> A declaratory order is subject to review in the manner provided in D.C. Code, title 43, Chapter 9 for the review of orders and decisions, except that the refusal of the Commission to issue a declaratory order shall not be subject to review.
-> 
-> ### 144.4
-> Each petition shall contain the following information:
-> 
-> (a) The name and address of petitioner;
-> 
-> (b) A clear and concise statement of facts and issues upon which the petition is based, and the position and interest of the petitioner;
-> 
-> (c) A reference to the specific section or sections of the statute, rule, or regulation, for which a declaratory order is sought;
-> 
-> (d) Signature of petitioner; and
-> 
-> (e) The signatory's address and telephone number.
-> 
-> ### 144.5
-> The Commission may decline to issue a declaratory order in its discretion and will not consider requests based upon hypothetical facts, past transactions, or nameless parties.
-> 
-> **SOURCE:** Final Rulemaking published at 34 DCR 2034 (March 27, 1987).
-> 
-> ---
-> 
-> ## 145 ADVISORY OPINIONS
-> 
-> ### 145.1
-> Any employee of the Commission or person may apply to the Office of General Counsel for an advisory opinion as to the interpretation or applicability of any Commission rule or action. Advisory opinions requested in writing or rendered in writing by the Office of General Counsel in the course of a pending proceeding shall be forwarded to all parties > of record.
-> 
-> **SOURCE:** Final Rulemaking published at 29 DCR 97 (January 1, 1982).
-
-</details>
-
----
-
 ## [Boston Real Estate Board v. Dept. of Pub. Utilities](https://www.mass.gov/files/boston_real_estate_bd_v_dpu_334_mass._477.pdf)
 
 334 Mass. 477, BOSTON REAL ESTATE BOARD et al. v. DEPARTMENT OF PUBLIC UTILITIES et al. QUAKER BUILDING CO. v. DEPARTMENT OF PUBLIC UTILITIES et al.
@@ -1557,9 +1524,7 @@ Del.Sup.Ct. (1955), 11 P.U.R. (3d) 239. (There are other decisions in some of th
 
 </details>
 
----
-
-## Misc# 
+## Misc
 
 - https://www.energy.gov/sites/prod/files/2016/04/f30/DOE%20-%20Energy%20Efficiency%20in%20Separate%20Tenant%20Spaces_0.pdf
 - https://www.gsa.gov/system/files/Submetering_Business_Case_How_to_calculate_cost-effective_solutions_in_the_building_context.pdf
