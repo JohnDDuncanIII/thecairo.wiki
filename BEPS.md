@@ -173,6 +173,20 @@
 
 </details>
 
+## Geothermal
+### Reporting
+- [D.C. public housing officials drill deep to heat and cool new homes](https://www.washingtonpost.com/dc-md-va/2025/03/15/barry-farm-dc-geothermal-mike-richter/)
+
+<details>
+
+<summary>Source</summary>
+
+> D.C.’s Public Service Commission, which regulates utilities in the city, provided a $2.5 million grant, and the city-created D.C. Green Bank supplied $3 million in financing. Brightcore is building the system in partnership with the nonprofit Preservation of Affordable Housing and the D.C. Housing Authority, co-developers of the Barry Farm project.
+
+> Brightcore estimates the geothermal system will reduce the buildings’ energy use by about 35 percent and produce 24.5 fewer tons of carbon emissions annually than a high-efficiency air-source heat pump.
+
+</details>
+
 ## Sources
 - https://code.dccouncil.us/us/dc/council/laws/22-257
 - https://doee.dc.gov/service/building-energy-performance-standards-beps
