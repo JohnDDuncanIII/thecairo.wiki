@@ -174,7 +174,8 @@
 </details>
 
 ## Geothermal
-https://brightcoreenergy.com/
+- https://brightcoreenergy.com/
+- https://engeniumgroup.com/
 
 - [Geothermal Drilling at the Beresford Building in NYC | Brightcore Energy](https://www.youtube.com/watch?v=zofsQ7LNwr4)
 
@@ -182,6 +183,14 @@ https://brightcoreenergy.com/
 - [D.C. public housing officials drill deep to heat and cool new homes](https://www.washingtonpost.com/dc-md-va/2025/03/15/barry-farm-dc-geothermal-mike-richter/)
 - [Preservation of Affordable Housing, Brightcore Energy, and Engenium Group awarded $2.5M grant for a community geothermal pilot project at Barry Farm Redevelopment](https://www.businesswire.com/news/home/20231101765845/en/Preservation-of-Affordable-Housing-Brightcore-Energy-and-Engenium-Group-awarded-%242.5M-grant-for-a-community-geothermal-pilot-project-at-Barry-Farm-Redevelopment)
 - [Brightcore Brings Geothermal Heating to DC’s Barry Farm Redevelopment](https://commercialobserver.com/2024/03/brightcore-brings-geothermal-heating-to-dcs-barry-farm-redevelopment/)
+
+### DC Government
+- https://dcpsc.org/Clean-Energy/Innovations/PowerPath-DC/Community-Heat-Pump
+- https://dcpsc.org/CMSPages/GetFile.aspx?guid=5aac5f0a-3897-4063-9deb-17c58b7df21b
+- https://dcpsc.org/fc1119mergertrackingmatrix
+- https://dcgreenbank.com/
+- https://dcgreenbank.com/news/barry-farm-edmonson/
+- https://doee.dc.gov/service/dcpace
 
 <details>
 
