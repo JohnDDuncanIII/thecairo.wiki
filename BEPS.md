@@ -176,7 +176,6 @@
 ## Geothermal
 - https://brightcoreenergy.com/
 - https://engeniumgroup.com/
-
 - [Geothermal Drilling at the Beresford Building in NYC | Brightcore Energy](https://www.youtube.com/watch?v=zofsQ7LNwr4)
 
 ### Reporting
