@@ -174,8 +174,11 @@
 </details>
 
 ## Geothermal
+https://brightcoreenergy.com/
+
 ### Reporting
 - [D.C. public housing officials drill deep to heat and cool new homes](https://www.washingtonpost.com/dc-md-va/2025/03/15/barry-farm-dc-geothermal-mike-richter/)
+- [Geothermal Drilling at the Beresford Building in NYC | Brightcore Energy](https://www.youtube.com/watch?v=zofsQ7LNwr4)
 
 <details>
 
