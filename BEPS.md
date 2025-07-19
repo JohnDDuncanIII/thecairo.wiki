@@ -4,7 +4,6 @@
 - [Building Performance Helpdesk: Guidebook, Chapter 5 – Delay of Compliance](https://dc.beam-portal.org/helpdesk/kb/BEPS_Guidebook/74/)
 
 ## Data
-
 - [Building Energy Performance: Open Data DC](https://opendata.dc.gov/datasets/DCGIS::building-energy-performance/explore?location=38.910895%2C-77.037477%2C18.39)
 
 - [Building Energy Performance: DC Department of Energy and Environment (DOEE)](https://buildingperformancedc.org/#dc/2023?layer=energy_star_score&sort=energy_star_score&order=desc&lat=38.91179797482432&lng=-77.03592896461487&zoom=17&building=PM14009898)
