@@ -187,9 +187,10 @@
 - https://dcpsc.org/Clean-Energy/Innovations/PowerPath-DC/Community-Heat-Pump
 - https://dcpsc.org/CMSPages/GetFile.aspx?guid=5aac5f0a-3897-4063-9deb-17c58b7df21b
 - https://dcpsc.org/fc1119mergertrackingmatrix
+- https://doee.dc.gov/service/dcpace
 - https://dcgreenbank.com/
 - https://dcgreenbank.com/news/barry-farm-edmonson/
-- https://doee.dc.gov/service/dcpace
+- https://dcgreenbank.com/product/dc-pace/
 
 <details>
 
