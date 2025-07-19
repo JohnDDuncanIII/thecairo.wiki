@@ -291,6 +291,8 @@ by Notice of Final Rulemaking published at 55 DCR 10014 (September 26, 2008); as
 by Notice of Final Rulemaking published at 55 DCR 12494 (December 12, 2008); as amended
 by Final Rulemaking published at 67 DCR 4551 (April 24, 2020).
 
+</details>
+
 ### [Section: 15-399: DEFINITIONS](https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=15-399)
 
 > Customer: An accountholder or purchaser of electric, natural gas or Telecommunications services for residential use in the District of Columbia, excluding master-metered apartments with four or more units.  An Account holder is a person in whose name an account with a Utility, Energy Supplier, or Telecommunications Service Provider has been established.
