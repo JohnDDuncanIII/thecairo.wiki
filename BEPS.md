@@ -175,11 +175,24 @@
 
 ## Geothermal
 - https://brightcoreenergy.com/
+- https://www.owenscomfortsystems.com/
 - https://engeniumgroup.com/
 - [Geothermal Drilling at the Beresford Building in NYC | Brightcore Energy](https://www.youtube.com/watch?v=zofsQ7LNwr4)
 
 ### Reporting
+- https://sepapower.org/knowledge/sepa-delivers-medsis-stakeholder-working-group-report-to-the-dc-public-service-commission/
 - [D.C. public housing officials drill deep to heat and cool new homes](https://www.washingtonpost.com/dc-md-va/2025/03/15/barry-farm-dc-geothermal-mike-richter/)
+
+<details>
+
+<summary>Source</summary>
+
+> D.C.’s Public Service Commission, which regulates utilities in the city, provided a $2.5 million grant, and the city-created D.C. Green Bank supplied $3 million in financing. Brightcore is building the system in partnership with the nonprofit Preservation of Affordable Housing and the D.C. Housing Authority, co-developers of the Barry Farm project.
+
+> Brightcore estimates the geothermal system will reduce the buildings’ energy use by about 35 percent and produce 24.5 fewer tons of carbon emissions annually than a high-efficiency air-source heat pump.
+
+</details>
+
 - [Preservation of Affordable Housing, Brightcore Energy, and Engenium Group awarded $2.5M grant for a community geothermal pilot project at Barry Farm Redevelopment](https://www.businesswire.com/news/home/20231101765845/en/Preservation-of-Affordable-Housing-Brightcore-Energy-and-Engenium-Group-awarded-%242.5M-grant-for-a-community-geothermal-pilot-project-at-Barry-Farm-Redevelopment)
 - [Brightcore Brings Geothermal Heating to DC’s Barry Farm Redevelopment](https://commercialobserver.com/2024/03/brightcore-brings-geothermal-heating-to-dcs-barry-farm-redevelopment/)
 
@@ -193,13 +206,32 @@
 - https://dcgreenbank.com/news/barry-farm-edmonson/
 - https://dcgreenbank.com/product/dc-pace/
 
+#### MEDSIS
+- https://dcpsc.org/Newsroom/Current-PSC-News/DCPSC-s-Modernizing-the-Energy-Delivery-System-for.aspx
+- https://dcpsc.org/PSCDC/media/PDFFiles/HotTopics/GridModernizationFinalReport.pdf
+- https://dcpsc.org/PSCDC/media/Images/MEDSISStaffReport.pdf
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/District%20of%20Columbia%20Green%20Bank%20Report%20%28Prepared%20by%20Coaltion%20for%20Green%20C....pdf
+
 <details>
 
-<summary>Source</summary>
+<summary>Source, Pages 52-53</summary>
 
-> D.C.’s Public Service Commission, which regulates utilities in the city, provided a $2.5 million grant, and the city-created D.C. Green Bank supplied $3 million in financing. Brightcore is building the system in partnership with the nonprofit Preservation of Affordable Housing and the D.C. Housing Authority, co-developers of the Barry Farm project.
-
-> Brightcore estimates the geothermal system will reduce the buildings’ energy use by about 35 percent and produce 24.5 fewer tons of carbon emissions annually than a high-efficiency air-source heat pump.
+> # Merger Settlement Funds
+> 
+> On March 23, 2016, the District PSC formally approved the merger between Exelon and Pepco. The settlement agreement as part of the merger included the creation of a $72.8 million Customer Investment Fund ("CIF"). According to the final order of March 23, those funds are to be used as follows:
+> 
+> ## Table 5: Use & Size of Merger Customer Investment Fund
+> 
+> | Use of Funds | CIF Allocation (millions) |
+> |--------------|---------------------------|
+> | Customer Base Rate Credit, as a credit to offset rate increases for Pepco customers approved by the Commission, until the credit fund is used up | $25.60 |
+> | One time direct bill credit | $14.00 |
+> | MEDSIS Pilot Project Fund for grid modernization pilot projects | $21.55 |
+> | Energy Efficiency and Energy Conservation Initiatives Fund for use with energy efficiency programs and projects targeted at affordable single-family and multi-family housing | $11.25 |
+> | Forgive residential customer accounts receivables over 2 years old | ~$0.40 |
+> | **Total** | **$72.8** |
+> 
+> The PSC has control and discretion over the precise use of funds within each of these categories. Both the grid modernization pilot project category and the efficiency for affordable and multi-family housing categories should be market needs that the Green Bank addresses in its financing activities. Therefore the Green Bank would be eligible, with PSC approval, to receive funding from these CIF categories.
 
 </details>
 
