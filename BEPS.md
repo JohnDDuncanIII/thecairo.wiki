@@ -197,8 +197,42 @@
 - [Brightcore Brings Geothermal Heating to DC’s Barry Farm Redevelopment](https://commercialobserver.com/2024/03/brightcore-brings-geothermal-heating-to-dcs-barry-farm-redevelopment/)
 
 ### DC Government
+- https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/Sustainability%20Guidelines_2025%20web%20version.pdf
+
+<details>
+
+<summary>Source</summary>
+
+> GEOTHERMAL SYSTEMS
+
+> Geothermal heat pump systems (GHPs), also known as ground-source heat pumps, take advantage of the relatively constant temperature stored below the earth’s surface (50-60 degrees Fahrenheit) to provide heating and cooling in buildings. A ground loop is a heat exchanger, similar to a cooling coil or an evaporator in a chiller, that either extracts or adds heat to the ground. There are four types of ground loop systems: horizontal, vertical, and pond/lake (all closed-loop systems), and open loop. The type of system depends on the climate, soil conditions, available land, and installation costs. In the District systems are generally vertical, closed-loop.
+
+> GHPs are extremely efficient, last a long time, and are typically well suited for historic buildings because they require little equipment and are not visually intrusive. When compared to traditional HVAC systems, they require less equipment, have fewer moving parts, provide better zone space conditioning, and maintain better internal humidity levels. GHPs can cut energy bills by up to 65%. The cost for geothermal systems can be high as they require drilling and placement of wells deep below grade, though typically, energy cost savings allow the investment to be recouped within two to ten years.
+
+</details>
+
 - [https://dcpsc.org/medsis](https://web.archive.org/web/20170126050205/https://dcpsc.org/medsis)
 - https://dcpsc.org/Clean-Energy/Innovations/PowerPath-DC/Community-Heat-Pump
+
+<details>
+
+<summary>Source</summary>
+
+> **Overview**
+> The Community Heat Pump Pilot Project, the first pilot project selected by the [PowerPath DC Pilot Projects Governance Board](https://dcpsc.org/Clean-Energy/Innovations/PowerPath-DC/Pilot-Projects-Governance-Board.aspx), aimed to design and construct a large community heat pump system in the District to serve aggregations of buildings to advance the city’s goal of carbon neutrality. By leveraging economies of scale, the project’s main goal was to offer long-term benefits to both residents and the wider community, ultimately promoting a modern, sustainable energy infrastructure.
+ 
+> **Project Status**
+> Two community heat pump pilot projects are currently underway. The DCPSC [awarded](https://dcpsc.org/CMSPages/GetFile.aspx?guid=5aac5f0a-3897-4063-9deb-17c58b7df21b) a $2.5 million contract for the geothermal heat pump system at Barry Farm Redevelopment in Ward 8 in 2023, collaborating with Preservation for Affordable Housing (POAH), Brightcore Energy, and Engenium Group. The project will enhance the energy efficiency of the development, providing residents with an affordable, reliable, and environmentally friendly alternative to traditional fossil fuel systems.
+
+> A second community heat pump, at the Meadow Green Courts apartment community in Ward 8, is also in the design phase.
+
+> These pilot projects are also designed to inform future energy policy, providing key insights into the potential for widespread adoption of community-scale geothermal systems in urban settings.
+
+> **Background**
+> This pilot was part of a broader effort under the [Pepco Holdings, Inc.-Exelon merger agreement](https://dcpsc.org/fc1119mergertrackingmatrix), which established a $21.55 million Pilot Project Fund Subaccount to support energy modernization projects in the District.
+
+</details>
+
 - https://dcpsc.org/CMSPages/GetFile.aspx?guid=5aac5f0a-3897-4063-9deb-17c58b7df21b
 - https://dcpsc.org/fc1119mergertrackingmatrix
 - https://doee.dc.gov/service/dcpace
