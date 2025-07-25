@@ -239,11 +239,16 @@
 - https://dcgreenbank.com/
 - https://dcgreenbank.com/news/barry-farm-edmonson/
 - https://dcgreenbank.com/product/dc-pace/
+- https://dcgreenbank.com/pace/
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/GREEN-BANK-PUBLIC-ONE-PAGER.pdf
 
 #### MEDSIS
 - https://dcpsc.org/Newsroom/Current-PSC-News/DCPSC-s-Modernizing-the-Energy-Delivery-System-for.aspx
 - https://dcpsc.org/PSCDC/media/PDFFiles/HotTopics/GridModernizationFinalReport.pdf
+- https://dcpsc.org/CMSPages/GetFile.aspx?guid=e3a531da-a12b-4cd4-a034-aa73481226bd
+- https://dcpsc.org/CMSPages/GetFile.aspx?guid=5e8c4dde-293b-43c1-847c-5156fa923d82&utm_source=chatgpt.com
 - https://dcpsc.org/PSCDC/media/Images/MEDSISStaffReport.pdf
+- https://dcpsc.org/getmedia/6048d517-1d9d-4094-b0f4-384f19a11587/MEDSISStaffReport.aspx
 - https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/District%20of%20Columbia%20Green%20Bank%20Report%20%28Prepared%20by%20Coaltion%20for%20Green%20C....pdf
 
 <details>
