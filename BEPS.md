@@ -174,6 +174,7 @@
 </details>
 
 ## Geothermal
+- https://www.energy.gov/energysaver/geothermal-heat-pumps
 - https://brightcoreenergy.com/
 - https://www.owenscomfortsystems.com/
 - https://engeniumgroup.com/
@@ -197,6 +198,17 @@
 - [Brightcore Brings Geothermal Heating to DC’s Barry Farm Redevelopment](https://commercialobserver.com/2024/03/brightcore-brings-geothermal-heating-to-dcs-barry-farm-redevelopment/)
 
 ### DC Government
+#### Permitting
+- https://doee.dc.gov/service/wellpermits
+- https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/Well%20Regulations%20DC%20Reg%2064383.pdf
+
+<details>
+
+1823 WELL CONSTRUCTION REQUIREMENTS: CLOSED-LOOP GROUND
+SOURCE HEAT PUMP WELL
+
+</details>
+
 - https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/Sustainability%20Guidelines_2025%20web%20version.pdf
 
 <details>
@@ -233,6 +245,7 @@
 
 </details>
 
+- https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/Geothermal%2520Heat%2520Pump%2520Design%2520Manual.pdf
 - https://dcpsc.org/CMSPages/GetFile.aspx?guid=5aac5f0a-3897-4063-9deb-17c58b7df21b
 - https://dcpsc.org/fc1119mergertrackingmatrix
 - https://doee.dc.gov/service/dcpace
