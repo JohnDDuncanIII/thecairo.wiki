@@ -204,8 +204,245 @@
 
 <details>
 
-1823 WELL CONSTRUCTION REQUIREMENTS: CLOSED-LOOP GROUND
-SOURCE HEAT PUMP WELL
+<summary>Source, Pages 32–38</summary>
+
+> # 1818 WELL CONSTRUCTION REQUIREMENTS: WELL GROUTING
+> 
+> ## 1818.1
+> Except as provided in §§ 1818.2 and 1818.3, a person constructing a well with an annulus shall pressure grout the well in accordance with the grouting standards of this chapter.
+> 
+> ## 1818.2
+> The grouting of a monitoring well, observation well, piezometer, injection well, or recovery well shall not be required if all the following conditions are met:
+> 
+> (a) The un-grouted annulus exists above the anticipated water table;
+> 
+> (b) A low-permeable seal a minimum of two feet (2 ft.) thick is installed atop the filter pack;
+> 
+> (c) The upper terminus of the well is protected in accordance with § 1812.3;
+> 
+> (d) The well is not constructed or maintained in a manner that allows the vertical migration of contaminants in the aquifer;
+> 
+> (e) The well penetrates a single aquifer; and
+> 
+> (f) The well is abandoned within thirty (30) days of well completion in accordance with §§ 1830 and 1831.
+> 
+> ## 1818.3
+> The grouting of a dewatering well shall not be required if all the following conditions are met:
+> 
+> (a) The well is constructed to a maximum depth of twenty feet (20 ft.) below ground surface;
+> 
+> (b) The well penetrates a single aquifer;
+> 
+> (c) The well is constructed and maintained in a manner that does not allow the vertical migration of contaminants in the aquifer; and
+> 
+> (d) The well is abandoned within one-hundred and eighty (180) days of well completion in accordance with §§ 1830 and 1831.
+> 
+> ## 1818.4
+> The annulus of a well to be grouted shall be a minimum of one and one-half inches (1.5 in.) wide, or the diameter of the annulus shall be a minimum of three inches (3 in.) greater than the outside diameter of a well casing.
+> 
+> ## 1818.5
+> A low-permeability seal a minimum of two feet (2 ft.), but no greater than three feet (3 ft.) thick, shall be placed atop the filter pack to prevent surface water from entering the screened interval.
+> 
+> ## 1818.6
+> A sodium-based bentonite slurry grout shall be placed on top of the low-permeability seal and extend towards the ground surface with sufficient space to install the upper well terminus.
+> 
+> ## 1818.7
+> A request may be made to the Department in accordance with §§ 1803.10 and 1803.11 to deviate from the grouting standards of this chapter, provided the deviation does not result in a less protective standards than those set forth in this chapter.
+> 
+> ## 1818.8
+> A well shall be grouted as soon as feasible, but not later than twenty-four (24) hours after the well casing has been set in place, unless otherwise specified in the well construction building permit or well construction work plan authorized in accordance with the requirements of §§ 1803.10 and 1803.11.
+> 
+> ## 1818.9
+> If pressure grouting the annulus is not feasible during the construction of a monitoring well, observation well, or a piezometer, the well shall be grouted by pouring medium-size, sodium-based bentonite chips or pellets down the well annulus in a manner that prevents the bridging of the bentonite chips or pellets.
+> 
+> ## 1818.10
+> A well in which a permanent outer casing is installed shall be grouted in a manner that will allow the grout to set prior to the top of the inner casing being terminated below ground surface.
+> 
+> ## 1818.11
+> The material of a low-permeability seal shall sustain a hydraulic conductivity equal to or less than 1x10-7 centimeters per second (1x10-7 cm/s) and be comprised of:
+> 
+> (a) Sodium-based bentonite slurry:
+>     (1) At a ratio of two (2) pounds of sodium-based bentonite powder to one (1) gallon of potable water; or
+>     (2) At a mix ratio according to the manufacturer's specifications, provided that the grout results in a low-permeability seal with a hydraulic conductivity equal to or less than 1 x 10-7cm/s;
+> 
+> (b) Sodium-based bentonite-cement at a ratio of one hundred fifty pounds (150 lbs) of bentonite powder to ninety-four pounds (94 lbs) of portland cement hydrated with eighty-two gallons (82 gal) of potable water;
+> 
+> (c) Hydrated, medium-size bentonite chips at a ratio of one (1) gallon of potable water to twelve and one-half pounds (12.5 lbs.) of medium-size, sodium-based bentonite chips or pellets; or
+> 
+> (d) Hydrated, specially-coated, medium-size bentonite pellets which allow a time-delayed reaction at a ratio of one (1) gallon of potable water to twelve and one-half pounds (12.5 lbs.) of medium-size, sodium-based bentonite chips or pellets.
+> 
+> ## 1818.12
+> Standards for grouting shall be as follows:
+> 
+> (a) Well grouting shall be performed to provide a water-tight seal against downward fluid migration along the well annulus into the filter pack, well screen, and surrounding aquifer;
+> 
+> (b) A sodium-based bentonite slurry mixture shall be installed by pumping the slurry mixture through a tremie pipe at least one inch (1 in.) in diameter using a positive placement technique;
+> 
+> (c) If a borehole diameter is not wide enough for a slurry mixture to be emplaced using a tremie pipe, the following sodium-based bentonite chips shall be used:
+>     (1) Uncoated, sodium-based bentonite chips shall be used above the potentiometric surface, with a sufficient amount of potable water added to fully hydrate the chips; or
+>     (2) Specially coated, time-release sodium-based bentonite pellets shall be used when several layers of pellets must be emplaced below the potentiometric surface of the well, with a sufficient amount of potable water shall be added to fully hydrate the pellets if there is insufficient groundwater entering the well;
+> 
+> (d) Sodium-based bentonite chips and pellets shall be sized according to the well diameter to be filled, and the chips or pellets shall be less than one fifth (1/5) the radial thickness of the annulus into which they are to be placed, except that medium or coarse sized chips may be used in well diameters from four inches (4 in.) to ten inches (10 in.);
+> 
+> (e) Sodium-based bentonite chips and pellets shall be placed within the borehole in a manner that prevents the bridging of the bentonite chips or pellets;
+> 
+> (f) Medium-size, sodium-based bentonite chips or pellets shall be used at a ratio of one (1) gallon of potable water to twelve and one-half pounds (12.5 lbs.) of medium-size, sodium-based bentonite chips or pellets as follows:
+>     (1) The chips or pellets shall be pre-screened to remove fragments; and
+>     (2) The chips or pellets shall be hydrated in accordance with the manufacturer's specifications to ensure that the chips or pellets achieve a low-permeability seal with a hydraulic conductivity equal to or less than 1x10-7 cm/s;
+> 
+> (g) If an outer casing is required for a well penetrating a confined or multi-layer aquifer with the potential for aquifer cross-contamination, the space between the open borehole wall and the outer casing shall be pressure grouted, and the following shall be required:
+>     (1) The annulus between the open borehole wall and the outer casing shall be pressure grouted;
+>     (2) The outer casing shall be installed and pressure grouted a minimum of ten feet into the uppermost confining layer; and
+>     (3) In the event the confining layer is less than ten feet (10 ft.) in thickness, the outer casing shall be pressure grouted entirely through the uppermost confining layer;
+> 
+> (h) All grout materials placed in the borehole shall be free of contaminants;
+> 
+> (i) All sand and gravel placed in the borehole shall be silica based and inert, unless a material other than silica is used in a commercially available product that is inert and meets all other grouting requirements;
+> 
+> (j) Drill cuttings or muds shall not be left in boreholes, or placed in the borehole as fill material and shall not be used as a grouting material; and
+> 
+> (k) All grout inserted into a well annulus for sealing purposes shall not be disturbed until the grout has fully set.
+> 
+> ## 1818.13
+> Grouting materials for unconsolidated formations shall meet the following requirements:
+> 
+> (a) Grout shall be fully hydrated and comprised of sodium-based bentonite, or a sodium-based bentonite-cement mixture comprised of a minimum of five percent (5%) and a maximum of ten percent (10%) sodium-based bentonite, and a minimum of ninety percent (90%) and a maximum of ninety-five percent (95%) cement;
+> 
+> (b) Cement shall be hydrated consistent with § 1818.14(a) of this chapter; and
+> 
+> (c) A sodium-based bentonite clay shall not be used if it may come into contact with groundwater with a known pH below five (5.0) or groundwater having a total dissolved solids content greater than one thousand milligrams per liter (1,000 mg/L).
+> 
+> ## 1818.14
+> Grouting materials for consolidated formations shall consist of the following:
+> 
+> (a) Portland cement or quick-setting cement in a ratio of no greater than six (6) gallons of water per ninety-four pound (94 lb.) sack of cement or as otherwise authorized by the Department in the well construction work plan;
+> 
+> (b) Sodium-based bentonite powder may be added to the cement grout in an amount of five pounds (5 lbs.) for each ninety-four pound (94 lb.) sack of cement; and
+> 
+> (c) When adding sodium-based bentonite clay to neat Portland cement grout, additional water shall be allowed at a rate of one (1) gallon of water to two pounds (2 lb.) of sodium-based bentonite powder.
+> 
+> ## 1818.15
+> The grouting of a closed-loop ground source heat pump well shall meet the following requirements:
+> 
+> (a) Approved sealing and filling materials shall include fully hydrated high solids sodium-based bentonite grout comprised of a minimum twenty percent (20%), but no greater than thirty percent (30%) of solids by weight, or approved high efficiency, thermally-enhanced grouts comprised of a maximum twenty percent (20%) by weight silica sand to powdered sodium-based bentonite;
+> 
+> (b) All grout shall meet the manufacturer's specifications and the hydraulic conductivity of the low-permeability seal shall be equal to or less than 1 x 10-7 cm/s;
+> 
+> (c) The hydraulic conductivity value shall be derived by using American Society for Testing and Materials (ASTM) D-5084 and verified by an independent testing facility certified by American Association of State Highway & Transportation Officials, Materials Reference Laboratory to perform ASTM D5084 at the time of verification;
+> 
+> (d) The entire length of the borehole shall be grouted from bottom to top with sodium-based bentonite or thermally enhanced grout specifically designed to facilitate heat transfer and provide a low-permeability seal;
+> 
+> (e) Grouting shall be completed immediately after installing the geothermal loop or in case of extenuating field conditions, no later than twenty-four (24) hours after installing the geothermal loop;
+> 
+> (f) Open boreholes shall be protected as necessary to prevent the entry of surface water or pollutants;
+> 
+> (g) Boreholes with temporary casing shall be grouted during or before removal of casing depending on borehole stability;
+> 
+> (h) Boreholes with permanent outer casing shall be grouted and the grout shall be allowed to set before the top of the casing is terminated below ground level;
+> 
+> (i) Boreholes with no casing shall be looped and grouted immediately after drilling;
+> 
+> (j) When voids are encountered, including fractures in bedrock and degraded bedrock, the borehole shall be cased from below the void to the surface; and
+> 
+> (k) Boreholes drilled with a mud rotary drilling system in unconsolidated formations shall be looped and grouted immediately after drilling.
+> 
+> ## 1818.16
+> If the annulus cannot be grouted in accordance with this chapter, the well shall be abandoned in accordance with §§ 1830 and 1831.
+> 
+> ## 1818.17
+> The Department may impose additional requirements pertaining to the grouting of a well in the well construction building permit to ensure the protection of public health and safety and the environment.
+
+</details>
+
+<details>
+
+<summary>Source, Pages 42–44</summary>
+
+> # 1823 WELL CONSTRUCTION REQUIREMENTS: CLOSED-LOOP GROUND SOURCE HEAT PUMP WELL
+> 
+> ## 1823.1
+> A closed-loop ground source heat pump system shall contain pipes, loops, or loop configurations that meet the requirements of this chapter.
+> 
+> ## 1823.2
+> Unless otherwise specified in this chapter, closed-loop ground source heat pump well exchanger pipe and fitting materials shall meet the standards and specifications in the document Closed-Loop/Geothermal Heat Pump Systems Design and Installation Standards, Revised Edition 2008, published by the International Ground Source Heat Pump Association, Oklahoma State University, which is adopted and incorporated by reference.
+> 
+> ## 1823.3
+> All closed-loop ground source heat pump well exchanger pipe and fitting materials shall be stenciled with the applicable American Society for Testing and Materials (ASTM) standard.
+> 
+> ## 1823.4
+> If a closed-loop ground source heat pump well exchanger pipe and fitting materials do not meet the requirements of § 1823.2, the proper documentation of manufacturer specifications shall be supplied to the Department in the well construction work plan for approval.
+> 
+> ## 1823.5
+> A closed-loop ground source heat pump system installer and licensed well driller shall be experienced, trained, certified, or accredited by a recognized professional organization specializing in the installation of ground source heat pump systems.
+> 
+> ## 1823.6
+> A closed-loop ground source heat pump well and system shall not be designed or operated in a manner to allow system heating or cooling of soil, rock, or water beyond the property line where the well is sited.
+> 
+> ## 1823.7
+> Permanent casing shall be used for a closed-loop ground source heat pump well sited on a property where a recognized environmental condition has been identified.
+> 
+> ## 1823.8
+> Permanent casing for closed-loop ground source heat pump wells shall be constructed of new steel where organic contaminants are present.
+> 
+> ## 1823.9
+> A closed-loop ground source heat pump well shall be constructed with a high density polyethylene (HDPE) factory manufactured pipe forming a loop, and shall be grouted in accordance with § 1818.15.
+> 
+> ## 1823.10
+> Pipe joints and fittings installed and buried shall be socket or butt thermally fused or electro-fused according to the pipe manufacturer's specifications.
+> 
+> ## 1823.11
+> Glued or clamped pipe joints shall not be used below ground.
+> 
+> ## 1823.12
+> Dimensions for closed-loop ground source heat pump systems shall meet the following requirements:
+> 
+> (a) A pipe with a diameter of less than one and one quarter inch (1.25 in.) (3.175 cm) (nominal) shall be manufactured in accordance with ASTM D-3035 with a minimum (based on pressure rating) dimension ratio of 11;
+> 
+> (b) A pipe with a diameter from one and one quarter inch (1.25 in)(3.175 cm) (nominal) up to three inches (3 in.) (7.62 cm) in diameter shall be manufactured in accordance with ASTM D-3035 with a minimum (based on pressure rating) dimension ratio of 11; and
+> 
+> (c) A pipe with a diameter of three inches (3 in.) (7.62 cm) (nominal) and larger shall be manufactured in accordance with ASTM D-3035, with a minimum (based on pressure rating) dimension ratio of 17 or D-2447 (Schedule 40).
+> 
+> ## 1823.13
+> The closed-loop ground source heat pump boring diameter shall be a minimum of four inches (4 in.) to sufficiently allow the placement of grout using a tremie pipe and the heat exchanger loop piping.
+> 
+> ## 1823.14
+> Flushing, purging, pressure, and flow testing of closed-loop ground source well and system components shall meet the following requirements:
+> 
+> (a) The loops shall be pressure tested before installation;
+> 
+> (b) All horizontal components of the ground heat exchanger shall be flushed, pressure tested, and flow tested prior to backfilling;
+> 
+> (c) The heat exchangers shall be tested hydrostatically at one hundred and fifty percent (150%) of the pipe design rating or three hundred percent (300%) of the system operating pressure, if this value is the smaller of the two; and
+> 
+> (d) No visible leaks shall occur within a thirty (30) minute period.
+> 
+> ## 1823.15
+> All buried pipes and plumbing shall be marked with underground warning tape at a depth of twenty-four inches (24 in.).
+> 
+> ## 1823.16
+> All closed-loop ground source heat pump system piping shall be capped and protected until the manifold piping is ready to be connected.
+> 
+> ## 1823.17
+> All closed-loop ground source heat pump system piping shall be connected to the building in accordance with the manufacturer's recommendations and all local building and plumbing codes.
+> 
+> ## 1823.18
+> The solution contained in a closed-loop ground source heat pump well piping system shall not contain any substances that pose a hazard to the public health and safety or the environment and shall be:
+> 
+> (a) Potable water; or
+> 
+> (b) A food-grade quality antifreeze solution that is non-toxic, non-corrosive, long-lasting, and that does not exceed twenty percent (20%) antifreeze in solution.
+> 
+> ## 1823.19
+> Pressure testing of the closed-loop ground source heat pump system network shall be conducted prior to putting the system into operation.
+> 
+> ## 1823.20
+> No person shall install any other type of ground source heat pump system not specified in this chapter unless approved by the Department in the well construction work plan.
+> 
+> ## 1823.21
+> A person requesting the use of materials or procedures that differ from those provided in this section shall provide documentation demonstrating that the substitute materials or procedures are in compliance with relevant District construction codes and International Ground Source Heat Pump Association standards, and that such use would provide an equivalent material strength and durability.
+> 
+> ## 1823.22
+> The construction of an open-loop ground source heat pump system shall be prohibited.
 
 </details>
 
