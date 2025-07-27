@@ -174,11 +174,20 @@
 </details>
 
 ## Geothermal
-- https://www.energy.gov/energysaver/geothermal-heat-pumps
+### Contractors
 - https://brightcoreenergy.com/
+- https://brightcoreenergy.com/geothermal-heating-cooling/
 - https://www.owenscomfortsystems.com/
 - https://engeniumgroup.com/
+
+### Videos
 - [Geothermal Drilling at the Beresford Building in NYC | Brightcore Energy](https://www.youtube.com/watch?v=zofsQ7LNwr4)
+- [Is a Geothermal Heat Pump Worth It? My Net Zero Home](https://www.youtube.com/watch?v=onmLrUh2cHU)
+
+### Federal Government
+- https://www.irs.gov/credits-deductions/residential-clean-energy-credit
+- https://www.energy.gov/energysaver/geothermal-heat-pumps
+- https://www.energy.gov/energysaver/heat-pump-water-heaters
 
 ### Reporting
 - https://sepapower.org/knowledge/sepa-delivers-medsis-stakeholder-working-group-report-to-the-dc-public-service-commission/
