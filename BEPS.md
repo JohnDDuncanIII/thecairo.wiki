@@ -185,9 +185,10 @@
 - [Is a Geothermal Heat Pump Worth It? My Net Zero Home](https://www.youtube.com/watch?v=onmLrUh2cHU)
 
 ### Federal Government
-- https://www.irs.gov/credits-deductions/residential-clean-energy-credit
 - https://www.energy.gov/energysaver/geothermal-heat-pumps
 - https://www.energy.gov/energysaver/heat-pump-water-heaters
+- https://www.irs.gov/credits-deductions/residential-clean-energy-credit
+- https://www.irs.gov/instructions/i5695#en_US_2024_publink100078777
 
 ### Reporting
 - https://sepapower.org/knowledge/sepa-delivers-medsis-stakeholder-working-group-report-to-the-dc-public-service-commission/
