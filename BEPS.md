@@ -235,6 +235,7 @@ Buildings that meet one or more of the following circumstances may request a del
 - https://brightcoreenergy.com/
 - https://brightcoreenergy.com/geothermal-heating-cooling/
 - https://www.owenscomfortsystems.com/
+- https://www.alliedwells.com/
 - https://engeniumgroup.com/
 
 ### Videos
