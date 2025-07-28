@@ -3,6 +3,18 @@
 ## Delay
 - [Building Performance Helpdesk: Guidebook, Chapter 5 – Delay of Compliance](https://dc.beam-portal.org/helpdesk/kb/BEPS_Guidebook/74/)
 
+<details>
+
+**5.2.1 – Eligibility Circumstances**
+
+Buildings that meet one or more of the following circumstances may request a delay. Additional circumstances for Qualifying Affordable Housing are covered in Section 5.3.
+
+![Eligibility Circumstances](https://dc.beam-portal.org/api/v3/media/helpdesk/attachments/kb/Guidebook%20(9)/74/5.2.1.png)
+
+<summary>Source</summary>
+
+</details>
+
 ## Data
 - [Building Energy Performance: Open Data DC](https://opendata.dc.gov/datasets/DCGIS::building-energy-performance/explore?location=38.910895%2C-77.037477%2C18.39)
 
