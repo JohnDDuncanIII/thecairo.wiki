@@ -251,6 +251,7 @@ Buildings that meet one or more of the following circumstances may request a del
 ### Reporting
 - https://sepapower.org/knowledge/sepa-delivers-medsis-stakeholder-working-group-report-to-the-dc-public-service-commission/
 - [D.C. public housing officials drill deep to heat and cool new homes](https://www.washingtonpost.com/dc-md-va/2025/03/15/barry-farm-dc-geothermal-mike-richter/)
+- [Warming up to a geothermal system](https://web.archive.org/web/20240703202446/https://www.shorelineconstruction.net/pdf/warming-up-to-a-geothermal-system.pdf)
 
 <details>
 
