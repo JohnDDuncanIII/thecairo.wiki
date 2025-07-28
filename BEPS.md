@@ -1,17 +1,62 @@
 # Building Energy Performance Standards
 
+## Penalties
+- [2025.03.13 — Cairo Electric Usage and Score Analysis](https://docs.google.com/spreadsheets/d/1rpPNhvJfgax30Q8w3huwq8uQddCMBO-K/edit?gid=295762561#gid=295762561)
+
+<details>
+
+<summary>Source</summary>
+
+> 
+> | Penalty Type | Amount |
+> |--------------|--------|
+> | Maximum Penalty | $1,300,000 |
+> | Fractional Penalty (Performance Pathway) | $929,061 |
+> | Fractional Penalty (Standard Target Pathway) | $726,471 |
+> 
+> ## Energy Star and Site EUI Scores by Year
+> 
+> | Score Type | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+> |------------|------|------|------|------|------|------|------|
+> | Energy Star Score | 35 | 42 | 54 | 47 | 50 | 60 | 47 |
+> | Site EUI - Adjusted to Current Year | 58.1 | 55.8 | 52.6 | 54.4 | 53.1 | 50.6 | 53.7 |
+> | Avg 2018-2019 Site EUI | 56.95 | | | | | | |
+> 
+> ## Standard Target Pathway
+> 
+> | Metric | Value |
+> |--------|-------|
+> | BEPS Standard Score | 66 |
+> | 2024 Energy Star Score | 47 |
+> | Penalty Adjustment | 55.90% |
+> | Maximum Penalty | $1,300,000 |
+> | Fractional Penalty | $726,471 |
+> 
+> ## Performance Pathway
+> 
+> | Metric | Value |
+> |--------|-------|
+> | Standard Reduction | 20% |
+> | Actual Site EUI % Reduction | 5.70% |
+> | Avg 2018-2019 Site EUI | 56.95 |
+> | 2024 Site EUI | 53.7 |
+> | Fractional Penalty | $929,061 |
+
+</details>
+
+
 ## Delay
 - [Building Performance Helpdesk: Guidebook, Chapter 5 – Delay of Compliance](https://dc.beam-portal.org/helpdesk/kb/BEPS_Guidebook/74/)
 
 <details>
+
+<summary>Source</summary>
 
 **5.2.1 – Eligibility Circumstances**
 
 Buildings that meet one or more of the following circumstances may request a delay. Additional circumstances for Qualifying Affordable Housing are covered in Section 5.3.
 
 ![Eligibility Circumstances](https://dc.beam-portal.org/api/v3/media/helpdesk/attachments/kb/Guidebook%20(9)/74/5.2.1.png)
-
-<summary>Source</summary>
 
 </details>
 
