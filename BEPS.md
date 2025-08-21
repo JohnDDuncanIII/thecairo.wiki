@@ -46,6 +46,19 @@
 
 
 ## Delay
+
+- [Building Performance Helpdesk: Guidebook, Chapter 2 - Compliance Cycle Process](https://dc.beam-portal.org/helpdesk/kb/BEPS_Guidebook/64/)
+
+<details>
+
+<summary>Source</summary>
+
+> 2.9 – Historic Buildings or Districts
+
+> For the vast majority of cases, a building’s historic status does not interfere with its ability to meet the energy performance requirements of BEPS. The District’s Office of Planning released the Sustainability Guide for Existing and Historic Properties that demonstrates how most historic buildings can comply with the energy performance requirements and realize substantial energy savings. Some challenges may remain though, such as limitations on the type of EEMs allowed or receiving approval from the Historical Preservation Review Board in a timely manner. DOEE may approve a baseline adjustment Section 4.4 or a delay Chapter 5 for these buildings.
+
+</details>
+
 - [Building Performance Helpdesk: Guidebook, Chapter 5 – Delay of Compliance](https://dc.beam-portal.org/helpdesk/kb/BEPS_Guidebook/74/)
 
 <details>
