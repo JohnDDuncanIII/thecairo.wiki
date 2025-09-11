@@ -25,7 +25,6 @@ Ms. Linda Jefferson
 
 ## Residential
 - https://www.pepco.com/my-account/customer-support/contact-us/customer-guides
-- https://www.pepco.com/my-account/my-dashboard/rates-tariffs/district-of-columbia/tariff-archive
 - [Maryland Electric Customer Handbook: At Your Service 2016-2017](https://www.pepco.com/SiteCollectionDocuments/Pepco%20MD%20At%20Your%20Service.pdf)
 - [Maryland Electric Customer Handbook: At Your Service 2024–2025](https://azure-na-assets.contentstack.com/v3/assets/bltbb7c204688a1a6a8/bltb614da37169223d7/676420cc48ed59e05a475e13/AYS_Pepco-MD_Customer_Handbook_12.24_ada.pdf)
 - [DC Electric Customer Handbook: At Your Service 2024-2025](https://azure-na-assets.contentstack.com/v3/assets/bltbb7c204688a1a6a8/blt6b4515e85411093d/676420cc206a960ef6ae4d1d/AYS_Pepco-DC_Guide_10.24-ADA.pdf)
@@ -305,6 +304,7 @@ by Final Rulemaking published at 67 DCR 4551 (April 24, 2020).
 ### Pepco
 - [Pepco GENERAL TERMS AND CONDITIONS FOR FURNISHING ELECTRIC SERVICE IN THE DISTRICT OF COLUMBIA](https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/bltdf7b115ad393d5e9/65d4a85c602413000d2dc980/Pepco_DC_Terms_and_Conditions_clean-_CURRENT-1130_and_1155_EV_Make_Ready_2.19.24.pdf?branch=prod_alias)
 - [Pepco Current Tariffs](https://www.pepco.com/my-account/my-dashboard/rates-tariffs/district-of-columbia/current-tariffs)
+- [Pepco Tariff Archive](https://www.pepco.com/my-account/my-dashboard/rates-tariffs/district-of-columbia/tariff-archive)
 - [Schedule "MMA" (PDF)](https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/blt47a32d58f500e462/6838a90fb027f558aac423c3/DC_Rates_Update_05.14.25_MMA_2.pdf?branch=prod_alias)
 - [Breaking Down Your Pepco Bill District of Columbia Electric Customer](https://azure-na-assets.contentstack.com/v3/assets/bltbb7c204688a1a6a8/blt4e18df44fe29ad67/6814f4821f01c2b04d825ebc/Pepco-DC_Bill_Education_Fact_Sheet_ada.pdf)
 
