@@ -25,6 +25,7 @@ Ms. Linda Jefferson
 
 ## Residential
 - https://www.pepco.com/my-account/customer-support/contact-us/customer-guides
+- https://www.pepco.com/my-account/my-dashboard/rates-tariffs/district-of-columbia/tariff-archive
 - [Maryland Electric Customer Handbook: At Your Service 2016-2017](https://www.pepco.com/SiteCollectionDocuments/Pepco%20MD%20At%20Your%20Service.pdf)
 - [Maryland Electric Customer Handbook: At Your Service 2024–2025](https://azure-na-assets.contentstack.com/v3/assets/bltbb7c204688a1a6a8/bltb614da37169223d7/676420cc48ed59e05a475e13/AYS_Pepco-MD_Customer_Handbook_12.24_ada.pdf)
 - [DC Electric Customer Handbook: At Your Service 2024-2025](https://azure-na-assets.contentstack.com/v3/assets/bltbb7c204688a1a6a8/blt6b4515e85411093d/676420cc206a960ef6ae4d1d/AYS_Pepco-DC_Guide_10.24-ADA.pdf)
