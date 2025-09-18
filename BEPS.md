@@ -260,6 +260,7 @@ Buildings that meet one or more of the following circumstances may request a del
 - https://www.energy.gov/energysaver/heat-pump-water-heaters
 - https://www.irs.gov/credits-deductions/residential-clean-energy-credit
 - https://www.irs.gov/instructions/i5695#en_US_2024_publink100078777
+- https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb
 
 ### Reporting
 - https://sepapower.org/knowledge/sepa-delivers-medsis-stakeholder-working-group-report-to-the-dc-public-service-commission/
