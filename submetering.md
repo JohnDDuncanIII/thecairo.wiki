@@ -458,6 +458,7 @@ Court of Appeals No. 5661 (1933) [62 App. D.C. 63](https://www.casemine.com/judg
 - https://case-law.vlex.com/vid/lewis-v-potomac-electric-887212448
 - https://www.casemine.com/judgement/us/5914a591add7b049346cc58b
 - https://content.next.westlaw.com/Link/Document/FullText?findType=Y&serNum=1934122975&pubNum=350&originatingDoc=I3605f0e254f511d997e0acd5cbb90d3f&refType=RP&originationContext=document&transitionType=DocumentItem&ppcid=580ff3bab6754ba1b308c7846ad99f00&contextData=(sc.Search)
+- https://law.digital.georgetown.edu/handle/10822/1051262
 
 <details>
 <summary>Source</summary>
