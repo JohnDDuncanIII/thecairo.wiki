@@ -1,3 +1,5 @@
+_expressio unius est exclusio alterius._
+
 # Reporting
 ## Washington Post
 ### [REMETERING RULED ILLEGAL IN HEARING ON SALE OF POWER: Practice Contrary to Terms of Contract, Utilities Commission Finds. NO DECISION IS MADE ON PREVENTION PLAN Current Bought at Wholesale and Retailed at Increase, Company Declares.](https://www.proquest.com/docview/150030608/CDCD0491061842A2PQ/7?accountid=46320&sourcetype=Newspapers) (3/2/1929)
